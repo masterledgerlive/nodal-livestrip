@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-29T19:36:54Z",
- "built_et": "2:36:54 PM ET",
+ "built_at": "2026-11-29T19:39:51Z",
+ "built_et": "2:39:51 PM ET",
  "window": {
   "start": "2026-11-29T19:35:00Z",
   "start_ep": 1795980900,
@@ -15,17 +15,33 @@
    [
     85,
     60342.62
+   ],
+   [
+    128,
+    60321.119999999995
+   ],
+   [
+    176,
+    60361.89
+   ],
+   [
+    231,
+    60358.384999999995
+   ],
+   [
+    286,
+    60363.34
    ]
   ],
-  "up_mid": 0.315,
-  "down_mid": 0.685
+  "up_mid": 0.415,
+  "down_mid": 0.445
  },
  "terry": {
   "window_et": "2:35 PM\u20132:40 PM ET",
   "lean": {
-   "side": "down",
-   "probability": 19.8,
-   "since_et": "2:36:42 PM ET"
+   "side": "up",
+   "probability": 80.5,
+   "since_et": "2:38:52 PM ET"
   },
   "first_call": {
    "side": "down",
@@ -34,13 +50,24 @@
    "at": "2026-11-29T19:36:42Z",
    "at_et": "2:36:42 PM ET"
   },
-  "lock": null,
-  "asks": {
-   "up": 0.19,
-   "down": 0.82
+  "lock": {
+   "side": "down",
+   "probability": 93.5,
+   "at": "2026-11-29T19:37:36Z",
+   "at_et": "2:37:36 PM ET"
   },
-  "last_window": null,
-  "built_et": "2:37:01 PM ET"
+  "asks": {
+   "up": null,
+   "down": 0.01
+  },
+  "last_window": {
+   "window": "2026-11-29T19:30:00Z",
+   "window_et": "2:30 PM\u20132:35 PM ET",
+   "lock_side": "up",
+   "lock_pct": 96.5,
+   "result_side": null
+  },
+  "built_et": "2:39:55 PM ET"
  },
  "lane": {
   "current": {
@@ -110,6 +137,14 @@
    "t_et": "2:35 PM\u20132:40 PM ET"
   },
   {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 93.5%",
+   "side": "down",
+   "pct": 93.5,
+   "t_et": "2:37:36 PM ET"
+  },
+  {
    "kind": "first_call",
    "who": "TERRY",
    "text": "FIRST CALL DOWN 75.0% @ 75c",
@@ -131,6 +166,14 @@
    "text": "AUTO-BUY UP @ 74c \u00b7 $0.0968",
    "side": "up",
    "pct": null,
+   "t_et": "2:30 PM\u20132:35 PM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 96.5%",
+   "side": "up",
+   "pct": 96.5,
    "t_et": "2:30 PM\u20132:35 PM ET"
   },
   {
