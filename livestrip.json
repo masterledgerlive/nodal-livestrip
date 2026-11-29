@@ -1,82 +1,43 @@
 {
- "built_at": "2026-11-29T21:33:19Z",
- "built_et": "4:33:19 PM ET",
+ "built_at": "2026-11-29T21:36:25Z",
+ "built_et": "4:36:25 PM ET",
  "window": {
-  "start": "2026-11-29T21:30:00Z",
-  "start_ep": 1795987800,
-  "end_ep": 1795988100,
-  "label_et": "4:30 PM\u20134:35 PM ET",
-  "ptb": 59594.225,
+  "start": "2026-11-29T21:35:00Z",
+  "start_ep": 1795988100,
+  "end_ep": 1795988400,
+  "label_et": "4:35 PM\u20134:40 PM ET",
+  "ptb": 59470.97,
   "path": [
    [
-    41,
-    59594.225
+    48,
+    59470.97
    ],
    [
-    73,
-    59591.619999999995
-   ],
-   [
-    115,
-    59574.89
-   ],
-   [
-    147,
-    59455.795
-   ],
-   [
-    193,
-    59259.965
+    80,
+    59439.54
    ]
   ],
-  "up_mid": 0.575,
-  "down_mid": 0.425
+  "up_mid": 0.465,
+  "down_mid": 0.555
  },
  "terry": {
-  "window_et": "4:30 PM\u20134:35 PM ET",
+  "window_et": "4:35 PM\u20134:40 PM ET",
   "lean": {
-   "side": "down",
-   "probability": 0.8,
-   "since_et": "4:31:30 PM ET"
+   "side": "uncertain",
+   "probability": 46.0,
+   "since_et": "4:35:02 PM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 76.8,
-   "ask": 0.75,
-   "at": "2026-11-29T21:31:30Z",
-   "at_et": "4:31:30 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.46,
+   "down": 0.56
   },
-  "last_window": {
-   "window": "2026-11-29T21:25:00Z",
-   "window_et": "4:25 PM\u20134:30 PM ET",
-   "lock_side": "down",
-   "lock_pct": 97.5,
-   "result_side": null
-  },
-  "built_et": "4:33:24 PM ET"
+  "last_window": null,
+  "built_et": "4:36:27 PM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-11-29T21:30:00Z",
-   "window_et": "4:30 PM\u20134:35 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.0951,
-   "entry_price": 0.74,
-   "shares": 0.13,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E187H9DG15P1",
-   "call_made_et": null,
-   "stake_rule": "RIDE-T priced $0.0951 \u2014 target +$0.0503 (1% of pot $5.03) at ask 0.73, win streak 4, decay x0.700",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-11-29T21:30:00Z",
    "window_et": "4:30 PM\u20134:35 PM ET",
@@ -93,22 +54,7 @@
    "stake_rule": "RIDE-T priced $0.0951 \u2014 target +$0.0503 (1% of pot $5.03) at ask 0.73, win streak 4, decay x0.700",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-11-29T21:30:00Z",
-   "window_et": "4:30 PM\u20134:35 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.0951,
-   "entry_price": 0.74,
-   "shares": 0.13,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E187H9DG15P1",
-   "call_made_et": null,
-   "stake_rule": "RIDE-T priced $0.0951 \u2014 target +$0.0503 (1% of pot $5.03) at ask 0.73, win streak 4, decay x0.700",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": null,
@@ -140,14 +86,6 @@
    "t_et": "4:30 PM\u20134:35 PM ET"
   },
   {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 76.8% @ 75c",
-   "side": "down",
-   "pct": 76.8,
-   "t_et": "4:31:30 PM ET"
-  },
-  {
    "kind": "result",
    "who": "OUR LANE",
    "text": "UP \u2014 LOSS -0.1680",
@@ -161,14 +99,6 @@
    "text": "AUTO-BUY UP @ 80c \u00b7 $0.1628",
    "side": "up",
    "pct": null,
-   "t_et": "4:25 PM\u20134:30 PM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 97.5%",
-   "side": "down",
-   "pct": 97.5,
    "t_et": "4:25 PM\u20134:30 PM ET"
   },
   {
