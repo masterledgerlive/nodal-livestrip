@@ -1,31 +1,54 @@
 {
- "built_at": "2026-11-29T23:15:10Z",
- "built_et": "6:15:10 PM ET",
+ "built_at": "2026-11-29T23:16:56Z",
+ "built_et": "6:16:56 PM ET",
  "window": {
   "start": "2026-11-29T23:15:00Z",
   "start_ep": 1795994100,
   "end_ep": 1795994400,
   "label_et": "6:15 PM\u20136:20 PM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 58971.155,
+  "path": [
+   [
+    30,
+    58971.155
+   ],
+   [
+    57,
+    59002.08
+   ],
+   [
+    88,
+    59079.705
+   ],
+   [
+    116,
+    59076.58500000001
+   ]
+  ],
+  "up_mid": 0.985,
+  "down_mid": 0.015
  },
  "terry": {
   "window_et": "6:15 PM\u20136:20 PM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 85.8,
+   "probability": 98.4,
    "since_et": "6:15:02 PM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.78,
-   "down": 0.23
+   "up": 0.98,
+   "down": 0.03
   },
-  "last_window": null,
-  "built_et": "6:15:14 PM ET"
+  "last_window": {
+   "window": "2026-11-29T23:10:00Z",
+   "window_et": "6:10 PM\u20136:15 PM ET",
+   "lock_side": "down",
+   "lock_pct": 95.5,
+   "result_side": null
+  },
+  "built_et": "6:16:58 PM ET"
  },
  "lane": {
   "current": null,
@@ -37,9 +60,9 @@
    "stake": 0.1444,
    "entry_price": 0.78,
    "shares": 0.19,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.0418,
+   "payout": 0.19,
    "order_id": "E19NRYNG15P4",
    "call_made_et": null,
    "stake_rule": "RIDE-T priced $0.1444 \u2014 target +$0.0481 (1% of pot $4.81) at ask 0.75, win streak 0, decay x1.000",
@@ -74,21 +97,37 @@
    }
   },
   "record": {
-   "w": 120,
+   "w": 121,
    "l": 44,
    "played": 165
   },
-  "pot": 4.6674,
+  "pot": 4.8536,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 WIN +0.0418",
+   "side": "down",
+   "pct": null,
+   "t_et": "6:10 PM\u20136:15 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
    "text": "AUTO-BUY DOWN @ 78c \u00b7 $0.1444",
    "side": "down",
    "pct": null,
+   "t_et": "6:10 PM\u20136:15 PM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK DOWN 95.5%",
+   "side": "down",
+   "pct": 95.5,
    "t_et": "6:10 PM\u20136:15 PM ET"
   },
   {
