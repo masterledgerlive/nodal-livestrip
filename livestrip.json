@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-29T20:20:50Z",
- "built_et": "3:20:50 PM ET",
+ "built_at": "2026-11-29T20:23:33Z",
+ "built_et": "3:23:33 PM ET",
  "window": {
   "start": "2026-11-29T20:20:00Z",
   "start_ep": 1795983600,
@@ -11,23 +11,40 @@
    [
     51,
     60164.95
+   ],
+   [
+    93,
+    60146.68
+   ],
+   [
+    131,
+    60166.965
+   ],
+   [
+    179,
+    60167.325
    ]
   ],
-  "up_mid": 0.165,
-  "down_mid": 0.805
+  "up_mid": 0.055,
+  "down_mid": 0.935
  },
  "terry": {
   "window_et": "3:20 PM\u20133:25 PM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 18.0,
+   "probability": 15.4,
    "since_et": "3:20:05 PM ET"
   },
   "first_call": null,
-  "lock": null,
+  "lock": {
+   "side": "down",
+   "probability": 96.5,
+   "at": "2026-11-29T20:22:33Z",
+   "at_et": "3:22:33 PM ET"
+  },
   "asks": {
-   "up": 0.15,
-   "down": 0.86
+   "up": 0.05,
+   "down": 0.96
   },
   "last_window": {
    "window": "2026-11-29T20:15:00Z",
@@ -36,7 +53,7 @@
    "lock_pct": 96.5,
    "result_side": null
   },
-  "built_et": "3:20:53 PM ET"
+  "built_et": "3:23:38 PM ET"
  },
  "lane": {
   "current": null,
@@ -48,9 +65,9 @@
    "stake": 0.5351,
    "entry_price": 0.96,
    "shares": 0.59,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.0236,
+   "payout": 0.59,
    "order_id": "E1762ADG15P2",
    "call_made_et": null,
    "stake_rule": "RIDE-T priced $0.5351 \u2014 target +$0.0529 (1% of pot $5.29) at ask 0.91, win streak 0, decay x1.000",
@@ -70,15 +87,31 @@
    }
   },
   "record": {
-   "w": 101,
+   "w": 102,
    "l": 35,
    "played": 137
   },
-  "pot": 4.7575,
+  "pot": 5.3162,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 96.5%",
+   "side": "down",
+   "pct": 96.5,
+   "t_et": "3:22:33 PM ET"
+  },
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 WIN +0.0236",
+   "side": "down",
+   "pct": null,
+   "t_et": "3:15 PM\u20133:20 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
