@@ -1,51 +1,109 @@
 {
- "built_at": "2026-11-30T00:10:43Z",
- "built_et": "7:10:43 PM ET",
+ "built_at": "2026-11-30T00:13:44Z",
+ "built_et": "7:13:44 PM ET",
  "window": {
   "start": "2026-11-30T00:10:00Z",
   "start_ep": 1795997400,
   "end_ep": 1795997700,
   "label_et": "7:10 PM\u20137:15 PM ET",
-  "ptb": 59981.525,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 59975.07,
+  "path": [
+   [
+    51,
+    59975.07
+   ],
+   [
+    88,
+    60042.14
+   ],
+   [
+    140,
+    60042.055
+   ],
+   [
+    177,
+    60046.42
+   ]
+  ],
+  "up_mid": 0.885,
+  "down_mid": 0.145
  },
  "terry": {
   "window_et": "7:10 PM\u20137:15 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 49.3,
-   "since_et": "7:10:03 PM ET"
+   "side": "up",
+   "probability": 98.4,
+   "since_et": "7:11:29 PM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "up",
+   "probability": 81.9,
+   "ask": 0.8,
+   "at": "2026-11-30T00:11:29Z",
+   "at_et": "7:11:29 PM ET"
+  },
+  "lock": {
+   "side": "up",
+   "probability": 96.5,
+   "at": "2026-11-30T00:13:26Z",
+   "at_et": "7:13:26 PM ET"
+  },
   "asks": {
-   "up": 0.52,
-   "down": 0.49
+   "up": null,
+   "down": 0.01
   },
   "last_window": null,
-  "built_et": "7:10:46 PM ET"
+  "built_et": "7:13:50 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-11-30T00:05:00Z",
-   "window_et": "7:05 PM\u20137:10 PM ET",
+  "current": {
+   "window": "2026-11-30T00:10:00Z",
+   "window_et": "7:10 PM\u20137:15 PM ET",
    "status": "PLAYED",
    "side": "up",
-   "stake": 0.1516,
-   "entry_price": 0.83,
-   "shares": 0.2,
+   "stake": 0.2168,
+   "entry_price": 0.79,
+   "shares": 0.27,
    "result": null,
    "profit": null,
    "payout": null,
-   "order_id": "E1AEERAG55P8",
+   "order_id": "E1AGRKD015PB",
    "call_made_et": null,
-   "stake_rule": "RIDE-T priced $0.1516 \u2014 target +$0.0505 (1% of pot $5.05) at ask 0.75, win streak 2, decay x1.000",
+   "stake_rule": "RIDE-T priced $0.2168 \u2014 target +$0.0509 (1% of pot $5.09) at ask 0.81, win streak 3, decay x1.000",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-11-30T00:10:00Z",
+   "window_et": "7:10 PM\u20137:15 PM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.2168,
+   "entry_price": 0.79,
+   "shares": 0.27,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1AGRKD015PB",
+   "call_made_et": null,
+   "stake_rule": "RIDE-T priced $0.2168 \u2014 target +$0.0509 (1% of pot $5.09) at ask 0.81, win streak 3, decay x1.000",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-11-30T00:10:00Z",
+   "window_et": "7:10 PM\u20137:15 PM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.2168,
+   "entry_price": 0.79,
+   "shares": 0.27,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1AGRKD015PB",
+   "call_made_et": null,
+   "stake_rule": "RIDE-T priced $0.2168 \u2014 target +$0.0509 (1% of pot $5.09) at ask 0.81, win streak 3, decay x1.000",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -74,15 +132,47 @@
    }
   },
   "record": {
-   "w": 126,
+   "w": 127,
    "l": 45,
-   "played": 172
+   "played": 173
   },
-  "pot": 4.9004,
+  "pot": 4.8727,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 79c \u00b7 $0.2168",
+   "side": "up",
+   "pct": null,
+   "t_et": "7:10 PM\u20137:15 PM ET"
+  },
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 96.5%",
+   "side": "up",
+   "pct": 96.5,
+   "t_et": "7:13:26 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 81.9% @ 80c",
+   "side": "up",
+   "pct": 81.9,
+   "t_et": "7:11:29 PM ET"
+  },
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 WIN +0.0340",
+   "side": "up",
+   "pct": null,
+   "t_et": "7:05 PM\u20137:10 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
