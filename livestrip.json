@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-30T23:16:31Z",
- "built_et": "6:16:31 PM ET",
+ "built_at": "2026-11-30T23:18:10Z",
+ "built_et": "6:18:10 PM ET",
  "window": {
   "start": "2026-11-30T23:15:00Z",
   "start_ep": 1796080500,
@@ -15,16 +15,28 @@
    [
     66,
     59605.365
+   ],
+   [
+    116,
+    59608.630000000005
+   ],
+   [
+    149,
+    59703.845
+   ],
+   [
+    183,
+    59666.195
    ]
   ],
-  "up_mid": 0.695,
-  "down_mid": 0.295
+  "up_mid": 0.985,
+  "down_mid": 0.015
  },
  "terry": {
   "window_et": "6:15 PM\u20136:20 PM ET",
   "lean": {
    "side": "up",
-   "probability": 84.5,
+   "probability": 98.4,
    "since_et": "6:16:29 PM ET"
   },
   "first_call": {
@@ -34,10 +46,15 @@
    "at": "2026-11-30T23:16:29Z",
    "at_et": "6:16:29 PM ET"
   },
-  "lock": null,
+  "lock": {
+   "side": "up",
+   "probability": 98.5,
+   "at": "2026-11-30T23:17:38Z",
+   "at_et": "6:17:38 PM ET"
+  },
   "asks": {
-   "up": 0.84,
-   "down": 0.17
+   "up": 0.99,
+   "down": 0.02
   },
   "last_window": {
    "window": "2026-11-30T23:10:00Z",
@@ -46,27 +63,57 @@
    "lock_pct": 93.5,
    "result_side": null
   },
-  "built_et": "6:16:37 PM ET"
+  "built_et": "6:18:14 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-11-30T23:10:00Z",
-   "window_et": "6:10 PM\u20136:15 PM ET",
+  "current": {
+   "window": "2026-11-30T23:15:00Z",
+   "window_et": "6:15 PM\u20136:20 PM ET",
    "status": "PLAYED",
    "side": "up",
-   "stake": 0.05,
-   "entry_price": 0.86,
-   "shares": 0.06,
-   "result": "WIN",
-   "profit": 0.0084,
-   "payout": 0.06,
-   "order_id": "E1Y8S58G15P9",
+   "stake": 1.2102,
+   "entry_price": 0.84,
+   "shares": 1.48,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1YARKP015P7",
    "call_made_et": null,
-   "stake_rule": "DEF-6 priced $0.0500 \u2014 solve on pot $3.31 at TF 0.20% flat, ask 0.80, win streak 1, decay x1.000, overdue x1.00 (q 0.2249, due >=5, deep >=9), run cum_pl +0.0046",
+   "stake_rule": "GROWTH priced $1.2102 \u2014 solve on whole bank $17.00 (2 tokens) at ladder TF 1.00%, ask 0.82, win streak 2, succession x1.562, overdue x1.00 (q 0.2244, due >=5, deep >=9), run cum_pl +0.0084",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-11-30T23:15:00Z",
+   "window_et": "6:15 PM\u20136:20 PM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 1.2102,
+   "entry_price": 0.84,
+   "shares": 1.48,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1YARKP015P7",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $1.2102 \u2014 solve on whole bank $17.00 (2 tokens) at ladder TF 1.00%, ask 0.82, win streak 2, succession x1.562, overdue x1.00 (q 0.2244, due >=5, deep >=9), run cum_pl +0.0084",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-11-30T23:15:00Z",
+   "window_et": "6:15 PM\u20136:20 PM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 1.2102,
+   "entry_price": 0.84,
+   "shares": 1.48,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1YARKP015P7",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $1.2102 \u2014 solve on whole bank $17.00 (2 tokens) at ladder TF 1.00%, ask 0.82, win streak 2, succession x1.562, overdue x1.00 (q 0.2244, due >=5, deep >=9), run cum_pl +0.0084",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -97,13 +144,29 @@
   "record": {
    "w": 318,
    "l": 92,
-   "played": 410
+   "played": 411
   },
-  "pot": 3.323,
+  "pot": 2.1128,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 84c \u00b7 $1.2102",
+   "side": "up",
+   "pct": null,
+   "t_et": "6:15 PM\u20136:20 PM ET"
+  },
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 98.5%",
+   "side": "up",
+   "pct": 98.5,
+   "t_et": "6:17:38 PM ET"
+  },
   {
    "kind": "first_call",
    "who": "TERRY",
