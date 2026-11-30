@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-30T17:41:15Z",
- "built_et": "12:41:15 PM ET",
+ "built_at": "2026-11-30T17:42:56Z",
+ "built_et": "12:42:56 PM ET",
  "window": {
   "start": "2026-11-30T17:40:00Z",
   "start_ep": 1796060400,
@@ -15,46 +15,90 @@
    [
     76,
     58985.6
+   ],
+   [
+    116,
+    58948.08500000001
+   ],
+   [
+    150,
+    58933.86
    ]
   ],
-  "up_mid": 0.65,
-  "down_mid": 0.38
+  "up_mid": 0.225,
+  "down_mid": 0.775
  },
  "terry": {
   "window_et": "12:40 PM\u201312:45 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 45.6,
-   "since_et": "12:40:02 PM ET"
+   "side": "down",
+   "probability": 13.5,
+   "since_et": "12:41:54 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "down",
+   "probability": 75.8,
+   "ask": 0.73,
+   "at": "2026-11-30T17:41:54Z",
+   "at_et": "12:41:54 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.45,
-   "down": 0.56
+   "up": 0.16,
+   "down": 0.85
   },
   "last_window": null,
-  "built_et": "12:41:17 PM ET"
+  "built_et": "12:42:59 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-11-30T17:35:00Z",
-   "window_et": "12:35 PM\u201312:40 PM ET",
+  "current": {
+   "window": "2026-11-30T17:40:00Z",
+   "window_et": "12:40 PM\u201312:45 PM ET",
    "status": "PLAYED",
    "side": "down",
-   "stake": 0.1573,
-   "entry_price": 0.62,
-   "shares": 0.24,
-   "result": "LOSS",
-   "profit": -0.1488,
-   "payout": 0.0,
-   "order_id": "E1SF9FBG35PB",
+   "stake": 0.2015,
+   "entry_price": 0.79,
+   "shares": 0.25,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1SHK2QG15PA",
    "call_made_et": null,
-   "stake_rule": "RABBIT-A priced $0.1573 \u2014 target +$0.0519 (1% of pot $5.19) at ask 0.66, win streak 2, succession x1.562, overdue x1.00 (q 0.2165, due >=5, deep >=10), trial cum_pl -0.6120",
+   "stake_rule": "RABBIT-A priced $0.2015 \u2014 target +$0.0504 (1% of pot $5.04) at ask 0.80, win streak 0, succession x1.000, overdue x1.00 (q 0.2188, due >=5, deep >=10), trial cum_pl -0.7608",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-11-30T17:40:00Z",
+   "window_et": "12:40 PM\u201312:45 PM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.2015,
+   "entry_price": 0.79,
+   "shares": 0.25,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1SHK2QG15PA",
+   "call_made_et": null,
+   "stake_rule": "RABBIT-A priced $0.2015 \u2014 target +$0.0504 (1% of pot $5.04) at ask 0.80, win streak 0, succession x1.000, overdue x1.00 (q 0.2188, due >=5, deep >=10), trial cum_pl -0.7608",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-11-30T17:40:00Z",
+   "window_et": "12:40 PM\u201312:45 PM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.2015,
+   "entry_price": 0.79,
+   "shares": 0.25,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1SHK2QG15PA",
+   "call_made_et": null,
+   "stake_rule": "RABBIT-A priced $0.2015 \u2014 target +$0.0504 (1% of pot $5.04) at ask 0.80, win streak 0, succession x1.000, overdue x1.00 (q 0.2188, due >=5, deep >=10), trial cum_pl -0.7608",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -85,13 +129,29 @@
   "record": {
    "w": 275,
    "l": 77,
-   "played": 352
+   "played": 353
   },
-  "pot": 5.0373,
+  "pot": 4.8398,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY DOWN @ 79c \u00b7 $0.2015",
+   "side": "down",
+   "pct": null,
+   "t_et": "12:40 PM\u201312:45 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 75.8% @ 73c",
+   "side": "down",
+   "pct": 75.8,
+   "t_et": "12:41:54 PM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
@@ -139,22 +199,6 @@
    "side": "down",
    "pct": null,
    "t_et": "12:25 PM\u201312:30 PM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "DOWN \u2014 LOSS -0.4620",
-   "side": "down",
-   "pct": null,
-   "t_et": "12:10 PM\u201312:15 PM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY DOWN @ 84c \u00b7 $0.4691",
-   "side": "down",
-   "pct": null,
-   "t_et": "12:10 PM\u201312:15 PM ET"
   }
  ]
 }
