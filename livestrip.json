@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-30T15:36:03Z",
- "built_et": "10:36:03 AM ET",
+ "built_at": "2026-11-30T15:37:54Z",
+ "built_et": "10:37:54 AM ET",
  "window": {
   "start": "2026-11-30T15:35:00Z",
   "start_ep": 1796052900,
@@ -11,46 +11,95 @@
    [
     41,
     58615.53999999999
+   ],
+   [
+    91,
+    58658.52
+   ],
+   [
+    131,
+    58706.985
    ]
   ],
-  "up_mid": 0.685,
-  "down_mid": 0.295
+  "up_mid": 0.925,
+  "down_mid": 0.065
  },
  "terry": {
   "window_et": "10:35 AM\u201310:40 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 89.4,
-   "since_et": "10:35:02 AM ET"
+   "side": "up",
+   "probability": 97.1,
+   "since_et": "10:36:29 AM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "up",
+   "probability": 84.3,
+   "ask": 0.84,
+   "at": "2026-11-30T15:36:29Z",
+   "at_et": "10:36:29 AM ET"
+  },
+  "lock": {
+   "side": "up",
+   "probability": 98.5,
+   "at": "2026-11-30T15:37:33Z",
+   "at_et": "10:37:33 AM ET"
+  },
   "asks": {
-   "up": 0.88,
-   "down": 0.13
+   "up": 0.98,
+   "down": 0.03
   },
   "last_window": null,
-  "built_et": "10:36:06 AM ET"
+  "built_et": "10:37:59 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-11-30T15:30:00Z",
-   "window_et": "10:30 AM\u201310:35 AM ET",
+  "current": {
+   "window": "2026-11-30T15:35:00Z",
+   "window_et": "10:35 AM\u201310:40 AM ET",
    "status": "PLAYED",
-   "side": "down",
-   "stake": 0.2577,
-   "entry_price": 0.88,
+   "side": "up",
+   "stake": 0.2473,
+   "entry_price": 0.89,
    "shares": 0.31,
-   "result": "WIN",
-   "profit": 0.0372,
-   "payout": 0.31,
-   "order_id": "E1QNY69G15P7",
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1QR5ZDG15P9",
    "call_made_et": null,
-   "stake_rule": "RABBIT-A priced $0.2577 \u2014 target +$0.0491 (1% of pot $4.91) at ask 0.84, win streak 0, succession x1.000, overdue x1.00 (q 0.2212, due >=5, deep >=10), trial cum_pl -0.8048",
+   "stake_rule": "RABBIT-A priced $0.2473 \u2014 target +$0.0495 (1% of pot $4.95) at ask 0.80, win streak 1, succession x1.250, overdue x1.00 (q 0.2205, due >=5, deep >=10), trial cum_pl -0.7676",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-11-30T15:35:00Z",
+   "window_et": "10:35 AM\u201310:40 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.2473,
+   "entry_price": 0.89,
+   "shares": 0.31,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1QR5ZDG15P9",
+   "call_made_et": null,
+   "stake_rule": "RABBIT-A priced $0.2473 \u2014 target +$0.0495 (1% of pot $4.95) at ask 0.80, win streak 1, succession x1.250, overdue x1.00 (q 0.2205, due >=5, deep >=10), trial cum_pl -0.7676",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-11-30T15:35:00Z",
+   "window_et": "10:35 AM\u201310:40 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.2473,
+   "entry_price": 0.89,
+   "shares": 0.31,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1QR5ZDG15P9",
+   "call_made_et": null,
+   "stake_rule": "RABBIT-A priced $0.2473 \u2014 target +$0.0495 (1% of pot $4.95) at ask 0.80, win streak 1, succession x1.250, overdue x1.00 (q 0.2205, due >=5, deep >=10), trial cum_pl -0.7676",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -81,13 +130,37 @@
   "record": {
    "w": 258,
    "l": 73,
-   "played": 331
+   "played": 332
   },
-  "pot": 4.9465,
+  "pot": 4.6992,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 89c \u00b7 $0.2473",
+   "side": "up",
+   "pct": null,
+   "t_et": "10:35 AM\u201310:40 AM ET"
+  },
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 98.5%",
+   "side": "up",
+   "pct": 98.5,
+   "t_et": "10:37:33 AM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 84.3% @ 84c",
+   "side": "up",
+   "pct": 84.3,
+   "t_et": "10:36:29 AM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
