@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-30T14:50:43Z",
- "built_et": "9:50:43 AM ET",
+ "built_at": "2026-11-30T14:52:39Z",
+ "built_et": "9:52:39 AM ET",
  "window": {
   "start": "2026-11-30T14:50:00Z",
   "start_ep": 1796050200,
@@ -11,23 +11,35 @@
    [
     31,
     59124.315
+   ],
+   [
+    73,
+    59124.825
+   ],
+   [
+    98,
+    59092.57
+   ],
+   [
+    138,
+    58857.22
    ]
   ],
-  "up_mid": 0.28,
-  "down_mid": 0.675
+  "up_mid": 0.015,
+  "down_mid": 0.985
  },
  "terry": {
   "window_et": "9:50 AM\u20139:55 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 23.4,
+   "probability": 1.6,
    "since_et": "9:50:00 AM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.22,
-   "down": 0.8
+   "up": 0.01,
+   "down": null
   },
   "last_window": {
    "window": "2026-11-30T14:45:00Z",
@@ -36,7 +48,7 @@
    "lock_pct": 93.5,
    "result_side": null
   },
-  "built_et": "9:50:46 AM ET"
+  "built_et": "9:52:43 AM ET"
  },
  "lane": {
   "current": null,
@@ -48,9 +60,9 @@
    "stake": 0.15,
    "entry_price": 0.81,
    "shares": 0.21,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "LOSS",
+   "profit": -0.1701,
+   "payout": 0.0,
    "order_id": "E1Q1B4BG15PA",
    "call_made_et": null,
    "stake_rule": "RABBIT-A priced $0.1500 \u2014 target +$0.0555 (1% of pot $5.55) at ask 0.73, win streak 0, succession x1.000, overdue x1.00 (q 0.2178, due >=5, deep >=10), trial cum_pl -0.1396",
@@ -77,7 +89,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 0.5884,
+   "profits_available": 0.4183,
    "record": {
     "w": 0,
     "l": 0,
@@ -86,7 +98,7 @@
   },
   "record": {
    "w": 255,
-   "l": 71,
+   "l": 72,
    "played": 327
   },
   "pot": 5.3985,
@@ -94,6 +106,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 LOSS -0.1701",
+   "side": "up",
+   "pct": null,
+   "t_et": "9:45 AM\u20139:50 AM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
