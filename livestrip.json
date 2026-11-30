@@ -1,77 +1,49 @@
 {
- "built_at": "2026-11-30T09:44:09Z",
- "built_et": "4:44:09 AM ET",
+ "built_at": "2026-11-30T09:46:18Z",
+ "built_et": "4:46:18 AM ET",
  "window": {
-  "start": "2026-11-30T09:40:00Z",
-  "start_ep": 1796031600,
-  "end_ep": 1796031900,
-  "label_et": "4:40 AM\u20134:45 AM ET",
-  "ptb": 59290.020000000004,
+  "start": "2026-11-30T09:45:00Z",
+  "start_ep": 1796031900,
+  "end_ep": 1796032200,
+  "label_et": "4:45 AM\u20134:50 AM ET",
+  "ptb": 59207.615,
   "path": [
    [
-    46,
-    59290.020000000004
+    17,
+    59207.615
    ],
    [
-    104,
-    59275.055
-   ],
-   [
-    148,
-    59230.880000000005
-   ],
-   [
-    206,
-    59206.475
+    54,
+    59230.935
    ]
   ],
-  "up_mid": 0.505,
-  "down_mid": 0.495
+  "up_mid": 0.785,
+  "down_mid": 0.255
  },
  "terry": {
-  "window_et": "4:40 AM\u20134:45 AM ET",
+  "window_et": "4:45 AM\u20134:50 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 1.7,
-   "since_et": "4:41:45 AM ET"
+   "side": "uncertain",
+   "probability": 90.3,
+   "since_et": "4:45:00 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 78.8,
-   "ask": 0.72,
-   "at": "2026-11-30T09:41:45Z",
-   "at_et": "4:41:45 AM ET"
-  },
-  "lock": {
-   "side": "down",
-   "probability": 95.5,
-   "at": "2026-11-30T09:42:32Z",
-   "at_et": "4:42:32 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.9,
+   "down": 0.11
   },
-  "last_window": null,
-  "built_et": "4:44:13 AM ET"
- },
- "lane": {
-  "current": {
+  "last_window": {
    "window": "2026-11-30T09:40:00Z",
    "window_et": "4:40 AM\u20134:45 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.4209,
-   "entry_price": 0.94,
-   "shares": 0.48,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1JNT7C015P7",
-   "call_made_et": null,
-   "stake_rule": "RIDE-T priced $0.4209 \u2014 target +$0.0574 (1% of pot $5.74) at ask 0.88, win streak 0, decay x1.000",
-   "replay_spent": null
+   "lock_side": "down",
+   "lock_pct": 95.5,
+   "result_side": null
   },
+  "built_et": "4:46:19 AM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-11-30T09:40:00Z",
    "window_et": "4:40 AM\u20134:45 AM ET",
@@ -80,30 +52,15 @@
    "stake": 0.4209,
    "entry_price": 0.94,
    "shares": 0.48,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.0288,
+   "payout": 0.48,
    "order_id": "E1JNT7C015P7",
    "call_made_et": null,
    "stake_rule": "RIDE-T priced $0.4209 \u2014 target +$0.0574 (1% of pot $5.74) at ask 0.88, win streak 0, decay x1.000",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-11-30T09:40:00Z",
-   "window_et": "4:40 AM\u20134:45 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.4209,
-   "entry_price": 0.94,
-   "shares": 0.48,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1JNT7C015P7",
-   "call_made_et": null,
-   "stake_rule": "RIDE-T priced $0.4209 \u2014 target +$0.0574 (1% of pot $5.74) at ask 0.88, win streak 0, decay x1.000",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -132,15 +89,23 @@
    }
   },
   "record": {
-   "w": 212,
+   "w": 213,
    "l": 61,
    "played": 274
   },
-  "pot": 5.3182,
+  "pot": 5.7679,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 WIN +0.0288",
+   "side": "down",
+   "pct": null,
+   "t_et": "4:40 AM\u20134:45 AM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
@@ -150,20 +115,12 @@
    "t_et": "4:40 AM\u20134:45 AM ET"
   },
   {
-   "kind": "lock",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "LOCK DOWN 95.5%",
+   "text": "last window LOCK DOWN 95.5%",
    "side": "down",
    "pct": 95.5,
-   "t_et": "4:42:32 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 78.8% @ 72c",
-   "side": "down",
-   "pct": 78.8,
-   "t_et": "4:41:45 AM ET"
+   "t_et": "4:40 AM\u20134:45 AM ET"
   },
   {
    "kind": "result",
