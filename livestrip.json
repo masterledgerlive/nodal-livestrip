@@ -1,85 +1,49 @@
 {
- "built_at": "2026-11-30T15:09:23Z",
- "built_et": "10:09:23 AM ET",
+ "built_at": "2026-11-30T15:11:55Z",
+ "built_et": "10:11:55 AM ET",
  "window": {
-  "start": "2026-11-30T15:05:00Z",
-  "start_ep": 1796051100,
-  "end_ep": 1796051400,
-  "label_et": "10:05 AM\u201310:10 AM ET",
-  "ptb": 58997.685,
+  "start": "2026-11-30T15:10:00Z",
+  "start_ep": 1796051400,
+  "end_ep": 1796051700,
+  "label_et": "10:10 AM\u201310:15 AM ET",
+  "ptb": 58876.35,
   "path": [
    [
-    26,
-    58997.685
+    53,
+    58876.35
    ],
    [
-    68,
-    58989.57
-   ],
-   [
-    120,
-    58914.270000000004
-   ],
-   [
-    167,
-    58847.0
-   ],
-   [
-    210,
-    58881.115000000005
-   ],
-   [
-    257,
-    58843.96
+    99,
+    58885.045
    ]
   ],
-  "up_mid": 0.515,
-  "down_mid": 0.485
+  "up_mid": 0.72,
+  "down_mid": 0.22
  },
  "terry": {
-  "window_et": "10:05 AM\u201310:10 AM ET",
+  "window_et": "10:10 AM\u201310:15 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 1.4,
-   "since_et": "10:06:29 AM ET"
+   "side": "uncertain",
+   "probability": 79.0,
+   "since_et": "10:10:01 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 85.3,
-   "ask": 0.83,
-   "at": "2026-11-30T15:06:29Z",
-   "at_et": "10:06:29 AM ET"
-  },
-  "lock": {
-   "side": "down",
-   "probability": 96.5,
-   "at": "2026-11-30T15:07:33Z",
-   "at_et": "10:07:33 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.86,
+   "down": 0.15
   },
-  "last_window": null,
-  "built_et": "10:09:29 AM ET"
- },
- "lane": {
-  "current": {
+  "last_window": {
    "window": "2026-11-30T15:05:00Z",
    "window_et": "10:05 AM\u201310:10 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.4175,
-   "entry_price": 0.84,
-   "shares": 0.49,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1QAF1EG15P2",
-   "call_made_et": null,
-   "stake_rule": "RABBIT-A priced $0.4175 \u2014 target +$0.0544 (1% of pot $5.44) at ask 0.86, win streak 1, succession x1.250, overdue x1.00 (q 0.2195, due >=5, deep >=10), trial cum_pl -0.2712",
-   "replay_spent": null
+   "lock_side": "down",
+   "lock_pct": 96.5,
+   "result_side": null
   },
+  "built_et": "10:12:00 AM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-11-30T15:05:00Z",
    "window_et": "10:05 AM\u201310:10 AM ET",
@@ -88,30 +52,15 @@
    "stake": 0.4175,
    "entry_price": 0.84,
    "shares": 0.49,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.0784,
+   "payout": 0.49,
    "order_id": "E1QAF1EG15P2",
    "call_made_et": null,
    "stake_rule": "RABBIT-A priced $0.4175 \u2014 target +$0.0544 (1% of pot $5.44) at ask 0.86, win streak 1, succession x1.250, overdue x1.00 (q 0.2195, due >=5, deep >=10), trial cum_pl -0.2712",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-11-30T15:05:00Z",
-   "window_et": "10:05 AM\u201310:10 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.4175,
-   "entry_price": 0.84,
-   "shares": 0.49,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1QAF1EG15P2",
-   "call_made_et": null,
-   "stake_rule": "RABBIT-A priced $0.4175 \u2014 target +$0.0544 (1% of pot $5.44) at ask 0.86, win streak 1, succession x1.250, overdue x1.00 (q 0.2195, due >=5, deep >=10), trial cum_pl -0.2712",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -132,7 +81,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 0.4568,
+   "profits_available": 0.5352,
    "record": {
     "w": 0,
     "l": 0,
@@ -140,15 +89,23 @@
    }
   },
   "record": {
-   "w": 256,
+   "w": 257,
    "l": 72,
    "played": 329
   },
-  "pot": 5.0254,
+  "pot": 5.5213,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 WIN +0.0784",
+   "side": "down",
+   "pct": null,
+   "t_et": "10:05 AM\u201310:10 AM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
@@ -158,20 +115,12 @@
    "t_et": "10:05 AM\u201310:10 AM ET"
   },
   {
-   "kind": "lock",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "LOCK DOWN 96.5%",
+   "text": "last window LOCK DOWN 96.5%",
    "side": "down",
    "pct": 96.5,
-   "t_et": "10:07:33 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 85.3% @ 83c",
-   "side": "down",
-   "pct": 85.3,
-   "t_et": "10:06:29 AM ET"
+   "t_et": "10:05 AM\u201310:10 AM ET"
   },
   {
    "kind": "result",
