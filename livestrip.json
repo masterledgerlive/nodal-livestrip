@@ -1,83 +1,39 @@
 {
- "built_at": "2026-11-30T08:19:10Z",
- "built_et": "3:19:10 AM ET",
+ "built_at": "2026-11-30T08:20:50Z",
+ "built_et": "3:20:50 AM ET",
  "window": {
-  "start": "2026-11-30T08:15:00Z",
-  "start_ep": 1796026500,
-  "end_ep": 1796026800,
-  "label_et": "3:15 AM\u20133:20 AM ET",
-  "ptb": 59597.57,
+  "start": "2026-11-30T08:20:00Z",
+  "start_ep": 1796026800,
+  "end_ep": 1796027100,
+  "label_et": "3:20 AM\u20133:25 AM ET",
+  "ptb": 59498.19,
   "path": [
    [
-    35,
-    59597.57
-   ],
-   [
-    112,
-    59576.32
-   ],
-   [
-    164,
-    59547.92
-   ],
-   [
-    212,
-    59532.354999999996
+    32,
+    59498.19
    ]
   ],
-  "up_mid": 0.11,
-  "down_mid": 0.925
+  "up_mid": 0.345,
+  "down_mid": 0.605
  },
  "terry": {
-  "window_et": "3:15 AM\u20133:20 AM ET",
+  "window_et": "3:20 AM\u20133:25 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 0.9,
-   "since_et": "3:17:18 AM ET"
+   "side": "uncertain",
+   "probability": 41.1,
+   "since_et": "3:20:01 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 75.2,
-   "ask": 0.73,
-   "at": "2026-11-30T08:17:18Z",
-   "at_et": "3:17:18 AM ET"
-  },
-  "lock": {
-   "side": "down",
-   "probability": 96.5,
-   "at": "2026-11-30T08:18:31Z",
-   "at_et": "3:18:31 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.44,
+   "down": 0.57
   },
-  "last_window": {
-   "window": "2026-11-30T08:10:00Z",
-   "window_et": "3:10 AM\u20133:15 AM ET",
-   "lock_side": "down",
-   "lock_pct": 96.5,
-   "result_side": null
-  },
-  "built_et": "3:19:18 AM ET"
+  "last_window": null,
+  "built_et": "3:20:52 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-11-30T08:15:00Z",
-   "window_et": "3:15 AM\u20133:20 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.2488,
-   "entry_price": 0.7,
-   "shares": 0.31,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1HF64EG15P7",
-   "call_made_et": null,
-   "stake_rule": "RIDE-T priced $0.2488 \u2014 target +$0.0584 (1% of pot $5.84) at ask 0.81, win streak 3, decay x1.000",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-11-30T08:15:00Z",
    "window_et": "3:15 AM\u20133:20 AM ET",
@@ -86,30 +42,15 @@
    "stake": 0.2488,
    "entry_price": 0.7,
    "shares": 0.31,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.093,
+   "payout": 0.31,
    "order_id": "E1HF64EG15P7",
    "call_made_et": null,
    "stake_rule": "RIDE-T priced $0.2488 \u2014 target +$0.0584 (1% of pot $5.84) at ask 0.81, win streak 3, decay x1.000",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-11-30T08:15:00Z",
-   "window_et": "3:15 AM\u20133:20 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.2488,
-   "entry_price": 0.7,
-   "shares": 0.31,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1HF64EG15P7",
-   "call_made_et": null,
-   "stake_rule": "RIDE-T priced $0.2488 \u2014 target +$0.0584 (1% of pot $5.84) at ask 0.81, win streak 3, decay x1.000",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -138,15 +79,23 @@
    }
   },
   "record": {
-   "w": 200,
+   "w": 201,
    "l": 58,
    "played": 259
   },
-  "pot": 5.6198,
+  "pot": 5.8986,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 WIN +0.0930",
+   "side": "down",
+   "pct": null,
+   "t_et": "3:15 AM\u20133:20 AM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
@@ -154,22 +103,6 @@
    "side": "down",
    "pct": null,
    "t_et": "3:15 AM\u20133:20 AM ET"
-  },
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 96.5%",
-   "side": "down",
-   "pct": 96.5,
-   "t_et": "3:18:31 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 75.2% @ 73c",
-   "side": "down",
-   "pct": 75.2,
-   "t_et": "3:17:18 AM ET"
   },
   {
    "kind": "result",
@@ -185,14 +118,6 @@
    "text": "AUTO-BUY DOWN @ 93c \u00b7 $0.7672",
    "side": "down",
    "pct": null,
-   "t_et": "3:10 AM\u20133:15 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 96.5%",
-   "side": "down",
-   "pct": 96.5,
    "t_et": "3:10 AM\u20133:15 AM ET"
   },
   {
