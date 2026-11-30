@@ -1,74 +1,45 @@
 {
- "built_at": "2026-11-30T19:37:05Z",
- "built_et": "2:37:05 PM ET",
+ "built_at": "2026-11-30T19:40:41Z",
+ "built_et": "2:40:41 PM ET",
  "window": {
-  "start": "2026-11-30T19:35:00Z",
-  "start_ep": 1796067300,
-  "end_ep": 1796067600,
-  "label_et": "2:35 PM\u20132:40 PM ET",
-  "ptb": 58144.375,
+  "start": "2026-11-30T19:40:00Z",
+  "start_ep": 1796067600,
+  "end_ep": 1796067900,
+  "label_et": "2:40 PM\u20132:45 PM ET",
+  "ptb": 58017.685,
   "path": [
    [
-    37,
-    58144.375
-   ],
-   [
-    88,
-    58078.765
-   ],
-   [
-    123,
-    58032.39
+    30,
+    58017.685
    ]
   ],
-  "up_mid": 0.12,
-  "down_mid": 0.885
+  "up_mid": 0.365,
+  "down_mid": 0.585
  },
  "terry": {
-  "window_et": "2:35 PM\u20132:40 PM ET",
+  "window_et": "2:40 PM\u20132:45 PM ET",
   "lean": {
-   "side": "down",
-   "probability": 6.0,
-   "since_et": "2:36:30 PM ET"
+   "side": "uncertain",
+   "probability": 26.2,
+   "since_et": "2:40:01 PM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 75.1,
-   "ask": 0.7,
-   "at": "2026-11-30T19:36:30Z",
-   "at_et": "2:36:30 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.08,
-   "down": 0.93
+   "up": 0.3,
+   "down": 0.71
   },
   "last_window": {
-   "window": "2026-11-30T19:30:00Z",
-   "window_et": "2:30 PM\u20132:35 PM ET",
+   "window": "2026-11-30T19:35:00Z",
+   "window_et": "2:35 PM\u20132:40 PM ET",
    "lock_side": "down",
    "lock_pct": 94.5,
    "result_side": null
   },
-  "built_et": "2:37:09 PM ET"
+  "built_et": "2:40:46 PM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-11-30T19:35:00Z",
-   "window_et": "2:35 PM\u20132:40 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.1879,
-   "entry_price": 0.85,
-   "shares": 0.24,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1V6287035P6",
-   "call_made_et": null,
-   "stake_rule": "RABBIT-A priced $0.1879 \u2014 target +$0.0424 (1% of pot $4.24) at ask 0.78, win streak 1, succession x1.250, overdue x1.00 (q 0.2279, due >=5, deep >=9), trial cum_pl -1.6079",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-11-30T19:35:00Z",
    "window_et": "2:35 PM\u20132:40 PM ET",
@@ -85,22 +56,7 @@
    "stake_rule": "RABBIT-A priced $0.1879 \u2014 target +$0.0424 (1% of pot $4.24) at ask 0.78, win streak 1, succession x1.250, overdue x1.00 (q 0.2279, due >=5, deep >=9), trial cum_pl -1.6079",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-11-30T19:35:00Z",
-   "window_et": "2:35 PM\u20132:40 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.1879,
-   "entry_price": 0.85,
-   "shares": 0.24,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1V6287035P6",
-   "call_made_et": null,
-   "stake_rule": "RABBIT-A priced $0.1879 \u2014 target +$0.0424 (1% of pot $4.24) at ask 0.78, win streak 1, succession x1.250, overdue x1.00 (q 0.2279, due >=5, deep >=9), trial cum_pl -1.6079",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -147,12 +103,12 @@
    "t_et": "2:35 PM\u20132:40 PM ET"
   },
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL DOWN 75.1% @ 70c",
+   "text": "last window LOCK DOWN 94.5%",
    "side": "down",
-   "pct": 75.1,
-   "t_et": "2:36:30 PM ET"
+   "pct": 94.5,
+   "t_et": "2:35 PM\u20132:40 PM ET"
   },
   {
    "kind": "result",
@@ -168,14 +124,6 @@
    "text": "AUTO-BUY UP @ 68c \u00b7 $0.0893",
    "side": "up",
    "pct": null,
-   "t_et": "2:30 PM\u20132:35 PM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 94.5%",
-   "side": "down",
-   "pct": 94.5,
    "t_et": "2:30 PM\u20132:35 PM ET"
   },
   {
