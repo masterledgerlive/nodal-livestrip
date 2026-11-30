@@ -1,64 +1,53 @@
 {
- "built_at": "2026-11-30T20:58:51Z",
- "built_et": "3:58:51 PM ET",
+ "built_at": "2026-11-30T21:01:24Z",
+ "built_et": "4:01:24 PM ET",
  "window": {
-  "start": "2026-11-30T20:55:00Z",
-  "start_ep": 1796072100,
-  "end_ep": 1796072400,
-  "label_et": "3:55 PM\u20134:00 PM ET",
-  "ptb": 58263.854999999996,
+  "start": "2026-11-30T21:00:00Z",
+  "start_ep": 1796072400,
+  "end_ep": 1796072700,
+  "label_et": "4:00 PM\u20134:05 PM ET",
+  "ptb": 58229.065,
   "path": [
    [
-    109,
-    58263.854999999996
+    17,
+    58229.065
    ],
    [
-    189,
-    58281.740000000005
+    57,
+    58259.93
+   ],
+   [
+    87,
+    58278.415
    ]
   ],
-  "up_mid": 0.795,
-  "down_mid": 0.365
+  "up_mid": 0.595,
+  "down_mid": 0.475
  },
  "terry": {
-  "window_et": "3:55 PM\u20134:00 PM ET",
+  "window_et": "4:00 PM\u20134:05 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 81.9,
-   "since_et": "3:57:46 PM ET"
+   "side": "uncertain",
+   "probability": 54.1,
+   "since_et": "4:00:01 PM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 76.2,
-   "ask": 0.79,
-   "at": "2026-11-30T20:57:46Z",
-   "at_et": "3:57:46 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.77,
-   "down": 0.24
+   "up": 0.55,
+   "down": 0.46
   },
-  "last_window": null,
-  "built_et": "3:58:57 PM ET"
- },
- "lane": {
-  "current": {
+  "last_window": {
    "window": "2026-11-30T20:55:00Z",
    "window_et": "3:55 PM\u20134:00 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.2359,
-   "entry_price": 0.9,
-   "shares": 0.29,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1WBBEGG15P5",
-   "call_made_et": null,
-   "stake_rule": "RABBIT-A priced $0.2359 \u2014 target +$0.0377 (1% of pot $3.77) at ask 0.80, win streak 2, succession x1.562, overdue x1.00 (q 0.2262, due >=5, deep >=9), trial cum_pl -2.1300",
-   "replay_spent": null
+   "lock_side": "up",
+   "lock_pct": 97.5,
+   "result_side": null
   },
+  "built_et": "4:01:28 PM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-11-30T20:55:00Z",
    "window_et": "3:55 PM\u20134:00 PM ET",
@@ -67,30 +56,15 @@
    "stake": 0.2359,
    "entry_price": 0.9,
    "shares": 0.29,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.029,
+   "payout": 0.29,
    "order_id": "E1WBBEGG15P5",
    "call_made_et": null,
    "stake_rule": "RABBIT-A priced $0.2359 \u2014 target +$0.0377 (1% of pot $3.77) at ask 0.80, win streak 2, succession x1.562, overdue x1.00 (q 0.2262, due >=5, deep >=9), trial cum_pl -2.1300",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-11-30T20:55:00Z",
-   "window_et": "3:55 PM\u20134:00 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.2359,
-   "entry_price": 0.9,
-   "shares": 0.29,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1WBBEGG15P5",
-   "call_made_et": null,
-   "stake_rule": "RABBIT-A priced $0.2359 \u2014 target +$0.0377 (1% of pot $3.77) at ask 0.80, win streak 2, succession x1.562, overdue x1.00 (q 0.2262, due >=5, deep >=9), trial cum_pl -2.1300",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -119,15 +93,23 @@
    }
   },
   "record": {
-   "w": 301,
+   "w": 302,
    "l": 88,
    "played": 390
   },
-  "pot": 3.5386,
+  "pot": 3.8035,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 WIN +0.0290",
+   "side": "up",
+   "pct": null,
+   "t_et": "3:55 PM\u20134:00 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
@@ -137,12 +119,12 @@
    "t_et": "3:55 PM\u20134:00 PM ET"
   },
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL UP 76.2% @ 79c",
+   "text": "last window LOCK UP 97.5%",
    "side": "up",
-   "pct": 76.2,
-   "t_et": "3:57:46 PM ET"
+   "pct": 97.5,
+   "t_et": "3:55 PM\u20134:00 PM ET"
   },
   {
    "kind": "result",
