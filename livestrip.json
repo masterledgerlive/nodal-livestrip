@@ -1,28 +1,43 @@
 {
- "built_at": "2026-11-30T23:15:07Z",
- "built_et": "6:15:07 PM ET",
+ "built_at": "2026-11-30T23:16:31Z",
+ "built_et": "6:16:31 PM ET",
  "window": {
   "start": "2026-11-30T23:15:00Z",
   "start_ep": 1796080500,
   "end_ep": 1796080800,
   "label_et": "6:15 PM\u20136:20 PM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 59615.79,
+  "path": [
+   [
+    34,
+    59615.79
+   ],
+   [
+    66,
+    59605.365
+   ]
+  ],
+  "up_mid": 0.695,
+  "down_mid": 0.295
  },
  "terry": {
   "window_et": "6:15 PM\u20136:20 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 75.2,
-   "since_et": "6:15:02 PM ET"
+   "side": "up",
+   "probability": 84.5,
+   "since_et": "6:16:29 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 88.5,
+   "ask": 0.86,
+   "at": "2026-11-30T23:16:29Z",
+   "at_et": "6:16:29 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.69,
-   "down": 0.32
+   "up": 0.84,
+   "down": 0.17
   },
   "last_window": {
    "window": "2026-11-30T23:10:00Z",
@@ -31,7 +46,7 @@
    "lock_pct": 93.5,
    "result_side": null
   },
-  "built_et": "6:15:11 PM ET"
+  "built_et": "6:16:37 PM ET"
  },
  "lane": {
   "current": null,
@@ -43,9 +58,9 @@
    "stake": 0.05,
    "entry_price": 0.86,
    "shares": 0.06,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.0084,
+   "payout": 0.06,
    "order_id": "E1Y8S58G15P9",
    "call_made_et": null,
    "stake_rule": "DEF-6 priced $0.0500 \u2014 solve on pot $3.31 at TF 0.20% flat, ask 0.80, win streak 1, decay x1.000, overdue x1.00 (q 0.2249, due >=5, deep >=9), run cum_pl +0.0046",
@@ -80,15 +95,31 @@
    }
   },
   "record": {
-   "w": 317,
+   "w": 318,
    "l": 92,
    "played": 410
   },
-  "pot": 3.2646,
+  "pot": 3.323,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 88.5% @ 86c",
+   "side": "up",
+   "pct": 88.5,
+   "t_et": "6:16:29 PM ET"
+  },
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 WIN +0.0084",
+   "side": "up",
+   "pct": null,
+   "t_et": "6:10 PM\u20136:15 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
