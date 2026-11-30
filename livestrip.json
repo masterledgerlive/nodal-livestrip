@@ -1,91 +1,39 @@
 {
- "built_at": "2026-11-30T13:19:00Z",
- "built_et": "8:19:00 AM ET",
+ "built_at": "2026-11-30T13:20:40Z",
+ "built_et": "8:20:40 AM ET",
  "window": {
-  "start": "2026-11-30T13:15:00Z",
-  "start_ep": 1796044500,
-  "end_ep": 1796044800,
-  "label_et": "8:15 AM\u20138:20 AM ET",
-  "ptb": 59564.69,
+  "start": "2026-11-30T13:20:00Z",
+  "start_ep": 1796044800,
+  "end_ep": 1796045100,
+  "label_et": "8:20 AM\u20138:25 AM ET",
+  "ptb": 59548.869999999995,
   "path": [
    [
-    18,
-    59564.69
-   ],
-   [
-    60,
-    59550.655
-   ],
-   [
-    89,
-    59536.645000000004
-   ],
-   [
-    125,
-    59550.555
-   ],
-   [
-    159,
-    59545.21
-   ],
-   [
-    208,
-    59535.67
+    17,
+    59548.869999999995
    ]
   ],
-  "up_mid": 0.045,
-  "down_mid": 0.955
+  "up_mid": 0.6,
+  "down_mid": 0.375
  },
  "terry": {
-  "window_et": "8:15 AM\u20138:20 AM ET",
+  "window_et": "8:20 AM\u20138:25 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 0.2,
-   "since_et": "8:16:30 AM ET"
+   "side": "uncertain",
+   "probability": 78.1,
+   "since_et": "8:20:01 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 89.2,
-   "ask": 0.85,
-   "at": "2026-11-30T13:16:30Z",
-   "at_et": "8:16:30 AM ET"
-  },
-  "lock": {
-   "side": "down",
-   "probability": 94.5,
-   "at": "2026-11-30T13:18:14Z",
-   "at_et": "8:18:14 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.73,
+   "down": 0.28
   },
-  "last_window": {
-   "window": "2026-11-30T13:10:00Z",
-   "window_et": "8:10 AM\u20138:15 AM ET",
-   "lock_side": "up",
-   "lock_pct": 95.5,
-   "result_side": null
-  },
-  "built_et": "8:19:03 AM ET"
+  "last_window": null,
+  "built_et": "8:20:44 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-11-30T13:15:00Z",
-   "window_et": "8:15 AM\u20138:20 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.2909,
-   "entry_price": 0.79,
-   "shares": 0.38,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1NR34M035PA",
-   "call_made_et": null,
-   "stake_rule": "RABBIT-A priced $0.2909 \u2014 target +$0.0556 (1% of pot $5.56) at ask 0.77, win streak 2, succession x1.562, overdue x1.00 (q 0.2154, due >=5, deep >=10), trial cum_pl -0.3607",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-11-30T13:15:00Z",
    "window_et": "8:15 AM\u20138:20 AM ET",
@@ -102,22 +50,7 @@
    "stake_rule": "RABBIT-A priced $0.2909 \u2014 target +$0.0556 (1% of pot $5.56) at ask 0.77, win streak 2, succession x1.562, overdue x1.00 (q 0.2154, due >=5, deep >=10), trial cum_pl -0.3607",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-11-30T13:15:00Z",
-   "window_et": "8:15 AM\u20138:20 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.2909,
-   "entry_price": 0.79,
-   "shares": 0.38,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E1NR34M035PA",
-   "call_made_et": null,
-   "stake_rule": "RABBIT-A priced $0.2909 \u2014 target +$0.0556 (1% of pot $5.56) at ask 0.77, win streak 2, succession x1.562, overdue x1.00 (q 0.2154, due >=5, deep >=10), trial cum_pl -0.3607",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -164,22 +97,6 @@
    "t_et": "8:15 AM\u20138:20 AM ET"
   },
   {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 94.5%",
-   "side": "down",
-   "pct": 94.5,
-   "t_et": "8:18:14 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 89.2% @ 85c",
-   "side": "down",
-   "pct": 89.2,
-   "t_et": "8:16:30 AM ET"
-  },
-  {
    "kind": "result",
    "who": "OUR LANE",
    "text": "UP \u2014 WIN +0.0644",
@@ -193,14 +110,6 @@
    "text": "AUTO-BUY UP @ 86c \u00b7 $0.3893",
    "side": "up",
    "pct": null,
-   "t_et": "8:10 AM\u20138:15 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 95.5%",
-   "side": "up",
-   "pct": 95.5,
    "t_et": "8:10 AM\u20138:15 AM ET"
   },
   {
