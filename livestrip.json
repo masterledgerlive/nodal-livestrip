@@ -1,6 +1,6 @@
 {
- "built_at": "2026-11-30T18:15:48Z",
- "built_et": "1:15:48 PM ET",
+ "built_at": "2026-11-30T18:17:23Z",
+ "built_et": "1:17:23 PM ET",
  "window": {
   "start": "2026-11-30T18:15:00Z",
   "start_ep": 1796062500,
@@ -11,46 +11,90 @@
    [
     41,
     58513.83
+   ],
+   [
+    59,
+    58484.46
+   ],
+   [
+    85,
+    58484.8
    ]
   ],
-  "up_mid": 0.515,
+  "up_mid": 0.525,
   "down_mid": 0.475
  },
  "terry": {
   "window_et": "1:15 PM\u20131:20 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 40.4,
-   "since_et": "1:15:00 PM ET"
+   "side": "down",
+   "probability": 21.3,
+   "since_et": "1:16:40 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "down",
+   "probability": 75.1,
+   "ask": 0.74,
+   "at": "2026-11-30T18:16:40Z",
+   "at_et": "1:16:40 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.41,
-   "down": 0.6
+   "up": 0.28,
+   "down": 0.74
   },
   "last_window": null,
-  "built_et": "1:15:49 PM ET"
+  "built_et": "1:17:25 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-11-30T18:00:00Z",
-   "window_et": "1:00 PM\u20131:05 PM ET",
-   "status": "NO_PLAY",
-   "side": null,
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
+  "current": {
+   "window": "2026-11-30T18:15:00Z",
+   "window_et": "1:15 PM\u20131:20 PM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.1576,
+   "entry_price": 0.73,
+   "shares": 0.22,
    "result": null,
    "profit": null,
    "payout": null,
-   "order_id": null,
+   "order_id": "E1T1F8S015P4",
    "call_made_et": null,
-   "stake_rule": null,
+   "stake_rule": "RABBIT-A priced $0.1576 \u2014 target +$0.0490 (1% of pot $4.90) at ask 0.72, win streak 1, succession x1.250, overdue x1.00 (q 0.2179, due >=5, deep >=10), trial cum_pl -0.9077",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-11-30T18:15:00Z",
+   "window_et": "1:15 PM\u20131:20 PM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.1576,
+   "entry_price": 0.73,
+   "shares": 0.22,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1T1F8S015P4",
+   "call_made_et": null,
+   "stake_rule": "RABBIT-A priced $0.1576 \u2014 target +$0.0490 (1% of pot $4.90) at ask 0.72, win streak 1, succession x1.250, overdue x1.00 (q 0.2179, due >=5, deep >=10), trial cum_pl -0.9077",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-11-30T18:15:00Z",
+   "window_et": "1:15 PM\u20131:20 PM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.1576,
+   "entry_price": 0.73,
+   "shares": 0.22,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E1T1F8S015P4",
+   "call_made_et": null,
+   "stake_rule": "RABBIT-A priced $0.1576 \u2014 target +$0.0490 (1% of pot $4.90) at ask 0.72, win streak 1, succession x1.250, overdue x1.00 (q 0.2179, due >=5, deep >=10), trial cum_pl -0.9077",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -81,13 +125,29 @@
   "record": {
    "w": 280,
    "l": 78,
-   "played": 358
+   "played": 359
   },
-  "pot": 4.9033,
+  "pot": 4.7457,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY DOWN @ 73c \u00b7 $0.1576",
+   "side": "down",
+   "pct": null,
+   "t_et": "1:15 PM\u20131:20 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 75.1% @ 74c",
+   "side": "down",
+   "pct": 75.1,
+   "t_et": "1:16:40 PM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
@@ -151,22 +211,6 @@
    "side": "up",
    "pct": null,
    "t_et": "12:50 PM\u201312:55 PM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "DOWN \u2014 WIN +0.0588",
-   "side": "down",
-   "pct": null,
-   "t_et": "12:45 PM\u201312:50 PM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY DOWN @ 79c \u00b7 $0.2132",
-   "side": "down",
-   "pct": null,
-   "t_et": "12:45 PM\u201312:50 PM ET"
   }
  ]
 }
