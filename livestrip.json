@@ -1,59 +1,40 @@
 {
- "built_at": "2026-11-30T14:03:04Z",
- "built_et": "9:03:04 AM ET",
+ "built_at": "2026-11-30T14:06:09Z",
+ "built_et": "9:06:09 AM ET",
  "window": {
-  "start": "2026-11-30T14:00:00Z",
-  "start_ep": 1796047200,
-  "end_ep": 1796047500,
-  "label_et": "9:00 AM\u20139:05 AM ET",
-  "ptb": 59058.744999999995,
+  "start": "2026-11-30T14:05:00Z",
+  "start_ep": 1796047500,
+  "end_ep": 1796047800,
+  "label_et": "9:05 AM\u20139:10 AM ET",
+  "ptb": 59000.435,
   "path": [
    [
-    65,
-    59058.744999999995
+    29,
+    59000.435
    ],
    [
-    104,
-    59009.015
-   ],
-   [
-    138,
-    59016.71000000001
-   ],
-   [
-    171,
-    58991.015
+    68,
+    58940.990000000005
    ]
   ],
-  "up_mid": 0.035,
-  "down_mid": 0.965
+  "up_mid": 0.255,
+  "down_mid": 0.805
  },
  "terry": {
-  "window_et": "9:00 AM\u20139:05 AM ET",
+  "window_et": "9:05 AM\u20139:10 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 3.9,
-   "since_et": "9:00:01 AM ET"
+   "probability": 15.8,
+   "since_et": "9:05:02 AM ET"
   },
   "first_call": null,
-  "lock": {
-   "side": "down",
-   "probability": 95.5,
-   "at": "2026-11-30T14:02:33Z",
-   "at_et": "9:02:33 AM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": 0.03,
-   "down": 0.98
+   "up": 0.18,
+   "down": 0.83
   },
-  "last_window": {
-   "window": "2026-11-30T13:55:00Z",
-   "window_et": "8:55 AM\u20139:00 AM ET",
-   "lock_side": "down",
-   "lock_pct": 93.5,
-   "result_side": null
-  },
-  "built_et": "9:03:08 AM ET"
+  "last_window": null,
+  "built_et": "9:06:14 AM ET"
  },
  "lane": {
   "current": null,
@@ -112,14 +93,6 @@
  },
  "tape": [
   {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 95.5%",
-   "side": "down",
-   "pct": 95.5,
-   "t_et": "9:02:33 AM ET"
-  },
-  {
    "kind": "result",
    "who": "OUR LANE",
    "text": "UP \u2014 LOSS -0.2280",
@@ -133,14 +106,6 @@
    "text": "AUTO-BUY UP @ 76c \u00b7 $0.2222",
    "side": "up",
    "pct": null,
-   "t_et": "8:55 AM\u20139:00 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 93.5%",
-   "side": "down",
-   "pct": 93.5,
    "t_et": "8:55 AM\u20139:00 AM ET"
   },
   {
