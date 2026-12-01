@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T05:06:41Z",
- "built_et": "12:06:41 AM ET",
+ "built_at": "2026-12-01T05:08:01Z",
+ "built_et": "12:08:01 AM ET",
  "window": {
   "start": "2026-12-01T05:05:00Z",
   "start_ep": 1796101500,
@@ -11,16 +11,28 @@
    [
     66,
     60485.07
+   ],
+   [
+    108,
+    60447.215
+   ],
+   [
+    135,
+    60451.155
+   ],
+   [
+    167,
+    60433.965
    ]
   ],
-  "up_mid": 0.455,
-  "down_mid": 0.455
+  "up_mid": 0.145,
+  "down_mid": 0.885
  },
  "terry": {
   "window_et": "12:05 AM\u201312:10 AM ET",
   "lean": {
    "side": "down",
-   "probability": 18.3,
+   "probability": 20.8,
    "since_et": "12:06:37 AM ET"
   },
   "first_call": {
@@ -42,27 +54,57 @@
    "lock_pct": 95.0,
    "result_side": null
   },
-  "built_et": "12:06:45 AM ET"
+  "built_et": "12:08:03 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-01T05:00:00Z",
-   "window_et": "12:00 AM\u201312:05 AM ET",
+  "current": {
+   "window": "2026-12-01T05:05:00Z",
+   "window_et": "12:05 AM\u201312:10 AM ET",
    "status": "PLAYED",
    "side": "down",
-   "stake": 0.5319,
-   "entry_price": 0.87,
-   "shares": 0.66,
-   "result": "WIN",
-   "profit": 0.0858,
-   "payout": 0.66,
-   "order_id": "E238R5S015P5",
+   "stake": 0.1406,
+   "entry_price": 0.73,
+   "shares": 0.18,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E23B1DMG15P4",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.5319 \u2014 solve on whole bank $16.64 (2 tokens) at ladder TF 1.00%, ask 0.81, win streak 12, succession x3.000, overdue x0.25 (q 0.2222, due >=5, deep >=9), run cum_pl +0.4299",
+   "stake_rule": "GROWTH priced $0.1406 \u2014 solve on whole bank $16.80 (2 tokens) at ladder TF 1.00%, ask 0.77, win streak 13, succession x1.000 (confidence floor: Terry 78.09% < 80%), overdue x0.25 (q 0.2217, due >=5, deep >=10), run cum_pl +0.5938",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-12-01T05:05:00Z",
+   "window_et": "12:05 AM\u201312:10 AM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.1406,
+   "entry_price": 0.73,
+   "shares": 0.18,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E23B1DMG15P4",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.1406 \u2014 solve on whole bank $16.80 (2 tokens) at ladder TF 1.00%, ask 0.77, win streak 13, succession x1.000 (confidence floor: Terry 78.09% < 80%), overdue x0.25 (q 0.2217, due >=5, deep >=10), run cum_pl +0.5938",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-12-01T05:05:00Z",
+   "window_et": "12:05 AM\u201312:10 AM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.1406,
+   "entry_price": 0.73,
+   "shares": 0.18,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E23B1DMG15P4",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.1406 \u2014 solve on whole bank $16.80 (2 tokens) at ladder TF 1.00%, ask 0.77, win streak 13, succession x1.000 (confidence floor: Terry 78.09% < 80%), overdue x0.25 (q 0.2217, due >=5, deep >=10), run cum_pl +0.5938",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -93,13 +135,21 @@
   "record": {
    "w": 358,
    "l": 102,
-   "played": 460
+   "played": 461
   },
-  "pot": 3.8277,
+  "pot": 3.6963,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY DOWN @ 73c \u00b7 $0.1406",
+   "side": "down",
+   "pct": null,
+   "t_et": "12:05 AM\u201312:10 AM ET"
+  },
   {
    "kind": "first_call",
    "who": "TERRY",
@@ -179,22 +229,6 @@
    "side": "down",
    "pct": null,
    "t_et": "11:45 PM\u201311:50 PM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "UP \u2014 WIN +0.0130",
-   "side": "up",
-   "pct": null,
-   "t_et": "11:40 PM\u201311:45 PM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 46c \u00b7 $0.05",
-   "side": "up",
-   "pct": null,
-   "t_et": "11:40 PM\u201311:45 PM ET"
   }
  ]
 }
