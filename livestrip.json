@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T12:05:32Z",
- "built_et": "7:05:32 AM ET",
+ "built_at": "2026-12-01T12:06:52Z",
+ "built_et": "7:06:52 AM ET",
  "window": {
   "start": "2026-12-01T12:05:00Z",
   "start_ep": 1796126700,
@@ -11,26 +11,40 @@
    [
     23,
     61183.94
+   ],
+   [
+    60,
+    61210.225000000006
+   ],
+   [
+    90,
+    61218.695
    ]
   ],
-  "up_mid": 0.635,
-  "down_mid": 0.365
+  "up_mid": 0.885,
+  "down_mid": 0.115
  },
  "terry": {
   "window_et": "7:05 AM\u20137:10 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 70.8,
+   "probability": 97.2,
    "since_et": "7:05:03 AM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.7,
-   "down": 0.31
+   "up": 0.98,
+   "down": 0.03
   },
-  "last_window": null,
-  "built_et": "7:05:36 AM ET"
+  "last_window": {
+   "window": "2026-12-01T12:00:00Z",
+   "window_et": "7:00 AM\u20137:05 AM ET",
+   "lock_side": "down",
+   "lock_pct": 97.5,
+   "result_side": null
+  },
+  "built_et": "7:06:55 AM ET"
  },
  "lane": {
   "current": null,
@@ -42,9 +56,9 @@
    "stake": 0.6371,
    "entry_price": 0.83,
    "shares": 0.81,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "LOSS",
+   "profit": -0.6723,
+   "payout": 0.0,
    "order_id": "E2997TV015PB",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.6371 \u2014 solve on whole bank $16.94 (2 tokens) at ladder TF 1.00%, ask 0.79, win streak 2, succession x1.000 (confidence floor: Terry 75.95% < 80%), overdue x1.00 (q 0.2190, due >=5, deep >=10), run cum_pl -1.1704",
@@ -80,7 +94,7 @@
   },
   "record": {
    "w": 410,
-   "l": 115,
+   "l": 116,
    "played": 526
   },
   "pot": 3.1362,
@@ -89,11 +103,27 @@
  },
  "tape": [
   {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 LOSS -0.6723",
+   "side": "up",
+   "pct": null,
+   "t_et": "7:00 AM\u20137:05 AM ET"
+  },
+  {
    "kind": "play",
    "who": "OUR LANE",
    "text": "AUTO-BUY UP @ 83c \u00b7 $0.6371",
    "side": "up",
    "pct": null,
+   "t_et": "7:00 AM\u20137:05 AM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK DOWN 97.5%",
+   "side": "down",
+   "pct": 97.5,
    "t_et": "7:00 AM\u20137:05 AM ET"
   },
   {
