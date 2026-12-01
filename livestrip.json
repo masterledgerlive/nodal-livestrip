@@ -1,61 +1,45 @@
 {
- "built_at": "2026-12-01T17:53:07Z",
- "built_et": "12:53:07 PM ET",
+ "built_at": "2026-12-01T17:56:01Z",
+ "built_et": "12:56:01 PM ET",
  "window": {
-  "start": "2026-12-01T17:50:00Z",
-  "start_ep": 1796147400,
-  "end_ep": 1796147700,
-  "label_et": "12:50 PM\u201312:55 PM ET",
-  "ptb": 60581.29,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "start": "2026-12-01T17:55:00Z",
+  "start_ep": 1796147700,
+  "end_ep": 1796148000,
+  "label_et": "12:55 PM\u20131:00 PM ET",
+  "ptb": 60569.685,
+  "path": [
+   [
+    57,
+    60569.685
+   ]
+  ],
+  "up_mid": 0.645,
+  "down_mid": 0.42
  },
  "terry": {
-  "window_et": "12:50 PM\u201312:55 PM ET",
+  "window_et": "12:55 PM\u20131:00 PM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 48.1,
-   "since_et": "12:53:10 PM ET"
+   "probability": 64.2,
+   "since_et": "12:55:01 PM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 77.9,
-   "ask": 0.75,
-   "at": "2026-12-01T17:51:29Z",
-   "at_et": "12:51:29 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.48,
-   "down": 0.53
+   "up": 0.66,
+   "down": 0.35
   },
   "last_window": {
-   "window": "2026-12-01T17:45:00Z",
-   "window_et": "12:45 PM\u201312:50 PM ET",
-   "lock_side": "down",
-   "lock_pct": 94.5,
-   "result_side": null
-  },
-  "built_et": "12:53:15 PM ET"
- },
- "lane": {
-  "current": {
    "window": "2026-12-01T17:50:00Z",
    "window_et": "12:50 PM\u201312:55 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.2911,
-   "entry_price": 0.7,
-   "shares": 0.44,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E2E9QVDG15P5",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2911 \u2014 solve on whole bank $15.00 (2 tokens) at ladder TF 1.00%, ask 0.66, win streak 3, succession x1.000 (confidence floor: Terry 77.90% < 80%), overdue x1.00 (q 0.2290, due >=5, deep >=9), run cum_pl -3.0883",
-   "replay_spent": null
+   "lock_side": "down",
+   "lock_pct": 98.0,
+   "result_side": null
   },
+  "built_et": "12:56:05 PM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-01T17:50:00Z",
    "window_et": "12:50 PM\u201312:55 PM ET",
@@ -64,30 +48,15 @@
    "stake": 0.2911,
    "entry_price": 0.7,
    "shares": 0.44,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "LOSS",
+   "profit": -0.308,
+   "payout": 0.0,
    "order_id": "E2E9QVDG15P5",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.2911 \u2014 solve on whole bank $15.00 (2 tokens) at ladder TF 1.00%, ask 0.66, win streak 3, succession x1.000 (confidence floor: Terry 77.90% < 80%), overdue x1.00 (q 0.2290, due >=5, deep >=9), run cum_pl -3.0883",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-01T17:50:00Z",
-   "window_et": "12:50 PM\u201312:55 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.2911,
-   "entry_price": 0.7,
-   "shares": 0.44,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E2E9QVDG15P5",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2911 \u2014 solve on whole bank $15.00 (2 tokens) at ladder TF 1.00%, ask 0.66, win streak 3, succession x1.000 (confidence floor: Terry 77.90% < 80%), overdue x1.00 (q 0.2290, due >=5, deep >=9), run cum_pl -3.0883",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -117,14 +86,22 @@
   },
   "record": {
    "w": 441,
-   "l": 131,
+   "l": 132,
    "played": 573
   },
-  "pot": 1.6318,
+  "pot": 1.5348,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 LOSS -0.3080",
+   "side": "up",
+   "pct": null,
+   "t_et": "12:50 PM\u201312:55 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
@@ -134,12 +111,12 @@
    "t_et": "12:50 PM\u201312:55 PM ET"
   },
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL UP 77.9% @ 75c",
-   "side": "up",
-   "pct": 77.9,
-   "t_et": "12:51:29 PM ET"
+   "text": "last window LOCK DOWN 98.0%",
+   "side": "down",
+   "pct": 98.0,
+   "t_et": "12:50 PM\u201312:55 PM ET"
   },
   {
    "kind": "result",
@@ -155,14 +132,6 @@
    "text": "AUTO-BUY DOWN @ 93c \u00b7 $3.0",
    "side": "down",
    "pct": null,
-   "t_et": "12:45 PM\u201312:50 PM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 94.5%",
-   "side": "down",
-   "pct": 94.5,
    "t_et": "12:45 PM\u201312:50 PM ET"
   },
   {
