@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T18:36:42Z",
- "built_et": "1:36:42 PM ET",
+ "built_at": "2026-12-01T18:38:16Z",
+ "built_et": "1:38:16 PM ET",
  "window": {
   "start": "2026-12-01T18:35:00Z",
   "start_ep": 1796150100,
@@ -15,16 +15,28 @@
    [
     55,
     60569.645
+   ],
+   [
+    109,
+    60619.575
+   ],
+   [
+    140,
+    60603.335
+   ],
+   [
+    189,
+    60593.47
    ]
   ],
-  "up_mid": 0.59,
-  "down_mid": 0.395
+  "up_mid": 0.835,
+  "down_mid": 0.14
  },
  "terry": {
   "window_et": "1:35 PM\u20131:40 PM ET",
   "lean": {
    "side": "up",
-   "probability": 91.2,
+   "probability": 97.5,
    "since_et": "1:36:30 PM ET"
   },
   "first_call": {
@@ -34,13 +46,24 @@
    "at": "2026-12-01T18:36:30Z",
    "at_et": "1:36:30 PM ET"
   },
-  "lock": null,
-  "asks": {
-   "up": 0.89,
-   "down": 0.12
+  "lock": {
+   "side": "up",
+   "probability": 93.5,
+   "at": "2026-12-01T18:38:14Z",
+   "at_et": "1:38:14 PM ET"
   },
-  "last_window": null,
-  "built_et": "1:36:48 PM ET"
+  "asks": {
+   "up": 0.98,
+   "down": 0.03
+  },
+  "last_window": {
+   "window": "2026-12-01T18:30:00Z",
+   "window_et": "1:30 PM\u20131:35 PM ET",
+   "lock_side": "up",
+   "lock_pct": 93.5,
+   "result_side": null
+  },
+  "built_et": "1:38:22 PM ET"
  },
  "lane": {
   "current": {
@@ -123,7 +146,7 @@
    "l": 132,
    "played": 582
   },
-  "pot": 1.8726,
+  "pot": 1.1226,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
@@ -135,6 +158,14 @@
    "side": "up",
    "pct": null,
    "t_et": "1:35 PM\u20131:40 PM ET"
+  },
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 93.5%",
+   "side": "up",
+   "pct": 93.5,
+   "t_et": "1:38:14 PM ET"
   },
   {
    "kind": "first_call",
@@ -158,6 +189,14 @@
    "text": "AUTO-BUY UP @ 93c \u00b7 $0.8367",
    "side": "up",
    "pct": null,
+   "t_et": "1:30 PM\u20131:35 PM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 93.5%",
+   "side": "up",
+   "pct": 93.5,
    "t_et": "1:30 PM\u20131:35 PM ET"
   },
   {
