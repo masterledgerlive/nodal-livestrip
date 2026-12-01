@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T04:36:14Z",
- "built_et": "11:36:14 PM ET",
+ "built_at": "2026-12-01T04:37:29Z",
+ "built_et": "11:37:29 PM ET",
  "window": {
   "start": "2026-12-01T04:35:00Z",
   "start_ep": 1796099700,
@@ -15,23 +15,31 @@
    [
     65,
     60506.74
+   ],
+   [
+    103,
+    60469.2
+   ],
+   [
+    130,
+    60459.3
    ]
   ],
-  "up_mid": 0.335,
-  "down_mid": 0.715
+  "up_mid": 0.085,
+  "down_mid": 0.935
  },
  "terry": {
   "window_et": "11:35 PM\u201311:40 PM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 21.4,
+   "probability": 5.8,
    "since_et": "11:35:00 PM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.21,
-   "down": 0.8
+   "up": 0.04,
+   "down": 0.97
   },
   "last_window": {
    "window": "2026-12-01T04:30:00Z",
@@ -40,7 +48,7 @@
    "lock_pct": 94.5,
    "result_side": null
   },
-  "built_et": "11:36:18 PM ET"
+  "built_et": "11:37:32 PM ET"
  },
  "lane": {
   "current": null,
@@ -52,9 +60,9 @@
    "stake": 0.4971,
    "entry_price": 0.86,
    "shares": 0.58,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.0812,
+   "payout": 0.58,
    "order_id": "E22V003G15P2",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.4971 \u2014 solve on whole bank $16.19 (2 tokens) at ladder TF 1.00%, ask 0.86, win streak 8, succession x1.000 (confidence floor: Terry 78.60% < 80%), overdue x0.50 (q 0.2247, due >=5, deep >=9), run cum_pl -0.2162",
@@ -89,15 +97,23 @@
    }
   },
   "record": {
-   "w": 352,
+   "w": 353,
    "l": 102,
    "played": 455
   },
-  "pot": 2.7162,
+  "pot": 3.2945,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 WIN +0.0812",
+   "side": "up",
+   "pct": null,
+   "t_et": "11:30 PM\u201311:35 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
