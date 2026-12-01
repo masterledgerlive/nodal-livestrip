@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T11:46:52Z",
- "built_et": "6:46:52 AM ET",
+ "built_at": "2026-12-01T11:48:56Z",
+ "built_et": "6:48:56 AM ET",
  "window": {
   "start": "2026-12-01T11:45:00Z",
   "start_ep": 1796125500,
@@ -15,16 +15,28 @@
    [
     92,
     61245.445
+   ],
+   [
+    129,
+    61237.325
+   ],
+   [
+    175,
+    61167.07
+   ],
+   [
+    226,
+    61179.130000000005
    ]
   ],
-  "up_mid": 0.37,
-  "down_mid": 0.555
+  "up_mid": 0.545,
+  "down_mid": 0.455
  },
  "terry": {
   "window_et": "6:45 AM\u20136:50 AM ET",
   "lean": {
    "side": "down",
-   "probability": 25.0,
+   "probability": 0.9,
    "since_et": "6:46:46 AM ET"
   },
   "first_call": {
@@ -34,30 +46,50 @@
    "at": "2026-12-01T11:46:46Z",
    "at_et": "6:46:46 AM ET"
   },
-  "lock": null,
+  "lock": {
+   "side": "down",
+   "probability": 96.5,
+   "at": "2026-12-01T11:47:36Z",
+   "at_et": "6:47:36 AM ET"
+  },
   "asks": {
-   "up": 0.37,
-   "down": 0.64
+   "up": 0.01,
+   "down": null
   },
   "last_window": null,
-  "built_et": "6:46:58 AM ET"
+  "built_et": "6:49:00 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-01T11:40:00Z",
-   "window_et": "6:40 AM\u20136:45 AM ET",
+  "current": {
+   "window": "2026-12-01T11:45:00Z",
+   "window_et": "6:45 AM\u20136:50 AM ET",
    "status": "EXITED_30",
    "side": "down",
-   "stake": 0.4603,
-   "entry_price": 0.68,
-   "shares": 0.62,
+   "stake": 0.2938,
+   "entry_price": 0.61,
+   "shares": 0.46,
    "result": "WIN",
-   "profit": 0.2529,
-   "payout": 0.6745,
-   "order_id": "E290308015P4",
+   "profit": 0.138,
+   "payout": 0.4186,
+   "order_id": "E2927STG15PA",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.4603 \u2014 solve on whole bank $16.17 (2 tokens) at ladder TF 1.00%, ask 0.74, win streak 1, succession x1.000 (confidence floor: Terry 76.03% < 80%), overdue x1.00 (q 0.2203, due >=5, deep >=10), run cum_pl -1.8335",
+   "stake_rule": "GROWTH priced $0.2938 \u2014 solve on whole bank $16.53 (2 tokens) at ladder TF 1.00%, ask 0.64, win streak 1, succession x1.000 (confidence floor: Terry 76.05% < 80%), overdue x1.00 (q 0.2199, due >=5, deep >=10), run cum_pl -1.5212",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-01T11:45:00Z",
+   "window_et": "6:45 AM\u20136:50 AM ET",
+   "status": "EXITED_30",
+   "side": "down",
+   "stake": 0.2938,
+   "entry_price": 0.61,
+   "shares": 0.46,
+   "result": "WIN",
+   "profit": 0.138,
+   "payout": 0.4186,
+   "order_id": "E2927STG15PA",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.2938 \u2014 solve on whole bank $16.53 (2 tokens) at ladder TF 1.00%, ask 0.64, win streak 1, succession x1.000 (confidence floor: Terry 76.05% < 80%), overdue x1.00 (q 0.2199, due >=5, deep >=10), run cum_pl -1.5212",
    "replay_spent": null
   },
   "position": null,
@@ -89,15 +121,39 @@
    }
   },
   "record": {
-   "w": 408,
+   "w": 409,
    "l": 115,
-   "played": 523
+   "played": 524
   },
-  "pot": 3.3994,
+  "pot": 3.5506,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 WIN +0.1380",
+   "side": "down",
+   "pct": null,
+   "t_et": "6:45 AM\u20136:50 AM ET"
+  },
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY DOWN @ 61c \u00b7 $0.2938",
+   "side": "down",
+   "pct": null,
+   "t_et": "6:45 AM\u20136:50 AM ET"
+  },
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 96.5%",
+   "side": "down",
+   "pct": 96.5,
+   "t_et": "6:47:36 AM ET"
+  },
   {
    "kind": "first_call",
    "who": "TERRY",
@@ -169,22 +225,6 @@
    "side": "up",
    "pct": null,
    "t_et": "6:25 AM\u20136:30 AM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "DOWN \u2014 WIN +0.0975",
-   "side": "down",
-   "pct": null,
-   "t_et": "6:20 AM\u20136:25 AM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY DOWN @ 85c \u00b7 $0.5724",
-   "side": "down",
-   "pct": null,
-   "t_et": "6:20 AM\u20136:25 AM ET"
   }
  ]
 }
