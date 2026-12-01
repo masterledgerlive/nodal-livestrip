@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T10:21:23Z",
- "built_et": "5:21:23 AM ET",
+ "built_at": "2026-12-01T10:23:28Z",
+ "built_et": "5:23:28 AM ET",
  "window": {
   "start": "2026-12-01T10:20:00Z",
   "start_ep": 1796120400,
@@ -15,46 +15,96 @@
    [
     88,
     61061.8
+   ],
+   [
+    127,
+    61060.935
+   ],
+   [
+    181,
+    61071.14
    ]
   ],
-  "up_mid": 0.805,
-  "down_mid": 0.195
+  "up_mid": 0.865,
+  "down_mid": 0.11
  },
  "terry": {
   "window_et": "5:20 AM\u20135:25 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 59.8,
-   "since_et": "5:20:03 AM ET"
+   "side": "up",
+   "probability": 89.8,
+   "since_et": "5:22:05 AM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 78.6,
+   "ask": 0.78,
+   "at": "2026-12-01T10:22:05Z",
+   "at_et": "5:22:05 AM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.6,
-   "down": 0.42
+   "up": 0.88,
+   "down": 0.14
   },
-  "last_window": null,
-  "built_et": "5:21:31 AM ET"
+  "last_window": {
+   "window": "2026-12-01T10:15:00Z",
+   "window_et": "5:15 AM\u20135:20 AM ET",
+   "lock_side": "up",
+   "lock_pct": 97.5,
+   "result_side": null
+  },
+  "built_et": "5:23:32 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-01T09:55:00Z",
-   "window_et": "4:55 AM\u20135:00 AM ET",
-   "status": "NO_PLAY",
-   "side": null,
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
+  "current": {
+   "window": "2026-12-01T10:20:00Z",
+   "window_et": "5:20 AM\u20135:25 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.7532,
+   "entry_price": 0.9,
+   "shares": 0.91,
    "result": null,
    "profit": null,
    "payout": null,
-   "order_id": null,
+   "order_id": "E27VFJX015P2",
    "call_made_et": null,
-   "stake_rule": null,
+   "stake_rule": "GROWTH priced $0.7532 \u2014 solve on whole bank $15.43 (2 tokens) at ladder TF 1.00%, ask 0.83, win streak 0, succession x1.000 (confidence floor: Terry 78.57% < 80%), overdue x1.00 (q 0.2200, due >=5, deep >=10), run cum_pl -2.2826",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-12-01T10:20:00Z",
+   "window_et": "5:20 AM\u20135:25 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.7532,
+   "entry_price": 0.9,
+   "shares": 0.91,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E27VFJX015P2",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.7532 \u2014 solve on whole bank $15.43 (2 tokens) at ladder TF 1.00%, ask 0.83, win streak 0, succession x1.000 (confidence floor: Terry 78.57% < 80%), overdue x1.00 (q 0.2200, due >=5, deep >=10), run cum_pl -2.2826",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-12-01T10:20:00Z",
+   "window_et": "5:20 AM\u20135:25 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.7532,
+   "entry_price": 0.9,
+   "shares": 0.91,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E27VFJX015P2",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.7532 \u2014 solve on whole bank $15.43 (2 tokens) at ladder TF 1.00%, ask 0.83, win streak 0, succession x1.000 (confidence floor: Terry 78.57% < 80%), overdue x1.00 (q 0.2200, due >=5, deep >=10), run cum_pl -2.2826",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -85,13 +135,37 @@
   "record": {
    "w": 397,
    "l": 112,
-   "played": 509
+   "played": 510
   },
-  "pot": 2.2154,
+  "pot": 1.4622,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 90c \u00b7 $0.7532",
+   "side": "up",
+   "pct": null,
+   "t_et": "5:20 AM\u20135:25 AM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 78.6% @ 78c",
+   "side": "up",
+   "pct": 78.6,
+   "t_et": "5:22:05 AM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 97.5%",
+   "side": "up",
+   "pct": 97.5,
+   "t_et": "5:15 AM\u20135:20 AM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
