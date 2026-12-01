@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T08:26:04Z",
- "built_et": "3:26:04 AM ET",
+ "built_at": "2026-12-01T08:27:46Z",
+ "built_et": "3:27:46 AM ET",
  "window": {
   "start": "2026-12-01T08:25:00Z",
   "start_ep": 1796113500,
@@ -11,10 +11,22 @@
    [
     36,
     60541.35
+   ],
+   [
+    82,
+    60510.68
+   ],
+   [
+    120,
+    60546.61
+   ],
+   [
+    163,
+    60608.8
    ]
   ],
-  "up_mid": 0.285,
-  "down_mid": 0.735
+  "up_mid": 0.745,
+  "down_mid": 0.195
  },
  "terry": {
   "window_et": "3:25 AM\u20133:30 AM ET",
@@ -33,24 +45,54 @@
   "built_et": "3:26:09 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-01T08:20:00Z",
-   "window_et": "3:20 AM\u20133:25 AM ET",
+  "current": {
+   "window": "2026-12-01T08:25:00Z",
+   "window_et": "3:25 AM\u20133:30 AM ET",
    "status": "PLAYED",
    "side": "down",
-   "stake": 0.9458,
-   "entry_price": 0.87,
-   "shares": 1.09,
-   "result": "WIN",
-   "profit": 0.1417,
-   "payout": 1.09,
-   "order_id": "E264K3HG15P5",
+   "stake": 0.8747,
+   "entry_price": 0.86,
+   "shares": 1.02,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E266GCVG15PA",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.9458 \u2014 solve on whole bank $18.84 (3 tokens) at ladder TF 1.00%, ask 0.87, win streak 17, succession x3.000, overdue x0.25 (q 0.2154, due >=5, deep >=10), run cum_pl +1.4688",
+   "stake_rule": "GROWTH priced $0.8747 \u2014 solve on whole bank $18.99 (3 tokens) at ladder TF 1.00%, ask 0.86, win streak 18, succession x3.000, overdue x0.25 (q 0.2150, due >=5, deep >=10), run cum_pl +1.6105",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-12-01T08:25:00Z",
+   "window_et": "3:25 AM\u20133:30 AM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.8747,
+   "entry_price": 0.86,
+   "shares": 1.02,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E266GCVG15PA",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.8747 \u2014 solve on whole bank $18.99 (3 tokens) at ladder TF 1.00%, ask 0.86, win streak 18, succession x3.000, overdue x0.25 (q 0.2150, due >=5, deep >=10), run cum_pl +1.6105",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-12-01T08:25:00Z",
+   "window_et": "3:25 AM\u20133:30 AM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.8747,
+   "entry_price": 0.86,
+   "shares": 1.02,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E266GCVG15PA",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.8747 \u2014 solve on whole bank $18.99 (3 tokens) at ladder TF 1.00%, ask 0.86, win streak 18, succession x3.000, overdue x0.25 (q 0.2150, due >=5, deep >=10), run cum_pl +1.6105",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -81,13 +123,21 @@
   "record": {
    "w": 387,
    "l": 106,
-   "played": 493
+   "played": 494
   },
-  "pot": 5.8986,
+  "pot": 4.7431,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY DOWN @ 86c \u00b7 $0.8747",
+   "side": "down",
+   "pct": null,
+   "t_et": "3:25 AM\u20133:30 AM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
@@ -151,22 +201,6 @@
    "side": "up",
    "pct": null,
    "t_et": "3:00 AM\u20133:05 AM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "UP \u2014 WIN +0.0475",
-   "side": "up",
-   "pct": null,
-   "t_et": "2:55 AM\u20133:00 AM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 75c \u00b7 $0.1399",
-   "side": "up",
-   "pct": null,
-   "t_et": "2:55 AM\u20133:00 AM ET"
   }
  ]
 }
