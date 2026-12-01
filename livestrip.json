@@ -1,104 +1,62 @@
 {
- "built_at": "2026-12-01T04:48:41Z",
- "built_et": "11:48:41 PM ET",
+ "built_at": "2026-12-01T04:50:31Z",
+ "built_et": "11:50:31 PM ET",
  "window": {
-  "start": "2026-12-01T04:45:00Z",
-  "start_ep": 1796100300,
-  "end_ep": 1796100600,
-  "label_et": "11:45 PM\u201311:50 PM ET",
-  "ptb": 60370.285,
+  "start": "2026-12-01T04:50:00Z",
+  "start_ep": 1796100600,
+  "end_ep": 1796100900,
+  "label_et": "11:50 PM\u201311:55 PM ET",
+  "ptb": 60351.7,
   "path": [
    [
-    37,
-    60370.285
-   ],
-   [
-    89,
-    60352.64
-   ],
-   [
-    138,
-    60373.45
-   ],
-   [
-    194,
-    60372.884999999995
+    29,
+    60351.7
    ]
   ],
-  "up_mid": 0.525,
-  "down_mid": 0.625
+  "up_mid": 0.44,
+  "down_mid": 0.59
  },
  "terry": {
-  "window_et": "11:45 PM\u201311:50 PM ET",
+  "window_et": "11:50 PM\u201311:55 PM ET",
   "lean": {
-   "side": "down",
-   "probability": 10.2,
-   "since_et": "11:48:07 PM ET"
+   "side": "uncertain",
+   "probability": 38.7,
+   "since_et": "11:50:02 PM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 84.4,
-   "ask": 0.75,
-   "at": "2026-12-01T04:46:29Z",
-   "at_et": "11:46:29 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.25,
-   "down": 0.76
+   "up": 0.47,
+   "down": 0.54
   },
-  "last_window": null,
-  "built_et": "11:48:49 PM ET"
+  "last_window": {
+   "window": "2026-12-01T04:45:00Z",
+   "window_et": "11:45 PM\u201311:50 PM ET",
+   "lock_side": "down",
+   "lock_pct": 96.0,
+   "result_side": null
+  },
+  "built_et": "11:50:33 PM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-01T04:45:00Z",
-   "window_et": "11:45 PM\u201311:50 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.5207,
-   "entry_price": 0.79,
-   "shares": 0.64,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E231TW2015PA",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.5207 \u2014 solve on whole bank $16.28 (2 tokens) at ladder TF 1.00%, ask 0.81, win streak 9, succession x3.000, overdue x0.25 (q 0.2237, due >=5, deep >=9), run cum_pl +0.0942",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
-   "window": "2026-12-01T04:45:00Z",
-   "window_et": "11:45 PM\u201311:50 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.5207,
-   "entry_price": 0.79,
-   "shares": 0.64,
+   "window": "2026-12-01T04:35:00Z",
+   "window_et": "11:35 PM\u201311:40 PM ET",
+   "status": "NO_PLAY",
+   "side": null,
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
-   "order_id": "E231TW2015PA",
+   "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.5207 \u2014 solve on whole bank $16.28 (2 tokens) at ladder TF 1.00%, ask 0.81, win streak 9, succession x3.000, overdue x0.25 (q 0.2237, due >=5, deep >=9), run cum_pl +0.0942",
+   "stake_rule": null,
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-01T04:45:00Z",
-   "window_et": "11:45 PM\u201311:50 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.5207,
-   "entry_price": 0.79,
-   "shares": 0.64,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E231TW2015PA",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.5207 \u2014 solve on whole bank $16.28 (2 tokens) at ladder TF 1.00%, ask 0.81, win streak 9, succession x3.000, overdue x0.25 (q 0.2237, due >=5, deep >=9), run cum_pl +0.0942",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -131,7 +89,7 @@
    "l": 102,
    "played": 457
   },
-  "pot": 2.7629,
+  "pot": 2.852,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
@@ -145,12 +103,12 @@
    "t_et": "11:45 PM\u201311:50 PM ET"
   },
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL DOWN 84.4% @ 75c",
+   "text": "last window LOCK DOWN 96.0%",
    "side": "down",
-   "pct": 84.4,
-   "t_et": "11:46:29 PM ET"
+   "pct": 96.0,
+   "t_et": "11:45 PM\u201311:50 PM ET"
   },
   {
    "kind": "result",
