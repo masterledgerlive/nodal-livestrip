@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T12:02:10Z",
- "built_et": "7:02:10 AM ET",
+ "built_at": "2026-12-01T12:03:51Z",
+ "built_et": "7:03:51 AM ET",
  "window": {
   "start": "2026-12-01T12:00:00Z",
   "start_ep": 1796126400,
@@ -23,17 +23,25 @@
    [
     130,
     61185.770000000004
+   ],
+   [
+    164,
+    61185.24
+   ],
+   [
+    206,
+    61176.7
    ]
   ],
-  "up_mid": 0.485,
-  "down_mid": 0.365
+  "up_mid": 0.535,
+  "down_mid": 0.545
  },
  "terry": {
   "window_et": "7:00 AM\u20137:05 AM ET",
   "lean": {
-   "side": "up",
-   "probability": 76.9,
-   "since_et": "7:02:09 AM ET"
+   "side": "down",
+   "probability": 37.0,
+   "since_et": "7:03:46 AM ET"
   },
   "first_call": {
    "side": "up",
@@ -44,8 +52,8 @@
   },
   "lock": null,
   "asks": {
-   "up": 0.78,
-   "down": 0.23
+   "up": 0.38,
+   "down": 0.63
   },
   "last_window": {
    "window": "2026-12-01T11:55:00Z",
@@ -54,27 +62,57 @@
    "lock_pct": 98.5,
    "result_side": null
   },
-  "built_et": "7:02:14 AM ET"
+  "built_et": "7:03:55 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-01T11:50:00Z",
-   "window_et": "6:50 AM\u20136:55 AM ET",
+  "current": {
+   "window": "2026-12-01T12:00:00Z",
+   "window_et": "7:00 AM\u20137:05 AM ET",
    "status": "PLAYED",
-   "side": "down",
-   "stake": 0.5913,
-   "entry_price": 0.72,
-   "shares": 0.76,
-   "result": "WIN",
-   "profit": 0.2128,
-   "payout": 0.76,
-   "order_id": "E294C1Z015P6",
+   "side": "up",
+   "stake": 0.6371,
+   "entry_price": 0.83,
+   "shares": 0.81,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E2997TV015PB",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.5913 \u2014 solve on whole bank $16.68 (2 tokens) at ladder TF 1.00%, ask 0.78, win streak 1, succession x1.000 (confidence floor: Terry 77.08% < 80%), overdue x1.00 (q 0.2195, due >=5, deep >=10), run cum_pl -1.3832",
+   "stake_rule": "GROWTH priced $0.6371 \u2014 solve on whole bank $16.94 (2 tokens) at ladder TF 1.00%, ask 0.79, win streak 2, succession x1.000 (confidence floor: Terry 75.95% < 80%), overdue x1.00 (q 0.2190, due >=5, deep >=10), run cum_pl -1.1704",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-12-01T12:00:00Z",
+   "window_et": "7:00 AM\u20137:05 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.6371,
+   "entry_price": 0.83,
+   "shares": 0.81,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E2997TV015PB",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.6371 \u2014 solve on whole bank $16.94 (2 tokens) at ladder TF 1.00%, ask 0.79, win streak 2, succession x1.000 (confidence floor: Terry 75.95% < 80%), overdue x1.00 (q 0.2190, due >=5, deep >=10), run cum_pl -1.1704",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-12-01T12:00:00Z",
+   "window_et": "7:00 AM\u20137:05 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.6371,
+   "entry_price": 0.83,
+   "shares": 0.81,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E2997TV015PB",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.6371 \u2014 solve on whole bank $16.94 (2 tokens) at ladder TF 1.00%, ask 0.79, win streak 2, succession x1.000 (confidence floor: Terry 75.95% < 80%), overdue x1.00 (q 0.2190, due >=5, deep >=10), run cum_pl -1.1704",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -105,13 +143,21 @@
   "record": {
    "w": 410,
    "l": 115,
-   "played": 525
+   "played": 526
   },
-  "pot": 3.8075,
+  "pot": 3.1362,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 83c \u00b7 $0.6371",
+   "side": "up",
+   "pct": null,
+   "t_et": "7:00 AM\u20137:05 AM ET"
+  },
   {
    "kind": "first_call",
    "who": "TERRY",
@@ -207,22 +253,6 @@
    "side": "down",
    "pct": null,
    "t_et": "6:30 AM\u20136:35 AM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "UP \u2014 WIN +0.2512",
-   "side": "up",
-   "pct": null,
-   "t_et": "6:25 AM\u20136:30 AM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 84c \u00b7 $1.337",
-   "side": "up",
-   "pct": null,
-   "t_et": "6:25 AM\u20136:30 AM ET"
   }
  ]
 }
