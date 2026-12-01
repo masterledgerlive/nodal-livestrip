@@ -1,81 +1,48 @@
 {
- "built_at": "2026-12-01T02:48:27Z",
- "built_et": "9:48:27 PM ET",
+ "built_at": "2026-12-01T02:50:18Z",
+ "built_et": "9:50:18 PM ET",
  "window": {
-  "start": "2026-12-01T02:45:00Z",
-  "start_ep": 1796093100,
-  "end_ep": 1796093400,
-  "label_et": "9:45 PM\u20139:50 PM ET",
-  "ptb": 60223.075,
-  "path": [
-   [
-    50,
-    60223.075
-   ],
-   [
-    97,
-    60215.45
-   ],
-   [
-    133,
-    60215.135
-   ],
-   [
-    169,
-    60214.145000000004
-   ],
-   [
-    203,
-    60234.75
-   ]
-  ],
-  "up_mid": 0.61,
-  "down_mid": 0.34
+  "start": "2026-12-01T02:50:00Z",
+  "start_ep": 1796093400,
+  "end_ep": 1796093700,
+  "label_et": "9:50 PM\u20139:55 PM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "9:45 PM\u20139:50 PM ET",
+  "window_et": "9:50 PM\u20139:55 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 79.2,
-   "since_et": "9:48:31 PM ET"
+   "side": "uncertain",
+   "probability": 87.6,
+   "since_et": "9:50:02 PM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 81.7,
-   "ask": 0.74,
-   "at": "2026-12-01T02:48:31Z",
-   "at_et": "9:48:31 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.79,
-   "down": 0.22
+   "up": 0.86,
+   "down": 0.16
   },
-  "last_window": {
-   "window": "2026-12-01T02:40:00Z",
-   "window_et": "9:40 PM\u20139:45 PM ET",
-   "lock_side": "down",
-   "lock_pct": 96.5,
-   "result_side": null
-  },
-  "built_et": "9:48:34 PM ET"
+  "last_window": null,
+  "built_et": "9:50:20 PM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-01T02:40:00Z",
-   "window_et": "9:40 PM\u20139:45 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.2713,
-   "entry_price": 0.63,
-   "shares": 0.44,
-   "result": "LOSS",
-   "profit": -0.2772,
-   "payout": 0.0,
-   "order_id": "E218W00015PB",
+   "window": "2026-12-01T02:35:00Z",
+   "window_et": "9:35 PM\u20139:40 PM ET",
+   "status": "NO_PLAY",
+   "side": null,
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2713 \u2014 solve on whole bank $16.63 (2 tokens) at ladder TF 1.00%, ask 0.62, win streak 0, succession x1.000 (confidence floor: Terry 78.58% < 80%), overdue x1.00 (q 0.2257, due >=5, deep >=9), run cum_pl +0.3543",
+   "stake_rule": null,
    "replay_spent": null
   },
   "position": null,
@@ -109,20 +76,20 @@
   "record": {
    "w": 343,
    "l": 101,
-   "played": 444
+   "played": 445
   },
-  "pot": 2.5437,
+  "pot": 1.9678,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
   {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 81.7% @ 74c",
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 82c \u00b7 $0.5759",
    "side": "up",
-   "pct": 81.7,
-   "t_et": "9:48:31 PM ET"
+   "pct": null,
+   "t_et": "9:45 PM\u20139:50 PM ET"
   },
   {
    "kind": "result",
@@ -141,14 +108,6 @@
    "t_et": "9:40 PM\u20139:45 PM ET"
   },
   {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 96.5%",
-   "side": "down",
-   "pct": 96.5,
-   "t_et": "9:40 PM\u20139:45 PM ET"
-  },
-  {
    "kind": "result",
    "who": "OUR LANE",
    "text": "UP \u2014 LOSS -1.2320",
@@ -163,38 +122,6 @@
    "side": "up",
    "pct": null,
    "t_et": "9:30 PM\u20139:35 PM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "UP \u2014 WIN +0.1938",
-   "side": "up",
-   "pct": null,
-   "t_et": "9:25 PM\u20139:30 PM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 94c \u00b7 $3.0",
-   "side": "up",
-   "pct": null,
-   "t_et": "9:25 PM\u20139:30 PM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "UP \u2014 WIN +0.1990",
-   "side": "up",
-   "pct": null,
-   "t_et": "9:10 PM\u20139:15 PM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 90c \u00b7 $1.7686",
-   "side": "up",
-   "pct": null,
-   "t_et": "9:10 PM\u20139:15 PM ET"
   }
  ]
 }
