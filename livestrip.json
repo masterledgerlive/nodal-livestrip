@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T12:12:29Z",
- "built_et": "7:12:29 AM ET",
+ "built_at": "2026-12-01T12:14:38Z",
+ "built_et": "7:14:38 AM ET",
  "window": {
   "start": "2026-12-01T12:10:00Z",
   "start_ep": 1796127000,
@@ -23,17 +23,29 @@
    [
     115,
     61267.075
+   ],
+   [
+    156,
+    61233.625
+   ],
+   [
+    192,
+    61228.630000000005
+   ],
+   [
+    248,
+    61226.825
    ]
   ],
-  "up_mid": 0.835,
-  "down_mid": 0.145
+  "up_mid": 0.695,
+  "down_mid": 0.245
  },
  "terry": {
   "window_et": "7:10 AM\u20137:15 AM ET",
   "lean": {
    "side": "up",
-   "probability": 72.0,
-   "since_et": "7:11:39 AM ET"
+   "probability": 94.8,
+   "since_et": "7:13:55 AM ET"
   },
   "first_call": {
    "side": "up",
@@ -42,13 +54,24 @@
    "at": "2026-12-01T12:11:39Z",
    "at_et": "7:11:39 AM ET"
   },
-  "lock": null,
-  "asks": {
-   "up": 0.75,
-   "down": 0.26
+  "lock": {
+   "side": "up",
+   "probability": 96.5,
+   "at": "2026-12-01T12:14:21Z",
+   "at_et": "7:14:21 AM ET"
   },
-  "last_window": null,
-  "built_et": "7:12:34 AM ET"
+  "asks": {
+   "up": null,
+   "down": 0.01
+  },
+  "last_window": {
+   "window": "2026-12-01T12:05:00Z",
+   "window_et": "7:05 AM\u20137:10 AM ET",
+   "lock_side": "up",
+   "lock_pct": 93.5,
+   "result_side": null
+  },
+  "built_et": "7:14:45 AM ET"
  },
  "lane": {
   "current": {
@@ -131,7 +154,7 @@
    "l": 116,
    "played": 528
   },
-  "pot": 2.7218,
+  "pot": 2.7724,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
@@ -143,6 +166,14 @@
    "side": "up",
    "pct": null,
    "t_et": "7:10 AM\u20137:15 AM ET"
+  },
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 96.5%",
+   "side": "up",
+   "pct": 96.5,
+   "t_et": "7:14:21 AM ET"
   },
   {
    "kind": "first_call",
@@ -166,6 +197,14 @@
    "text": "AUTO-BUY UP @ 89c \u00b7 $1.3159",
    "side": "up",
    "pct": null,
+   "t_et": "7:05 AM\u20137:10 AM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 93.5%",
+   "side": "up",
+   "pct": 93.5,
    "t_et": "7:05 AM\u20137:10 AM ET"
   },
   {
