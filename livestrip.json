@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T11:07:18Z",
- "built_et": "6:07:18 AM ET",
+ "built_at": "2026-12-01T11:09:00Z",
+ "built_et": "6:09:00 AM ET",
  "window": {
   "start": "2026-12-01T11:05:00Z",
   "start_ep": 1796123100,
@@ -23,46 +23,95 @@
    [
     141,
     61353.04
+   ],
+   [
+    174,
+    61319.354999999996
+   ],
+   [
+    211,
+    61359.455
    ]
   ],
-  "up_mid": 0.885,
-  "down_mid": 0.125
+  "up_mid": 0.945,
+  "down_mid": 0.035
  },
  "terry": {
   "window_et": "6:05 AM\u20136:10 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 82.9,
-   "since_et": "6:05:03 AM ET"
+   "side": "up",
+   "probability": 95.9,
+   "since_et": "6:07:49 AM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "up",
+   "probability": 82.2,
+   "ask": 0.77,
+   "at": "2026-12-01T11:07:49Z",
+   "at_et": "6:07:49 AM ET"
+  },
+  "lock": {
+   "side": "up",
+   "probability": 98.5,
+   "at": "2026-12-01T11:07:33Z",
+   "at_et": "6:07:33 AM ET"
+  },
   "asks": {
-   "up": 0.93,
-   "down": 0.08
+   "up": null,
+   "down": 0.01
   },
   "last_window": null,
-  "built_et": "6:07:21 AM ET"
+  "built_et": "6:09:06 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-01T11:00:00Z",
-   "window_et": "6:00 AM\u20136:05 AM ET",
+  "current": {
+   "window": "2026-12-01T11:05:00Z",
+   "window_et": "6:05 AM\u20136:10 AM ET",
    "status": "PLAYED",
    "side": "up",
-   "stake": 0.4277,
-   "entry_price": 0.81,
-   "shares": 0.58,
-   "result": "WIN",
-   "profit": 0.1102,
-   "payout": 0.58,
-   "order_id": "E28DJMVG15P1",
+   "stake": 0.6849,
+   "entry_price": 0.7,
+   "shares": 0.91,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E28GBV3G15P7",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.4277 \u2014 solve on whole bank $15.03 (2 tokens) at ladder TF 1.00%, ask 0.74, win streak 4, succession x1.000 (confidence floor: Terry 77.18% < 80%), overdue x1.00 (q 0.2214, due >=5, deep >=10), run cum_pl -2.8316",
+   "stake_rule": "GROWTH priced $0.6849 \u2014 solve on whole bank $15.22 (2 tokens) at ladder TF 1.00%, ask 0.75, win streak 5, succession x3.000, overdue x0.50 (q 0.2209, due >=5, deep >=10), run cum_pl -2.6400",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-12-01T11:05:00Z",
+   "window_et": "6:05 AM\u20136:10 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.6849,
+   "entry_price": 0.7,
+   "shares": 0.91,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E28GBV3G15P7",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.6849 \u2014 solve on whole bank $15.22 (2 tokens) at ladder TF 1.00%, ask 0.75, win streak 5, succession x3.000, overdue x0.50 (q 0.2209, due >=5, deep >=10), run cum_pl -2.6400",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-12-01T11:05:00Z",
+   "window_et": "6:05 AM\u20136:10 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.6849,
+   "entry_price": 0.7,
+   "shares": 0.91,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E28GBV3G15P7",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.6849 \u2014 solve on whole bank $15.22 (2 tokens) at ladder TF 1.00%, ask 0.75, win streak 5, succession x3.000, overdue x0.50 (q 0.2209, due >=5, deep >=10), run cum_pl -2.6400",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -93,13 +142,37 @@
   "record": {
    "w": 402,
    "l": 114,
-   "played": 516
+   "played": 517
   },
-  "pot": 2.0929,
+  "pot": 1.4559,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 70c \u00b7 $0.6849",
+   "side": "up",
+   "pct": null,
+   "t_et": "6:05 AM\u20136:10 AM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 82.2% @ 77c",
+   "side": "up",
+   "pct": 82.2,
+   "t_et": "6:07:49 AM ET"
+  },
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 98.5%",
+   "side": "up",
+   "pct": 98.5,
+   "t_et": "6:07:33 AM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
