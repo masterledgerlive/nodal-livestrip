@@ -1,32 +1,15 @@
 {
- "built_at": "2026-12-01T01:57:21Z",
- "built_et": "8:57:21 PM ET",
+ "built_at": "2026-12-01T02:00:04Z",
+ "built_et": "9:00:04 PM ET",
  "window": {
-  "start": "2026-12-01T01:55:00Z",
-  "start_ep": 1796090100,
-  "end_ep": 1796090400,
-  "label_et": "8:55 PM\u20139:00 PM ET",
-  "ptb": 59331.625,
-  "path": [
-   [
-    44,
-    59331.625
-   ],
-   [
-    69,
-    59322.765
-   ],
-   [
-    98,
-    59302.854999999996
-   ],
-   [
-    126,
-    59302.15
-   ]
-  ],
-  "up_mid": 0.295,
-  "down_mid": 0.67
+  "start": "2026-12-01T02:00:00Z",
+  "start_ep": 1796090400,
+  "end_ep": 1796090700,
+  "label_et": "9:00 PM\u20139:05 PM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
   "window_et": "8:55 PM\u20139:00 PM ET",
@@ -53,19 +36,19 @@
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-01T01:50:00Z",
-   "window_et": "8:50 PM\u20138:55 PM ET",
+   "window": "2026-12-01T01:55:00Z",
+   "window_et": "8:55 PM\u20139:00 PM ET",
    "status": "PLAYED",
-   "side": "down",
-   "stake": 0.2623,
-   "entry_price": 0.6494,
-   "shares": 0.35000000000000003,
-   "result": "LOSS",
-   "profit": -0.2273,
-   "payout": 0.0,
-   "order_id": "E20J59VG15P2",
+   "side": "up",
+   "stake": 0.3837,
+   "entry_price": 0.74,
+   "shares": 0.56,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E20MAXDG15P9",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2623 \u2014 solve on whole bank $18.43 (3 tokens) at ladder TF 1.00%, ask 0.74, win streak 5, succession x1.000 (confidence floor: Terry 77.15% < 80%), overdue x0.50 (q 0.2225, due >=5, deep >=9), run cum_pl +2.2420",
+   "stake_rule": "GROWTH priced $0.3837 \u2014 solve on whole bank $18.06 (3 tokens) at ladder TF 1.00%, ask 0.68, win streak 0, succession x1.000 (confidence floor: Terry 78.74% < 80%), overdue x1.00 (q 0.2243, due >=5, deep >=9), run cum_pl +1.8677",
    "replay_spent": null
   },
   "position": null,
@@ -99,13 +82,21 @@
   "record": {
    "w": 339,
    "l": 98,
-   "played": 437
+   "played": 438
   },
-  "pot": 4.3767,
+  "pot": 3.993,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 74c \u00b7 $0.3837",
+   "side": "up",
+   "pct": null,
+   "t_et": "8:55 PM\u20139:00 PM ET"
+  },
   {
    "kind": "first_call",
    "who": "TERRY",
