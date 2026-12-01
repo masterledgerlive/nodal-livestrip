@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-01T10:52:05Z",
- "built_et": "5:52:05 AM ET",
+ "built_at": "2026-12-01T10:54:05Z",
+ "built_et": "5:54:05 AM ET",
  "window": {
   "start": "2026-12-01T10:50:00Z",
   "start_ep": 1796122200,
@@ -15,16 +15,24 @@
    [
     120,
     61216.884999999995
+   ],
+   [
+    175,
+    61201.7
+   ],
+   [
+    241,
+    61162.805
    ]
   ],
-  "up_mid": 0.335,
-  "down_mid": 0.655
+  "up_mid": 0.485,
+  "down_mid": 0.515
  },
  "terry": {
   "window_et": "5:50 AM\u20135:55 AM ET",
   "lean": {
    "side": "down",
-   "probability": 24.7,
+   "probability": 0.5,
    "since_et": "5:52:11 AM ET"
   },
   "first_call": {
@@ -34,33 +42,68 @@
    "at": "2026-12-01T10:52:11Z",
    "at_et": "5:52:11 AM ET"
   },
-  "lock": null,
+  "lock": {
+   "side": "down",
+   "probability": 97.5,
+   "at": "2026-12-01T10:53:21Z",
+   "at_et": "5:53:21 AM ET"
+  },
   "asks": {
-   "up": 0.31,
-   "down": 0.7
+   "up": 0.01,
+   "down": null
   },
   "last_window": null,
-  "built_et": "5:52:12 AM ET"
+  "built_et": "5:54:12 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-01T10:45:00Z",
-   "window_et": "5:45 AM\u20135:50 AM ET",
+  "current": {
+   "window": "2026-12-01T10:50:00Z",
+   "window_et": "5:50 AM\u20135:55 AM ET",
    "status": "PLAYED",
-   "side": "up",
-   "stake": 0.6564,
-   "entry_price": 0.92,
-   "shares": 0.8,
-   "result": "WIN",
-   "profit": 0.064,
-   "payout": 0.8,
-   "order_id": "E287D96G15P4",
+   "side": "down",
+   "stake": 0.7066,
+   "entry_price": 0.82,
+   "shares": 0.85,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E2897TPG15P7",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.6564 \u2014 solve on whole bank $14.41 (2 tokens) at ladder TF 1.00%, ask 0.82, win streak 1, succession x1.000 (confidence floor: Terry 77.91% < 80%), overdue x1.00 (q 0.2227, due >=5, deep >=9), run cum_pl -3.4058",
+   "stake_rule": "GROWTH priced $0.7066 \u2014 solve on whole bank $14.47 (2 tokens) at ladder TF 1.00%, ask 0.83, win streak 2, succession x1.000 (confidence floor: Terry 75.08% < 80%), overdue x1.00 (q 0.2222, due >=5, deep >=9), run cum_pl -3.3418",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-12-01T10:50:00Z",
+   "window_et": "5:50 AM\u20135:55 AM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.7066,
+   "entry_price": 0.82,
+   "shares": 0.85,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E2897TPG15P7",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.7066 \u2014 solve on whole bank $14.47 (2 tokens) at ladder TF 1.00%, ask 0.83, win streak 2, succession x1.000 (confidence floor: Terry 75.08% < 80%), overdue x1.00 (q 0.2222, due >=5, deep >=9), run cum_pl -3.3418",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-12-01T10:50:00Z",
+   "window_et": "5:50 AM\u20135:55 AM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.7066,
+   "entry_price": 0.82,
+   "shares": 0.85,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E2897TPG15P7",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.7066 \u2014 solve on whole bank $14.47 (2 tokens) at ladder TF 1.00%, ask 0.83, win streak 2, succession x1.000 (confidence floor: Terry 75.08% < 80%), overdue x1.00 (q 0.2222, due >=5, deep >=9), run cum_pl -3.3418",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -91,13 +134,29 @@
   "record": {
    "w": 399,
    "l": 114,
-   "played": 513
+   "played": 514
   },
-  "pot": 1.3441,
+  "pot": 0.6471,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY DOWN @ 82c \u00b7 $0.7066",
+   "side": "down",
+   "pct": null,
+   "t_et": "5:50 AM\u20135:55 AM ET"
+  },
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 97.5%",
+   "side": "down",
+   "pct": 97.5,
+   "t_et": "5:53:21 AM ET"
+  },
   {
    "kind": "first_call",
    "who": "TERRY",
