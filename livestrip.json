@@ -1,37 +1,50 @@
 {
- "built_at": "2026-12-01T02:00:04Z",
- "built_et": "9:00:04 PM ET",
+ "built_at": "2026-12-01T02:02:32Z",
+ "built_et": "9:02:32 PM ET",
  "window": {
   "start": "2026-12-01T02:00:00Z",
   "start_ep": 1796090400,
   "end_ep": 1796090700,
   "label_et": "9:00 PM\u20139:05 PM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 59343.305,
+  "path": [
+   [
+    53,
+    59343.305
+   ],
+   [
+    95,
+    59320.57
+   ],
+   [
+    152,
+    59293.645000000004
+   ]
+  ],
+  "up_mid": 0.085,
+  "down_mid": 0.915
  },
  "terry": {
-  "window_et": "8:55 PM\u20139:00 PM ET",
+  "window_et": "9:00 PM\u20139:05 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 82.0,
-   "since_et": "8:57:10 PM ET"
+   "side": "down",
+   "probability": 18.9,
+   "since_et": "9:02:23 PM ET"
   },
   "first_call": {
-   "side": "up",
-   "probability": 78.7,
-   "ask": 0.73,
-   "at": "2026-12-01T01:57:10Z",
-   "at_et": "8:57:10 PM ET"
+   "side": "down",
+   "probability": 88.8,
+   "ask": 0.88,
+   "at": "2026-12-01T02:02:23Z",
+   "at_et": "9:02:23 PM ET"
   },
   "lock": null,
   "asks": {
-   "up": 0.75,
-   "down": 0.26
+   "up": 0.18,
+   "down": 0.83
   },
   "last_window": null,
-  "built_et": "8:57:24 PM ET"
+  "built_et": "9:02:36 PM ET"
  },
  "lane": {
   "current": null,
@@ -43,9 +56,9 @@
    "stake": 0.3837,
    "entry_price": 0.74,
    "shares": 0.56,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.1456,
+   "payout": 0.56,
    "order_id": "E20MAXDG15P9",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.3837 \u2014 solve on whole bank $18.06 (3 tokens) at ladder TF 1.00%, ask 0.68, win streak 0, succession x1.000 (confidence floor: Terry 78.74% < 80%), overdue x1.00 (q 0.2243, due >=5, deep >=9), run cum_pl +1.8677",
@@ -80,15 +93,31 @@
    }
   },
   "record": {
-   "w": 339,
+   "w": 340,
    "l": 98,
    "played": 438
   },
-  "pot": 3.993,
+  "pot": 4.5223,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 88.8% @ 88c",
+   "side": "down",
+   "pct": 88.8,
+   "t_et": "9:02:23 PM ET"
+  },
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 WIN +0.1456",
+   "side": "up",
+   "pct": null,
+   "t_et": "8:55 PM\u20139:00 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
@@ -96,14 +125,6 @@
    "side": "up",
    "pct": null,
    "t_et": "8:55 PM\u20139:00 PM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 78.7% @ 73c",
-   "side": "up",
-   "pct": 78.7,
-   "t_et": "8:57:10 PM ET"
   },
   {
    "kind": "result",
