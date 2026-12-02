@@ -1,68 +1,34 @@
 {
- "built_at": "2026-12-02T09:52:48Z",
- "built_et": "4:52:48 AM ET",
+ "built_at": "2026-12-02T09:55:59Z",
+ "built_et": "4:55:59 AM ET",
  "window": {
-  "start": "2026-12-02T09:50:00Z",
-  "start_ep": 1796205000,
-  "end_ep": 1796205300,
-  "label_et": "4:50 AM\u20134:55 AM ET",
-  "ptb": 59611.78,
-  "path": [
-   [
-    30,
-    59611.78
-   ],
-   [
-    84,
-    59638.775
-   ],
-   [
-    136,
-    59618.994999999995
-   ]
-  ],
-  "up_mid": 0.645,
-  "down_mid": 0.77
+  "start": "2026-12-02T09:55:00Z",
+  "start_ep": 1796205300,
+  "end_ep": 1796205600,
+  "label_et": "4:55 AM\u20135:00 AM ET",
+  "ptb": 59641.595,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "4:50 AM\u20134:55 AM ET",
+  "window_et": "4:55 AM\u20135:00 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 19.6,
-   "since_et": "4:52:03 AM ET"
+   "side": "uncertain",
+   "probability": 85.1,
+   "since_et": "4:55:02 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 85.0,
-   "ask": 0.8,
-   "at": "2026-12-02T09:52:03Z",
-   "at_et": "4:52:03 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.16,
-   "down": 0.85
+   "up": 0.84,
+   "down": 0.17
   },
   "last_window": null,
-  "built_et": "4:52:54 AM ET"
+  "built_et": "4:56:07 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-02T09:50:00Z",
-   "window_et": "4:50 AM\u20134:55 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 1.7773,
-   "entry_price": 0.72,
-   "shares": 2.12,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E2W0YE1G35P4",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $1.7773 \u2014 solve on whole bank $30.09 (5 tokens) at ladder TF 1.50%, ask 0.84, win streak 11, succession x3.000, overdue x0.25 (q 0.2100, due >=5, deep >=10), run cum_pl +9.1343",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-02T09:50:00Z",
    "window_et": "4:50 AM\u20134:55 AM ET",
@@ -71,30 +37,15 @@
    "stake": 1.7773,
    "entry_price": 0.72,
    "shares": 2.12,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.5936,
+   "payout": 2.12,
    "order_id": "E2W0YE1G35P4",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $1.7773 \u2014 solve on whole bank $30.09 (5 tokens) at ladder TF 1.50%, ask 0.84, win streak 11, succession x3.000, overdue x0.25 (q 0.2100, due >=5, deep >=10), run cum_pl +9.1343",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-02T09:50:00Z",
-   "window_et": "4:50 AM\u20134:55 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 1.7773,
-   "entry_price": 0.72,
-   "shares": 2.12,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E2W0YE1G35P4",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $1.7773 \u2014 solve on whole bank $30.09 (5 tokens) at ladder TF 1.50%, ask 0.84, win streak 11, succession x3.000, overdue x0.25 (q 0.2100, due >=5, deep >=10), run cum_pl +9.1343",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -115,7 +66,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 7.181,
+   "profits_available": 7.7746,
    "record": {
     "w": 0,
     "l": 0,
@@ -123,15 +74,23 @@
    }
   },
   "record": {
-   "w": 504,
+   "w": 505,
    "l": 134,
    "played": 639
   },
-  "pot": 6.2904,
+  "pot": 8.0677,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 WIN +0.5936",
+   "side": "down",
+   "pct": null,
+   "t_et": "4:50 AM\u20134:55 AM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
@@ -139,14 +98,6 @@
    "side": "down",
    "pct": null,
    "t_et": "4:50 AM\u20134:55 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 85.0% @ 80c",
-   "side": "down",
-   "pct": 85.0,
-   "t_et": "4:52:03 AM ET"
   },
   {
    "kind": "result",
