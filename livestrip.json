@@ -1,64 +1,31 @@
 {
- "built_at": "2026-12-02T14:38:19Z",
- "built_et": "9:38:19 AM ET",
+ "built_at": "2026-12-02T14:40:29Z",
+ "built_et": "9:40:29 AM ET",
  "window": {
-  "start": "2026-12-02T14:35:00Z",
-  "start_ep": 1796222100,
-  "end_ep": 1796222400,
-  "label_et": "9:35 AM\u20139:40 AM ET",
-  "ptb": 59351.634999999995,
-  "path": [
-   [
-    34,
-    59351.634999999995
-   ],
-   [
-    57,
-    59382.805
-   ],
-   [
-    94,
-    59389.625
-   ],
-   [
-    123,
-    59410.515
-   ],
-   [
-    170,
-    59432.479999999996
-   ]
-  ],
-  "up_mid": 0.085,
-  "down_mid": 0.89
+  "start": "2026-12-02T14:40:00Z",
+  "start_ep": 1796222400,
+  "end_ep": 1796222700,
+  "label_et": "9:40 AM\u20139:45 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "9:35 AM\u20139:40 AM ET",
+  "window_et": "9:40 AM\u20139:45 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 5.8,
-   "since_et": "9:36:47 AM ET"
+   "side": "uncertain",
+   "probability": 37.1,
+   "since_et": "9:40:01 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 88.1,
-   "ask": 0.88,
-   "at": "2026-12-02T14:36:47Z",
-   "at_et": "9:36:47 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.06,
-   "down": 0.95
+   "up": 0.37,
+   "down": 0.64
   },
-  "last_window": {
-   "window": "2026-12-02T14:30:00Z",
-   "window_et": "9:30 AM\u20139:35 AM ET",
-   "lock_side": "up",
-   "lock_pct": 98.0,
-   "result_side": null
-  },
-  "built_et": "9:38:23 AM ET"
+  "last_window": null,
+  "built_et": "9:40:36 AM ET"
  },
  "lane": {
   "current": null,
@@ -116,22 +83,6 @@
   "protocol": "RIDET-17"
  },
  "tape": [
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 88.1% @ 88c",
-   "side": "down",
-   "pct": 88.1,
-   "t_et": "9:36:47 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 98.0%",
-   "side": "up",
-   "pct": 98.0,
-   "t_et": "9:30 AM\u20139:35 AM ET"
-  },
   {
    "kind": "result",
    "who": "OUR LANE",
