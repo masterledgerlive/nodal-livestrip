@@ -1,64 +1,40 @@
 {
- "built_at": "2026-12-02T10:06:44Z",
- "built_et": "5:06:44 AM ET",
+ "built_at": "2026-12-02T10:10:24Z",
+ "built_et": "5:10:24 AM ET",
  "window": {
-  "start": "2026-12-02T10:05:00Z",
-  "start_ep": 1796205900,
-  "end_ep": 1796206200,
-  "label_et": "5:05 AM\u20135:10 AM ET",
-  "ptb": 59625.75,
-  "path": [
-   [
-    33,
-    59625.75
-   ],
-   [
-    85,
-    59615.1
-   ]
-  ],
-  "up_mid": 0.145,
-  "down_mid": 0.845
+  "start": "2026-12-02T10:10:00Z",
+  "start_ep": 1796206200,
+  "end_ep": 1796206500,
+  "label_et": "5:10 AM\u20135:15 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "5:05 AM\u20135:10 AM ET",
+  "window_et": "5:10 AM\u20135:15 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 8.3,
-   "since_et": "5:06:30 AM ET"
+   "side": "uncertain",
+   "probability": 44.9,
+   "since_et": "5:10:02 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 89.5,
-   "ask": 0.88,
-   "at": "2026-12-02T10:06:30Z",
-   "at_et": "5:06:30 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.09,
-   "down": 0.92
+   "up": 0.51,
+   "down": 0.51
   },
-  "last_window": null,
-  "built_et": "5:06:49 AM ET"
- },
- "lane": {
-  "current": {
+  "last_window": {
    "window": "2026-12-02T10:05:00Z",
    "window_et": "5:05 AM\u20135:10 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 2.8435,
-   "entry_price": 0.89,
-   "shares": 3.19,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E2W7E3NG35P1",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $2.8435 \u2014 solve on whole bank $28.12 (4 tokens) at ladder TF 1.25%, ask 0.89, win streak 0, succession x1.000, overdue x1.00 (q 0.2106, due >=5, deep >=10), run cum_pl +6.8498",
-   "replay_spent": null
+   "lock_side": "down",
+   "lock_pct": 96.5,
+   "result_side": null
   },
+  "built_et": "5:10:29 AM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-02T10:05:00Z",
    "window_et": "5:05 AM\u20135:10 AM ET",
@@ -75,22 +51,7 @@
    "stake_rule": "GROWTH priced $2.8435 \u2014 solve on whole bank $28.12 (4 tokens) at ladder TF 1.25%, ask 0.89, win streak 0, succession x1.000, overdue x1.00 (q 0.2106, due >=5, deep >=10), run cum_pl +6.8498",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-02T10:05:00Z",
-   "window_et": "5:05 AM\u20135:10 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 2.8435,
-   "entry_price": 0.89,
-   "shares": 3.19,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E2W7E3NG35P1",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $2.8435 \u2014 solve on whole bank $28.12 (4 tokens) at ladder TF 1.25%, ask 0.89, win streak 0, succession x1.000, overdue x1.00 (q 0.2106, due >=5, deep >=10), run cum_pl +6.8498",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -137,12 +98,12 @@
    "t_et": "5:05 AM\u20135:10 AM ET"
   },
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL DOWN 89.5% @ 88c",
+   "text": "last window LOCK DOWN 96.5%",
    "side": "down",
-   "pct": 89.5,
-   "t_et": "5:06:30 AM ET"
+   "pct": 96.5,
+   "t_et": "5:05 AM\u20135:10 AM ET"
   },
   {
    "kind": "result",
