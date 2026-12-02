@@ -1,70 +1,65 @@
 {
- "built_at": "2026-12-02T08:58:18Z",
- "built_et": "3:58:18 AM ET",
+ "built_at": "2026-12-02T09:01:26Z",
+ "built_et": "4:01:26 AM ET",
  "window": {
-  "start": "2026-12-02T08:55:00Z",
-  "start_ep": 1796201700,
-  "end_ep": 1796202000,
-  "label_et": "3:55 AM\u20134:00 AM ET",
-  "ptb": 60015.7,
+  "start": "2026-12-02T09:00:00Z",
+  "start_ep": 1796202000,
+  "end_ep": 1796202300,
+  "label_et": "4:00 AM\u20134:05 AM ET",
+  "ptb": 59995.06,
   "path": [
    [
-    40,
-    60015.7
-   ],
-   [
-    86,
-    60014.4
-   ],
-   [
-    137,
-    60030.880000000005
-   ],
-   [
-    191,
-    60034.97
+    45,
+    59995.06
    ]
   ],
-  "up_mid": 0.925,
-  "down_mid": 0.065
+  "up_mid": 0.485,
+  "down_mid": 0.535
  },
  "terry": {
-  "window_et": "3:55 AM\u20134:00 AM ET",
+  "window_et": "4:00 AM\u20134:05 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 96.5,
-   "since_et": "3:55:01 AM ET"
+   "side": "down",
+   "probability": 5.8,
+   "since_et": "4:01:29 AM ET"
   },
-  "first_call": null,
-  "lock": {
-   "side": "up",
-   "probability": 94.5,
-   "at": "2026-12-02T08:57:32Z",
-   "at_et": "3:57:32 AM ET"
+  "first_call": {
+   "side": "down",
+   "probability": 89.6,
+   "ask": 0.85,
+   "at": "2026-12-02T09:01:29Z",
+   "at_et": "4:01:29 AM ET"
   },
+  "lock": null,
   "asks": {
-   "up": 0.97,
-   "down": 0.04
+   "up": 0.11,
+   "down": 0.9
   },
-  "last_window": null,
-  "built_et": "3:58:22 AM ET"
+  "last_window": {
+   "window": "2026-12-02T08:55:00Z",
+   "window_et": "3:55 AM\u20134:00 AM ET",
+   "lock_side": "up",
+   "lock_pct": 94.5,
+   "result_side": null
+  },
+  "built_et": "4:01:31 AM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-02T08:45:00Z",
-   "window_et": "3:45 AM\u20133:50 AM ET",
+   "window": "2026-12-02T08:55:00Z",
+   "window_et": "3:55 AM\u20134:00 AM ET",
    "status": "PLAYED",
    "side": "up",
-   "stake": 0.8583,
-   "entry_price": 0.72,
-   "shares": 1.19,
+   "stake": 3.0,
+   "entry_price": 0.99,
+   "shares": 3.03,
    "result": "WIN",
-   "profit": 0.3332,
-   "payout": 1.19,
-   "order_id": "E2V30JRG15P2",
+   "profit": 0.0303,
+   "payout": 3.03,
+   "order_id": "E2V8D7X015P1",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.8583 \u2014 solve on whole bank $26.70 (4 tokens) at ladder TF 1.25%, ask 0.72, win streak 2, succession x1.000 (confidence floor: Terry 79.41% < 80%), overdue x1.00 (q 0.2134, due >=5, deep >=10), run cum_pl +5.9346",
+   "stake_rule": "GROWTH priced $3.0000 \u2014 solve on whole bank $27.11 (4 tokens) at ladder TF 1.25%, ask 0.99, win streak 3, succession x1.953, overdue x1.00 (q 0.2130, due >=5, deep >=10), run cum_pl +6.3428",
    "replay_spent": null
   },
   "position": null,
@@ -88,7 +83,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 4.3895,
+   "profits_available": 4.4198,
    "record": {
     "w": 0,
     "l": 0,
@@ -96,22 +91,46 @@
    }
   },
   "record": {
-   "w": 495,
+   "w": 496,
    "l": 134,
-   "played": 629
+   "played": 630
   },
-  "pot": 7.2251,
+  "pot": 7.2254,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
   {
-   "kind": "lock",
+   "kind": "first_call",
    "who": "TERRY",
-   "text": "LOCK UP 94.5%",
+   "text": "FIRST CALL DOWN 89.6% @ 85c",
+   "side": "down",
+   "pct": 89.6,
+   "t_et": "4:01:29 AM ET"
+  },
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 WIN +0.0303",
+   "side": "up",
+   "pct": null,
+   "t_et": "3:55 AM\u20134:00 AM ET"
+  },
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 99c \u00b7 $3.0",
+   "side": "up",
+   "pct": null,
+   "t_et": "3:55 AM\u20134:00 AM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 94.5%",
    "side": "up",
    "pct": 94.5,
-   "t_et": "3:57:32 AM ET"
+   "t_et": "3:55 AM\u20134:00 AM ET"
   },
   {
    "kind": "result",
@@ -176,22 +195,6 @@
    "side": "up",
    "pct": null,
    "t_et": "3:30 AM\u20133:35 AM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "DOWN \u2014 LOSS -0.2960",
-   "side": "down",
-   "pct": null,
-   "t_et": "3:25 AM\u20133:30 AM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY DOWN @ 80c \u00b7 $0.2922",
-   "side": "down",
-   "pct": null,
-   "t_et": "3:25 AM\u20133:30 AM ET"
   }
  ]
 }
