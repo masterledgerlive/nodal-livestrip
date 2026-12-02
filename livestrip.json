@@ -1,104 +1,60 @@
 {
- "built_at": "2026-12-02T22:08:44Z",
- "built_et": "5:08:44 PM ET",
+ "built_at": "2026-12-02T22:11:41Z",
+ "built_et": "5:11:41 PM ET",
  "window": {
-  "start": "2026-12-02T22:05:00Z",
-  "start_ep": 1796249100,
-  "end_ep": 1796249400,
-  "label_et": "5:05 PM\u20135:10 PM ET",
-  "ptb": 59253.465,
+  "start": "2026-12-02T22:10:00Z",
+  "start_ep": 1796249400,
+  "end_ep": 1796249700,
+  "label_et": "5:10 PM\u20135:15 PM ET",
+  "ptb": 59209.42,
   "path": [
    [
-    61,
-    59253.465
+    31,
+    59209.42
    ],
    [
-    100,
-    59249.16499999999
-   ],
-   [
-    142,
-    59272.595
-   ],
-   [
-    186,
-    59293.515
+    106,
+    59252.035
    ]
   ],
-  "up_mid": 0.665,
-  "down_mid": 0.44
+  "up_mid": 0.585,
+  "down_mid": 0.455
  },
  "terry": {
-  "window_et": "5:05 PM\u20135:10 PM ET",
+  "window_et": "5:10 PM\u20135:15 PM ET",
   "lean": {
-   "side": "down",
-   "probability": 19.8,
-   "since_et": "5:08:20 PM ET"
+   "side": "uncertain",
+   "probability": 70.3,
+   "since_et": "5:10:13 PM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 87.9,
-   "ask": 0.87,
-   "at": "2026-12-02T22:06:31Z",
-   "at_et": "5:06:31 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.18,
-   "down": 0.84
+   "up": 0.67,
+   "down": 0.35
   },
   "last_window": null,
-  "built_et": "5:08:50 PM ET"
+  "built_et": "5:11:47 PM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-02T22:05:00Z",
-   "window_et": "5:05 PM\u20135:10 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 1.0523,
-   "entry_price": 0.6235,
-   "shares": 1.53,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E36H373G55P8",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $1.0523 \u2014 solve on whole bank $24.21 (4 tokens) at ladder TF 1.25%, ask 0.69, win streak 2, succession x1.562, overdue x1.00 (q 0.2153, due >=5, deep >=10), run cum_pl -4.0990",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
-   "window": "2026-12-02T22:05:00Z",
-   "window_et": "5:05 PM\u20135:10 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 1.0523,
-   "entry_price": 0.6235,
-   "shares": 1.53,
+   "window": "2026-12-02T21:55:00Z",
+   "window_et": "4:55 PM\u20135:00 PM ET",
+   "status": "NO_PLAY",
+   "side": null,
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
-   "order_id": "E36H373G55P8",
+   "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $1.0523 \u2014 solve on whole bank $24.21 (4 tokens) at ladder TF 1.25%, ask 0.69, win streak 2, succession x1.562, overdue x1.00 (q 0.2153, due >=5, deep >=10), run cum_pl -4.0990",
+   "stake_rule": null,
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-02T22:05:00Z",
-   "window_et": "5:05 PM\u20135:10 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 1.0523,
-   "entry_price": 0.6235,
-   "shares": 1.53,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E36H373G55P8",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $1.0523 \u2014 solve on whole bank $24.21 (4 tokens) at ladder TF 1.25%, ask 0.69, win streak 2, succession x1.562, overdue x1.00 (q 0.2153, due >=5, deep >=10), run cum_pl -4.0990",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -127,15 +83,23 @@
    }
   },
   "record": {
-   "w": 565,
+   "w": 566,
    "l": 155,
    "played": 721
   },
-  "pot": 0.7143,
+  "pot": 3.3426,
   "piggy": 7.3305,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 WIN +0.5760",
+   "side": "down",
+   "pct": null,
+   "t_et": "5:05 PM\u20135:10 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
@@ -143,14 +107,6 @@
    "side": "down",
    "pct": null,
    "t_et": "5:05 PM\u20135:10 PM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 87.9% @ 87c",
-   "side": "down",
-   "pct": 87.9,
-   "t_et": "5:06:31 PM ET"
   },
   {
    "kind": "result",
