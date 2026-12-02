@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-02T15:00:43Z",
- "built_et": "10:00:43 AM ET",
+ "built_at": "2026-12-02T15:02:53Z",
+ "built_et": "10:02:53 AM ET",
  "window": {
   "start": "2026-12-02T15:00:00Z",
   "start_ep": 1796223600,
@@ -11,26 +11,55 @@
    [
     30,
     59506.06
+   ],
+   [
+    58,
+    59512.28
+   ],
+   [
+    93,
+    59440.165
+   ],
+   [
+    140,
+    59370.520000000004
    ]
   ],
-  "up_mid": 0.35,
-  "down_mid": 0.665
+  "up_mid": 0.135,
+  "down_mid": 0.935
  },
  "terry": {
   "window_et": "10:00 AM\u201310:05 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 42.9,
-   "since_et": "10:00:03 AM ET"
+   "side": "down",
+   "probability": 12.7,
+   "since_et": "10:01:31 AM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "down",
+   "probability": 83.4,
+   "ask": 0.83,
+   "at": "2026-12-02T15:01:31Z",
+   "at_et": "10:01:31 AM ET"
+  },
+  "lock": {
+   "side": "down",
+   "probability": 97.5,
+   "at": "2026-12-02T15:02:33Z",
+   "at_et": "10:02:33 AM ET"
+  },
   "asks": {
-   "up": 0.43,
-   "down": 0.58
+   "up": 0.1,
+   "down": 0.91
   },
-  "last_window": null,
-  "built_et": "10:00:47 AM ET"
+  "last_window": {
+   "window": "2026-12-02T14:55:00Z",
+   "window_et": "9:55 AM\u201310:00 AM ET",
+   "lock_side": "down",
+   "lock_pct": 95.5,
+   "result_side": null
+  },
+  "built_et": "10:02:56 AM ET"
  },
  "lane": {
   "current": null,
@@ -88,6 +117,30 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 97.5%",
+   "side": "down",
+   "pct": 97.5,
+   "t_et": "10:02:33 AM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 83.4% @ 83c",
+   "side": "down",
+   "pct": 83.4,
+   "t_et": "10:01:31 AM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK DOWN 95.5%",
+   "side": "down",
+   "pct": 95.5,
+   "t_et": "9:55 AM\u201310:00 AM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
