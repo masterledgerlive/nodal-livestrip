@@ -1,75 +1,40 @@
 {
- "built_at": "2026-12-02T09:59:28Z",
- "built_et": "4:59:28 AM ET",
+ "built_at": "2026-12-02T10:01:10Z",
+ "built_et": "5:01:10 AM ET",
  "window": {
-  "start": "2026-12-02T09:55:00Z",
-  "start_ep": 1796205300,
-  "end_ep": 1796205600,
-  "label_et": "4:55 AM\u20135:00 AM ET",
-  "ptb": 59667.72,
-  "path": [
-   [
-    71,
-    59667.72
-   ],
-   [
-    136,
-    59648.875
-   ]
-  ],
-  "up_mid": 0.745,
-  "down_mid": 0.225
+  "start": "2026-12-02T10:00:00Z",
+  "start_ep": 1796205600,
+  "end_ep": 1796205900,
+  "label_et": "5:00 AM\u20135:05 AM ET",
+  "ptb": 59600.1,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "4:55 AM\u20135:00 AM ET",
+  "window_et": "5:00 AM\u20135:05 AM ET",
   "lean": {
-   "side": "up",
-   "probability": 98.0,
-   "since_et": "4:57:03 AM ET"
+   "side": "uncertain",
+   "probability": 26.3,
+   "since_et": "5:00:03 AM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 81.2,
-   "ask": 0.8,
-   "at": "2026-12-02T09:57:03Z",
-   "at_et": "4:57:03 AM ET"
-  },
-  "lock": {
-   "side": "up",
-   "probability": 94.5,
-   "at": "2026-12-02T09:58:30Z",
-   "at_et": "4:58:30 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": null,
-   "down": 0.01
+   "up": 0.25,
+   "down": 0.77
   },
   "last_window": {
-   "window": "2026-12-02T09:50:00Z",
-   "window_et": "4:50 AM\u20134:55 AM ET",
-   "lock_side": "down",
-   "lock_pct": 97.5,
-   "result_side": null
-  },
-  "built_et": "4:59:31 AM ET"
- },
- "lane": {
-  "current": {
    "window": "2026-12-02T09:55:00Z",
    "window_et": "4:55 AM\u20135:00 AM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 1.4837,
-   "entry_price": 0.81,
-   "shares": 1.83,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E2W36X2G15P1",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $1.4837 \u2014 solve on whole bank $30.94 (5 tokens) at ladder TF 1.50%, ask 0.81, win streak 12, succession x3.000, overdue x0.25 (q 0.2097, due >=5, deep >=10), run cum_pl +9.7279",
-   "replay_spent": null
+   "lock_side": "up",
+   "lock_pct": 94.5,
+   "result_side": null
   },
+  "built_et": "5:01:12 AM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-02T09:55:00Z",
    "window_et": "4:55 AM\u20135:00 AM ET",
@@ -86,22 +51,7 @@
    "stake_rule": "GROWTH priced $1.4837 \u2014 solve on whole bank $30.94 (5 tokens) at ladder TF 1.50%, ask 0.81, win streak 12, succession x3.000, overdue x0.25 (q 0.2097, due >=5, deep >=10), run cum_pl +9.7279",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-02T09:55:00Z",
-   "window_et": "4:55 AM\u20135:00 AM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 1.4837,
-   "entry_price": 0.81,
-   "shares": 1.83,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E2W36X2G15P1",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $1.4837 \u2014 solve on whole bank $30.94 (5 tokens) at ladder TF 1.50%, ask 0.81, win streak 12, succession x3.000, overdue x0.25 (q 0.2097, due >=5, deep >=10), run cum_pl +9.7279",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -148,20 +98,12 @@
    "t_et": "4:55 AM\u20135:00 AM ET"
   },
   {
-   "kind": "lock",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "LOCK UP 94.5%",
+   "text": "last window LOCK UP 94.5%",
    "side": "up",
    "pct": 94.5,
-   "t_et": "4:58:30 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 81.2% @ 80c",
-   "side": "up",
-   "pct": 81.2,
-   "t_et": "4:57:03 AM ET"
+   "t_et": "4:55 AM\u20135:00 AM ET"
   },
   {
    "kind": "result",
@@ -177,14 +119,6 @@
    "text": "AUTO-BUY DOWN @ 72c \u00b7 $1.7773",
    "side": "down",
    "pct": null,
-   "t_et": "4:50 AM\u20134:55 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 97.5%",
-   "side": "down",
-   "pct": 97.5,
    "t_et": "4:50 AM\u20134:55 AM ET"
   },
   {
