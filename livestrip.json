@@ -1,52 +1,37 @@
 {
- "built_at": "2026-12-02T07:21:55Z",
- "built_et": "2:21:55 AM ET",
+ "built_at": "2026-12-02T07:25:16Z",
+ "built_et": "2:25:16 AM ET",
  "window": {
-  "start": "2026-12-02T07:20:00Z",
-  "start_ep": 1796196000,
-  "end_ep": 1796196300,
-  "label_et": "2:20 AM\u20132:25 AM ET",
-  "ptb": 59738.354999999996,
-  "path": [
-   [
-    33,
-    59738.354999999996
-   ],
-   [
-    85,
-    59769.325
-   ]
-  ],
-  "up_mid": 0.735,
-  "down_mid": 0.265
+  "start": "2026-12-02T07:25:00Z",
+  "start_ep": 1796196300,
+  "end_ep": 1796196600,
+  "label_et": "2:25 AM\u20132:30 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "2:20 AM\u20132:25 AM ET",
+  "window_et": "2:25 AM\u20132:30 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 68.0,
-   "since_et": "2:20:01 AM ET"
+   "probability": 63.0,
+   "since_et": "2:25:02 AM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.69,
-   "down": 0.33
+   "up": 0.59,
+   "down": 0.43
   },
-  "last_window": {
-   "window": "2026-12-02T07:15:00Z",
-   "window_et": "2:15 AM\u20132:20 AM ET",
-   "lock_side": "up",
-   "lock_pct": 98.5,
-   "result_side": null
-  },
-  "built_et": "2:22:03 AM ET"
+  "last_window": null,
+  "built_et": "2:25:22 AM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-02T06:55:00Z",
-   "window_et": "1:55 AM\u20132:00 AM ET",
+   "window": "2026-12-02T07:10:00Z",
+   "window_et": "2:10 AM\u20132:15 AM ET",
    "status": "NO_PLAY",
    "side": null,
    "stake": null,
@@ -81,7 +66,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 0.8448,
+   "profits_available": 1.2608,
    "record": {
     "w": 0,
     "l": 0,
@@ -91,20 +76,20 @@
   "record": {
    "w": 483,
    "l": 133,
-   "played": 616
+   "played": 617
   },
-  "pot": 7.1871,
+  "pot": 6.955,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
   {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 98.5%",
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 71c \u00b7 $0.1935",
    "side": "up",
-   "pct": 98.5,
-   "t_et": "2:15 AM\u20132:20 AM ET"
+   "pct": null,
+   "t_et": "2:20 AM\u20132:25 AM ET"
   },
   {
    "kind": "result",
@@ -137,22 +122,6 @@
    "side": "down",
    "pct": null,
    "t_et": "2:00 AM\u20132:05 AM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "UP \u2014 WIN +0.1225",
-   "side": "up",
-   "pct": null,
-   "t_et": "1:50 AM\u20131:55 AM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 95c \u00b7 $2.2761",
-   "side": "up",
-   "pct": null,
-   "t_et": "1:50 AM\u20131:55 AM ET"
   }
  ]
 }
