@@ -1,101 +1,53 @@
 {
- "built_at": "2026-12-02T08:13:42Z",
- "built_et": "3:13:42 AM ET",
+ "built_at": "2026-12-02T08:15:39Z",
+ "built_et": "3:15:39 AM ET",
  "window": {
-  "start": "2026-12-02T08:10:00Z",
-  "start_ep": 1796199000,
-  "end_ep": 1796199300,
-  "label_et": "3:10 AM\u20133:15 AM ET",
-  "ptb": 60311.19,
+  "start": "2026-12-02T08:15:00Z",
+  "start_ep": 1796199300,
+  "end_ep": 1796199600,
+  "label_et": "3:15 AM\u20133:20 AM ET",
+  "ptb": 60348.78,
   "path": [
    [
-    61,
-    60311.19
-   ],
-   [
-    97,
-    60299.55
-   ],
-   [
-    142,
-    60343.16
-   ],
-   [
-    170,
-    60300.729999999996
-   ],
-   [
-    217,
-    60296.380000000005
+    16,
+    60348.78
    ]
   ],
-  "up_mid": 0.115,
-  "down_mid": 0.945
+  "up_mid": 0.715,
+  "down_mid": 0.265
  },
  "terry": {
-  "window_et": "3:10 AM\u20133:15 AM ET",
+  "window_et": "3:15 AM\u20133:20 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 2.8,
-   "since_et": "3:11:34 AM ET"
+   "side": "uncertain",
+   "probability": 76.3,
+   "since_et": "3:15:01 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 76.2,
-   "ask": 0.76,
-   "at": "2026-12-02T08:11:34Z",
-   "at_et": "3:11:34 AM ET"
-  },
-  "lock": {
-   "side": "down",
-   "probability": 95.5,
-   "at": "2026-12-02T08:13:34Z",
-   "at_et": "3:13:34 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.03,
-   "down": 0.98
+   "up": 0.74,
+   "down": 0.28
   },
-  "last_window": {
-   "window": "2026-12-02T08:05:00Z",
-   "window_et": "3:05 AM\u20133:10 AM ET",
-   "lock_side": "down",
-   "lock_pct": 95.5,
-   "result_side": null
-  },
-  "built_et": "3:13:45 AM ET"
+  "last_window": null,
+  "built_et": "3:15:42 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-02T08:10:00Z",
-   "window_et": "3:10 AM\u20133:15 AM ET",
-   "status": "EXITED_30",
-   "side": "down",
-   "stake": 0.1882,
-   "entry_price": 0.69,
-   "shares": 0.27,
-   "result": "WIN",
-   "profit": 0.0594,
-   "payout": 0.2457,
-   "order_id": "E2TJWYAG15P2",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.1882 \u2014 solve on whole bank $24.60 (4 tokens) at ladder TF 1.25%, ask 0.71, win streak 33, succession x1.000 (confidence floor: Terry 76.24% < 80%), overdue x0.25 (q 0.2138, due >=5, deep >=10), run cum_pl +4.1112",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
-   "window": "2026-12-02T08:10:00Z",
-   "window_et": "3:10 AM\u20133:15 AM ET",
-   "status": "EXITED_30",
-   "side": "down",
-   "stake": 0.1882,
-   "entry_price": 0.69,
-   "shares": 0.27,
-   "result": "WIN",
-   "profit": 0.0594,
-   "payout": 0.2457,
-   "order_id": "E2TJWYAG15P2",
+   "window": "2026-12-02T08:00:00Z",
+   "window_et": "3:00 AM\u20133:05 AM ET",
+   "status": "NO_PLAY",
+   "side": null,
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.1882 \u2014 solve on whole bank $24.60 (4 tokens) at ladder TF 1.25%, ask 0.71, win streak 33, succession x1.000 (confidence floor: Terry 76.24% < 80%), overdue x0.25 (q 0.2138, due >=5, deep >=10), run cum_pl +4.1112",
+   "stake_rule": null,
    "replay_spent": null
   },
   "position": null,
@@ -153,22 +105,6 @@
    "t_et": "3:10 AM\u20133:15 AM ET"
   },
   {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 95.5%",
-   "side": "down",
-   "pct": 95.5,
-   "t_et": "3:13:34 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 76.2% @ 76c",
-   "side": "down",
-   "pct": 76.2,
-   "t_et": "3:11:34 AM ET"
-  },
-  {
    "kind": "result",
    "who": "OUR LANE",
    "text": "DOWN \u2014 WIN +0.1848",
@@ -182,14 +118,6 @@
    "text": "AUTO-BUY DOWN @ 79c \u00b7 $0.6515",
    "side": "down",
    "pct": null,
-   "t_et": "3:05 AM\u20133:10 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 95.5%",
-   "side": "down",
-   "pct": 95.5,
    "t_et": "3:05 AM\u20133:10 AM ET"
   },
   {
