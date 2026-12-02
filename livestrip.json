@@ -1,68 +1,45 @@
 {
- "built_at": "2026-12-02T19:47:30Z",
- "built_et": "2:47:30 PM ET",
+ "built_at": "2026-12-02T19:50:54Z",
+ "built_et": "2:50:54 PM ET",
  "window": {
-  "start": "2026-12-02T19:45:00Z",
-  "start_ep": 1796240700,
-  "end_ep": 1796241000,
-  "label_et": "2:45 PM\u20132:50 PM ET",
-  "ptb": 59702.880000000005,
+  "start": "2026-12-02T19:50:00Z",
+  "start_ep": 1796241000,
+  "end_ep": 1796241300,
+  "label_et": "2:50 PM\u20132:55 PM ET",
+  "ptb": 59747.85,
   "path": [
    [
-    33,
-    59702.880000000005
-   ],
-   [
-    82,
-    59720.56
-   ],
-   [
-    141,
-    59721.325
+    32,
+    59747.85
    ]
   ],
-  "up_mid": 0.765,
-  "down_mid": 0.385
+  "up_mid": 0.425,
+  "down_mid": 0.615
  },
  "terry": {
-  "window_et": "2:45 PM\u20132:50 PM ET",
+  "window_et": "2:50 PM\u20132:55 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 72.0,
-   "since_et": "2:46:40 PM ET"
+   "side": "uncertain",
+   "probability": 19.3,
+   "since_et": "2:50:01 PM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 78.8,
-   "ask": 0.77,
-   "at": "2026-12-02T19:46:40Z",
-   "at_et": "2:46:40 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.74,
-   "down": 0.27
+   "up": 0.21,
+   "down": 0.81
   },
-  "last_window": null,
-  "built_et": "2:47:33 PM ET"
- },
- "lane": {
-  "current": {
+  "last_window": {
    "window": "2026-12-02T19:45:00Z",
    "window_et": "2:45 PM\u20132:50 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.7823,
-   "entry_price": 0.78,
-   "shares": 1.02,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E34H24NG15P5",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.7823 \u2014 solve on whole bank $23.37 (3 tokens) at ladder TF 1.00%, ask 0.77, win streak 2, succession x1.000 (confidence floor: Terry 78.77% < 80%), overdue x1.00 (q 0.2146, due >=5, deep >=10), run cum_pl -4.0317",
-   "replay_spent": null
+   "lock_side": "up",
+   "lock_pct": 94.5,
+   "result_side": null
   },
+  "built_et": "2:50:56 PM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-02T19:45:00Z",
    "window_et": "2:45 PM\u20132:50 PM ET",
@@ -71,30 +48,15 @@
    "stake": 0.7823,
    "entry_price": 0.78,
    "shares": 1.02,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.2244,
+   "payout": 1.02,
    "order_id": "E34H24NG15P5",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.7823 \u2014 solve on whole bank $23.37 (3 tokens) at ladder TF 1.00%, ask 0.77, win streak 2, succession x1.000 (confidence floor: Terry 78.77% < 80%), overdue x1.00 (q 0.2146, due >=5, deep >=10), run cum_pl -4.0317",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-02T19:45:00Z",
-   "window_et": "2:45 PM\u20132:50 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.7823,
-   "entry_price": 0.78,
-   "shares": 1.02,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E34H24NG15P5",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.7823 \u2014 solve on whole bank $23.37 (3 tokens) at ladder TF 1.00%, ask 0.77, win streak 2, succession x1.000 (confidence floor: Terry 78.77% < 80%), overdue x1.00 (q 0.2146, due >=5, deep >=10), run cum_pl -4.0317",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -123,15 +85,23 @@
    }
   },
   "record": {
-   "w": 549,
+   "w": 550,
    "l": 150,
    "played": 700
   },
-  "pot": 5.5645,
-  "piggy": 2.0014,
+  "pot": 6.3468,
+  "piggy": 2.2258,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 WIN +0.2244",
+   "side": "up",
+   "pct": null,
+   "t_et": "2:45 PM\u20132:50 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
@@ -141,12 +111,12 @@
    "t_et": "2:45 PM\u20132:50 PM ET"
   },
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL UP 78.8% @ 77c",
+   "text": "last window LOCK UP 94.5%",
    "side": "up",
-   "pct": 78.8,
-   "t_et": "2:46:40 PM ET"
+   "pct": 94.5,
+   "t_et": "2:45 PM\u20132:50 PM ET"
   },
   {
    "kind": "result",
