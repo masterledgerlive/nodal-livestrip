@@ -1,66 +1,46 @@
 {
- "built_at": "2026-12-03T12:39:16Z",
- "built_et": "7:39:16 AM ET",
+ "built_at": "2026-12-03T12:41:11Z",
+ "built_et": "7:41:11 AM ET",
  "window": {
-  "start": "2026-12-03T12:35:00Z",
-  "start_ep": 1796301300,
-  "end_ep": 1796301600,
-  "label_et": "7:35 AM\u20137:40 AM ET",
-  "ptb": 51797.595,
+  "start": "2026-12-03T12:40:00Z",
+  "start_ep": 1796301600,
+  "end_ep": 1796301900,
+  "label_et": "7:40 AM\u20137:45 AM ET",
+  "ptb": 51864.405,
   "path": [
    [
-    23,
-    51797.595
+    43,
+    51864.405
    ],
    [
-    49,
-    51788.2
-   ],
-   [
-    83,
-    51760.68
-   ],
-   [
-    104,
-    51852.380000000005
-   ],
-   [
-    132,
-    51805.259999999995
-   ],
-   [
-    167,
-    51735.315
-   ],
-   [
-    224,
-    51899.45
+    71,
+    51816.675
    ]
   ],
-  "up_mid": 0.425,
-  "down_mid": 0.605
+  "up_mid": 0.38,
+  "down_mid": 0.665
  },
  "terry": {
-  "window_et": "7:35 AM\u20137:40 AM ET",
+  "window_et": "7:40 AM\u20137:45 AM ET",
   "lean": {
-   "side": "up",
-   "probability": 76.8,
-   "since_et": "7:39:16 AM ET"
+   "side": "uncertain",
+   "probability": 29.5,
+   "since_et": "7:40:00 AM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 75.7,
-   "ask": 0.86,
-   "at": "2026-12-03T12:39:16Z",
-   "at_et": "7:39:16 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.88,
-   "down": 0.15
+   "up": 0.22,
+   "down": 0.79
   },
-  "last_window": null,
-  "built_et": "7:39:24 AM ET"
+  "last_window": {
+   "window": "2026-12-03T12:35:00Z",
+   "window_et": "7:35 AM\u20137:40 AM ET",
+   "lock_side": "up",
+   "lock_pct": 97.5,
+   "result_side": null
+  },
+  "built_et": "7:41:17 AM ET"
  },
  "lane": {
   "current": null,
@@ -119,12 +99,12 @@
  },
  "tape": [
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL UP 75.7% @ 86c",
+   "text": "last window LOCK UP 97.5%",
    "side": "up",
-   "pct": 75.7,
-   "t_et": "7:39:16 AM ET"
+   "pct": 97.5,
+   "t_et": "7:35 AM\u20137:40 AM ET"
   }
  ]
 }
