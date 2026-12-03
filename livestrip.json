@@ -1,58 +1,46 @@
 {
- "built_at": "2026-12-03T15:28:02Z",
- "built_et": "10:28:02 AM ET",
+ "built_at": "2026-12-03T15:31:44Z",
+ "built_et": "10:31:44 AM ET",
  "window": {
-  "start": "2026-12-03T15:25:00Z",
-  "start_ep": 1796311500,
-  "end_ep": 1796311800,
-  "label_et": "10:25 AM\u201310:30 AM ET",
-  "ptb": 53389.024999999994,
+  "start": "2026-12-03T15:30:00Z",
+  "start_ep": 1796311800,
+  "end_ep": 1796312100,
+  "label_et": "10:30 AM\u201310:35 AM ET",
+  "ptb": 53657.82,
   "path": [
    [
-    29,
-    53389.024999999994
+    26,
+    53657.82
    ],
    [
-    68,
-    53465.565
-   ],
-   [
-    99,
-    53507.265
-   ],
-   [
-    136,
-    53565.08500000001
-   ],
-   [
-    161,
-    53705.67
+    85,
+    53826.665
    ]
   ],
-  "up_mid": 0.36,
-  "down_mid": 0.555
+  "up_mid": 0.585,
+  "down_mid": 0.56
  },
  "terry": {
-  "window_et": "10:25 AM\u201310:30 AM ET",
+  "window_et": "10:30 AM\u201310:35 AM ET",
   "lean": {
-   "side": "up",
-   "probability": 80.1,
-   "since_et": "10:27:39 AM ET"
+   "side": "uncertain",
+   "probability": 57.4,
+   "since_et": "10:30:02 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 78.5,
-   "ask": 0.77,
-   "at": "2026-12-03T15:26:30Z",
-   "at_et": "10:26:30 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.82,
-   "down": 0.21
+   "up": 0.67,
+   "down": 0.34
   },
-  "last_window": null,
-  "built_et": "10:28:05 AM ET"
+  "last_window": {
+   "window": "2026-12-03T15:25:00Z",
+   "window_et": "10:25 AM\u201310:30 AM ET",
+   "lock_side": "up",
+   "lock_pct": 93.5,
+   "result_side": null
+  },
+  "built_et": "10:31:50 AM ET"
  },
  "lane": {
   "current": null,
@@ -111,12 +99,12 @@
  },
  "tape": [
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL DOWN 78.5% @ 77c",
-   "side": "down",
-   "pct": 78.5,
-   "t_et": "10:26:30 AM ET"
+   "text": "last window LOCK UP 93.5%",
+   "side": "up",
+   "pct": 93.5,
+   "t_et": "10:25 AM\u201310:30 AM ET"
   }
  ]
 }
