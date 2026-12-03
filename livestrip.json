@@ -1,64 +1,40 @@
 {
- "built_at": "2026-12-03T09:03:30Z",
- "built_et": "4:03:30 AM ET",
+ "built_at": "2026-12-03T09:06:18Z",
+ "built_et": "4:06:18 AM ET",
  "window": {
-  "start": "2026-12-03T09:00:00Z",
-  "start_ep": 1796288400,
-  "end_ep": 1796288700,
-  "label_et": "4:00 AM\u20134:05 AM ET",
-  "ptb": 55814.31,
+  "start": "2026-12-03T09:05:00Z",
+  "start_ep": 1796288700,
+  "end_ep": 1796289000,
+  "label_et": "4:05 AM\u20134:10 AM ET",
+  "ptb": 55659.795,
   "path": [
    [
-    29,
-    55814.31
+    34,
+    55659.795
    ],
    [
-    64,
-    55783.104999999996
-   ],
-   [
-    120,
-    55812.81
-   ],
-   [
-    151,
-    55812.655
-   ],
-   [
-    192,
-    55844.375
+    58,
+    55587.335
    ]
   ],
-  "up_mid": 0.61,
-  "down_mid": 0.46
+  "up_mid": 0.22,
+  "down_mid": 0.775
  },
  "terry": {
-  "window_et": "4:00 AM\u20134:05 AM ET",
+  "window_et": "4:05 AM\u20134:10 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 24.5,
-   "since_et": "4:03:19 AM ET"
+   "side": "uncertain",
+   "probability": null,
+   "since_et": "4:05:00 AM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 75.4,
-   "ask": 0.73,
-   "at": "2026-12-03T09:03:10Z",
-   "at_et": "4:03:10 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.31,
-   "down": 0.73
+   "up": 0.19,
+   "down": 0.83
   },
-  "last_window": {
-   "window": "2026-12-03T08:55:00Z",
-   "window_et": "3:55 AM\u20134:00 AM ET",
-   "lock_side": "down",
-   "lock_pct": 98.5,
-   "result_side": null
-  },
-  "built_et": "4:03:32 AM ET"
+  "last_window": null,
+  "built_et": "4:06:21 AM ET"
  },
  "lane": {
   "current": null,
@@ -115,22 +91,5 @@
   "piggy": 11.8875,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 75.4% @ 73c",
-   "side": "up",
-   "pct": 75.4,
-   "t_et": "4:03:10 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 98.5%",
-   "side": "down",
-   "pct": 98.5,
-   "t_et": "3:55 AM\u20134:00 AM ET"
-  }
- ]
+ "tape": []
 }
