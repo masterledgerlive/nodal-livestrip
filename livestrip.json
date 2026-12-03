@@ -1,77 +1,37 @@
 {
- "built_at": "2026-12-03T08:23:44Z",
- "built_et": "3:23:44 AM ET",
+ "built_at": "2026-12-03T08:25:13Z",
+ "built_et": "3:25:13 AM ET",
  "window": {
-  "start": "2026-12-03T08:20:00Z",
-  "start_ep": 1796286000,
-  "end_ep": 1796286300,
-  "label_et": "3:20 AM\u20133:25 AM ET",
-  "ptb": 56293.13,
-  "path": [
-   [
-    14,
-    56293.13
-   ],
-   [
-    40,
-    56189.205
-   ],
-   [
-    76,
-    56239.79
-   ],
-   [
-    109,
-    56226.055
-   ],
-   [
-    151,
-    56188.83
-   ],
-   [
-    178,
-    56094.665
-   ],
-   [
-    226,
-    56207.880000000005
-   ]
-  ],
-  "up_mid": 0.025,
-  "down_mid": 0.975
+  "start": "2026-12-03T08:25:00Z",
+  "start_ep": 1796286300,
+  "end_ep": 1796286600,
+  "label_et": "3:25 AM\u20133:30 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "3:20 AM\u20133:25 AM ET",
+  "window_et": "3:25 AM\u20133:30 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 6.4,
-   "since_et": "3:22:02 AM ET"
+   "side": "uncertain",
+   "probability": 60.2,
+   "since_et": "3:25:01 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 75.4,
-   "ask": 0.74,
-   "at": "2026-12-03T08:22:02Z",
-   "at_et": "3:22:02 AM ET"
-  },
-  "lock": {
-   "side": "down",
-   "probability": 97.5,
-   "at": "2026-12-03T08:22:48Z",
-   "at_et": "3:22:48 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.08,
-   "down": 0.94
+   "up": 0.61,
+   "down": 0.41
   },
   "last_window": {
-   "window": "2026-12-03T08:15:00Z",
-   "window_et": "3:15 AM\u20133:20 AM ET",
-   "lock_side": "up",
-   "lock_pct": 98.5,
+   "window": "2026-12-03T08:20:00Z",
+   "window_et": "3:20 AM\u20133:25 AM ET",
+   "lock_side": "down",
+   "lock_pct": 97.5,
    "result_side": null
   },
-  "built_et": "3:23:46 AM ET"
+  "built_et": "3:25:15 AM ET"
  },
  "lane": {
   "current": null,
@@ -130,28 +90,12 @@
  },
  "tape": [
   {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 97.5%",
-   "side": "down",
-   "pct": 97.5,
-   "t_et": "3:22:48 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 75.4% @ 74c",
-   "side": "down",
-   "pct": 75.4,
-   "t_et": "3:22:02 AM ET"
-  },
-  {
    "kind": "last_lock",
    "who": "TERRY",
-   "text": "last window LOCK UP 98.5%",
-   "side": "up",
-   "pct": 98.5,
-   "t_et": "3:15 AM\u20133:20 AM ET"
+   "text": "last window LOCK DOWN 97.5%",
+   "side": "down",
+   "pct": 97.5,
+   "t_et": "3:20 AM\u20133:25 AM ET"
   }
  ]
 }
