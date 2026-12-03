@@ -1,63 +1,40 @@
 {
- "built_at": "2026-12-03T16:08:35Z",
- "built_et": "11:08:35 AM ET",
+ "built_at": "2026-12-03T16:11:40Z",
+ "built_et": "11:11:40 AM ET",
  "window": {
-  "start": "2026-12-03T16:05:00Z",
-  "start_ep": 1796313900,
-  "end_ep": 1796314200,
-  "label_et": "11:05 AM\u201311:10 AM ET",
-  "ptb": 54984.975,
+  "start": "2026-12-03T16:10:00Z",
+  "start_ep": 1796314200,
+  "end_ep": 1796314500,
+  "label_et": "11:10 AM\u201311:15 AM ET",
+  "ptb": 54572.03,
   "path": [
    [
-    44,
-    54984.975
+    28,
+    54572.03
    ],
    [
-    101,
-    54868.655
-   ],
-   [
-    129,
-    54665.65
-   ],
-   [
-    164,
-    54558.83
-   ],
-   [
-    198,
-    54638.49
+    71,
+    54356.555
    ]
   ],
-  "up_mid": 0.08,
-  "down_mid": 0.935
+  "up_mid": 0.355,
+  "down_mid": 0.645
  },
  "terry": {
-  "window_et": "11:05 AM\u201311:10 AM ET",
+  "window_et": "11:10 AM\u201311:15 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 1.1,
-   "since_et": "11:05:03 AM ET"
+   "probability": 33.2,
+   "since_et": "11:10:03 AM ET"
   },
   "first_call": null,
-  "lock": {
-   "side": "down",
-   "probability": 96.5,
-   "at": "2026-12-03T16:07:33Z",
-   "at_et": "11:07:33 AM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.23,
+   "down": 0.78
   },
-  "last_window": {
-   "window": "2026-12-03T16:00:00Z",
-   "window_et": "11:00 AM\u201311:05 AM ET",
-   "lock_side": "up",
-   "lock_pct": 95.5,
-   "result_side": null
-  },
-  "built_et": "11:08:37 AM ET"
+  "last_window": null,
+  "built_et": "11:11:45 AM ET"
  },
  "lane": {
   "current": null,
@@ -114,22 +91,5 @@
   "piggy": 11.8875,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 96.5%",
-   "side": "down",
-   "pct": 96.5,
-   "t_et": "11:07:33 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 95.5%",
-   "side": "up",
-   "pct": 95.5,
-   "t_et": "11:00 AM\u201311:05 AM ET"
-  }
- ]
+ "tape": []
 }
