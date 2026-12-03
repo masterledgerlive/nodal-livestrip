@@ -1,60 +1,40 @@
 {
- "built_at": "2026-12-03T16:33:01Z",
- "built_et": "11:33:01 AM ET",
+ "built_at": "2026-12-03T16:36:00Z",
+ "built_et": "11:36:00 AM ET",
  "window": {
-  "start": "2026-12-03T16:30:00Z",
-  "start_ep": 1796315400,
-  "end_ep": 1796315700,
-  "label_et": "11:30 AM\u201311:35 AM ET",
-  "ptb": 54377.275,
+  "start": "2026-12-03T16:35:00Z",
+  "start_ep": 1796315700,
+  "end_ep": 1796316000,
+  "label_et": "11:35 AM\u201311:40 AM ET",
+  "ptb": 54194.275,
   "path": [
    [
-    35,
-    54377.275
+    23,
+    54194.275
    ],
    [
-    71,
-    54412.31
-   ],
-   [
-    120,
-    54461.94
-   ],
-   [
-    153,
-    54318.685
+    63,
+    54203.86
    ]
   ],
-  "up_mid": 0.65,
-  "down_mid": 0.365
+  "up_mid": 0.565,
+  "down_mid": 0.475
  },
  "terry": {
-  "window_et": "11:30 AM\u201311:35 AM ET",
+  "window_et": "11:35 AM\u201311:40 AM ET",
   "lean": {
-   "side": "up",
-   "probability": 76.7,
-   "since_et": "11:31:30 AM ET"
+   "side": "uncertain",
+   "probability": 33.6,
+   "since_et": "11:35:01 AM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 90.9,
-   "ask": 0.88,
-   "at": "2026-12-03T16:31:30Z",
-   "at_et": "11:31:30 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.72,
-   "down": 0.29
+   "up": 0.35,
+   "down": 0.66
   },
-  "last_window": {
-   "window": "2026-12-03T16:25:00Z",
-   "window_et": "11:25 AM\u201311:30 AM ET",
-   "lock_side": "up",
-   "lock_pct": 96.5,
-   "result_side": null
-  },
-  "built_et": "11:33:05 AM ET"
+  "last_window": null,
+  "built_et": "11:36:04 AM ET"
  },
  "lane": {
   "current": null,
@@ -111,22 +91,5 @@
   "piggy": 11.8875,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 90.9% @ 88c",
-   "side": "up",
-   "pct": 90.9,
-   "t_et": "11:31:30 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 96.5%",
-   "side": "up",
-   "pct": 96.5,
-   "t_et": "11:25 AM\u201311:30 AM ET"
-  }
- ]
+ "tape": []
 }
