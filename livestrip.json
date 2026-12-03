@@ -1,74 +1,46 @@
 {
- "built_at": "2026-12-03T16:53:53Z",
- "built_et": "11:53:53 AM ET",
+ "built_at": "2026-12-03T16:56:00Z",
+ "built_et": "11:56:00 AM ET",
  "window": {
-  "start": "2026-12-03T16:50:00Z",
-  "start_ep": 1796316600,
-  "end_ep": 1796316900,
-  "label_et": "11:50 AM\u201311:55 AM ET",
-  "ptb": 54213.16,
+  "start": "2026-12-03T16:55:00Z",
+  "start_ep": 1796316900,
+  "end_ep": 1796317200,
+  "label_et": "11:55 AM\u201312:00 PM ET",
+  "ptb": 54183.815,
   "path": [
    [
-    16,
-    54213.16
+    14,
+    54183.815
    ],
    [
-    45,
-    54212.630000000005
-   ],
-   [
-    71,
-    54177.3
-   ],
-   [
-    92,
-    54214.695
-   ],
-   [
-    128,
-    54243.255
-   ],
-   [
-    152,
-    54254.46
-   ],
-   [
-    177,
-    54196.19
-   ],
-   [
-    208,
-    54174.515
-   ],
-   [
-    232,
-    54195.45
+    36,
+    54160.875
    ]
   ],
-  "up_mid": 0.925,
-  "down_mid": 0.075
+  "up_mid": 0.615,
+  "down_mid": 0.395
  },
  "terry": {
-  "window_et": "11:50 AM\u201311:55 AM ET",
+  "window_et": "11:55 AM\u201312:00 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 97.5,
-   "since_et": "11:51:29 AM ET"
+   "side": "uncertain",
+   "probability": 69.5,
+   "since_et": "11:55:00 AM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 81.5,
-   "ask": 0.76,
-   "at": "2026-12-03T16:51:29Z",
-   "at_et": "11:51:29 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.96,
-   "down": 0.05
+   "up": 0.63,
+   "down": 0.39
   },
-  "last_window": null,
-  "built_et": "11:53:56 AM ET"
+  "last_window": {
+   "window": "2026-12-03T16:50:00Z",
+   "window_et": "11:50 AM\u201311:55 AM ET",
+   "lock_side": "up",
+   "lock_pct": 96.5,
+   "result_side": null
+  },
+  "built_et": "11:56:02 AM ET"
  },
  "lane": {
   "current": null,
@@ -127,12 +99,12 @@
  },
  "tape": [
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL UP 81.5% @ 76c",
+   "text": "last window LOCK UP 96.5%",
    "side": "up",
-   "pct": 81.5,
-   "t_et": "11:51:29 AM ET"
+   "pct": 96.5,
+   "t_et": "11:50 AM\u201311:55 AM ET"
   }
  ]
 }
