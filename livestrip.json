@@ -1,79 +1,40 @@
 {
- "built_at": "2026-12-03T06:14:38Z",
- "built_et": "1:14:38 AM ET",
+ "built_at": "2026-12-03T06:16:23Z",
+ "built_et": "1:16:23 AM ET",
  "window": {
-  "start": "2026-12-03T06:10:00Z",
-  "start_ep": 1796278200,
-  "end_ep": 1796278500,
-  "label_et": "1:10 AM\u20131:15 AM ET",
-  "ptb": 56291.005,
+  "start": "2026-12-03T06:15:00Z",
+  "start_ep": 1796278500,
+  "end_ep": 1796278800,
+  "label_et": "1:15 AM\u20131:20 AM ET",
+  "ptb": 56405.7,
   "path": [
    [
-    36,
-    56291.005
+    38,
+    56405.7
    ],
    [
-    65,
-    56403.61
-   ],
-   [
-    101,
-    56541.485
-   ],
-   [
-    129,
-    56519.455
-   ],
-   [
-    165,
-    56483.91
-   ],
-   [
-    197,
-    56467.505000000005
-   ],
-   [
-    224,
-    56547.52
-   ],
-   [
-    249,
-    56444.435
-   ],
-   [
-    273,
-    56315.41
+    72,
+    56321.045
    ]
   ],
-  "up_mid": 0.145,
-  "down_mid": 0.805
+  "up_mid": 0.345,
+  "down_mid": 0.665
  },
  "terry": {
-  "window_et": "1:10 AM\u20131:15 AM ET",
+  "window_et": "1:15 AM\u20131:20 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 6.2,
-   "since_et": "1:14:26 AM ET"
+   "side": "uncertain",
+   "probability": 27.5,
+   "since_et": "1:15:01 AM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 84.6,
-   "ask": 0.84,
-   "at": "2026-12-03T06:11:30Z",
-   "at_et": "1:11:30 AM ET"
-  },
-  "lock": {
-   "side": "up",
-   "probability": 96.0,
-   "at": "2026-12-03T06:13:39Z",
-   "at_et": "1:13:39 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.05,
-   "down": 0.97
+   "up": 0.27,
+   "down": 0.75
   },
   "last_window": null,
-  "built_et": "1:14:40 AM ET"
+  "built_et": "1:16:26 AM ET"
  },
  "lane": {
   "current": null,
@@ -130,22 +91,5 @@
   "piggy": 11.8875,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK UP 96.0%",
-   "side": "up",
-   "pct": 96.0,
-   "t_et": "1:13:39 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 84.6% @ 84c",
-   "side": "up",
-   "pct": 84.6,
-   "t_et": "1:11:30 AM ET"
-  }
- ]
+ "tape": []
 }
