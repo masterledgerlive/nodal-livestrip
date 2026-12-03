@@ -1,67 +1,40 @@
 {
- "built_at": "2026-12-03T14:44:03Z",
- "built_et": "9:44:03 AM ET",
+ "built_at": "2026-12-03T14:46:18Z",
+ "built_et": "9:46:18 AM ET",
  "window": {
-  "start": "2026-12-03T14:40:00Z",
-  "start_ep": 1796308800,
-  "end_ep": 1796309100,
-  "label_et": "9:40 AM\u20139:45 AM ET",
-  "ptb": 53521.185,
+  "start": "2026-12-03T14:45:00Z",
+  "start_ep": 1796309100,
+  "end_ep": 1796309400,
+  "label_et": "9:45 AM\u20139:50 AM ET",
+  "ptb": 52545.72,
   "path": [
    [
     31,
-    53521.185
+    52545.72
    ],
    [
-    79,
-    53461.285
-   ],
-   [
-    111,
-    53319.015
-   ],
-   [
-    156,
-    52970.565
-   ],
-   [
-    183,
-    52935.104999999996
-   ],
-   [
-    227,
-    52880.240000000005
+    71,
+    52225.93
    ]
   ],
-  "up_mid": 0.28,
-  "down_mid": 0.72
+  "up_mid": 0.115,
+  "down_mid": 0.895
  },
  "terry": {
-  "window_et": "9:40 AM\u20139:45 AM ET",
+  "window_et": "9:45 AM\u20139:50 AM ET",
   "lean": {
    "side": "uncertain",
    "probability": null,
-   "since_et": "9:40:01 AM ET"
+   "since_et": "9:45:01 AM ET"
   },
   "first_call": null,
-  "lock": {
-   "side": "down",
-   "probability": 98.5,
-   "at": "2026-12-03T14:42:33Z",
-   "at_et": "9:42:33 AM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.09,
+   "down": 0.93
   },
-  "last_window": {
-   "window": "2026-12-03T14:35:00Z",
-   "window_et": "9:35 AM\u20139:40 AM ET",
-   "lock_side": "up",
-   "lock_pct": 96.5,
-   "result_side": null
-  },
-  "built_et": "9:44:04 AM ET"
+  "last_window": null,
+  "built_et": "9:46:25 AM ET"
  },
  "lane": {
   "current": null,
@@ -118,22 +91,5 @@
   "piggy": 11.8875,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 98.5%",
-   "side": "down",
-   "pct": 98.5,
-   "t_et": "9:42:33 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 96.5%",
-   "side": "up",
-   "pct": 96.5,
-   "t_et": "9:35 AM\u20139:40 AM ET"
-  }
- ]
+ "tape": []
 }
