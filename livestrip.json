@@ -1,61 +1,37 @@
 {
- "built_at": "2026-12-04T23:07:43Z",
- "built_et": "6:07:43 PM ET",
+ "built_at": "2026-12-04T23:10:12Z",
+ "built_et": "6:10:12 PM ET",
  "window": {
-  "start": "2026-12-04T23:05:00Z",
-  "start_ep": 1796425500,
-  "end_ep": 1796425800,
-  "label_et": "6:05 PM\u20136:10 PM ET",
-  "ptb": 45159.095,
-  "path": [
-   [
-    62,
-    45159.095
-   ],
-   [
-    101,
-    44811.21
-   ],
-   [
-    147,
-    43723.104999999996
-   ]
-  ],
-  "up_mid": 0.515,
-  "down_mid": 0.485
+  "start": "2026-12-04T23:10:00Z",
+  "start_ep": 1796425800,
+  "end_ep": 1796426100,
+  "label_et": "6:10 PM\u20136:15 PM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "6:05 PM\u20136:10 PM ET",
+  "window_et": "6:10 PM\u20136:15 PM ET",
   "lean": {
    "side": "uncertain",
    "probability": null,
-   "since_et": "6:05:00 PM ET"
+   "since_et": "6:10:01 PM ET"
   },
   "first_call": null,
-  "lock": {
-   "side": "down",
-   "probability": 98.5,
-   "at": "2026-12-04T23:07:41Z",
-   "at_et": "6:07:41 PM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.82,
+   "down": 0.19
   },
-  "last_window": {
-   "window": "2026-12-04T23:00:00Z",
-   "window_et": "6:00 PM\u20136:05 PM ET",
-   "lock_side": "down",
-   "lock_pct": 95.0,
-   "result_side": null
-  },
-  "built_et": "6:07:46 PM ET"
+  "last_window": null,
+  "built_et": "6:10:18 PM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-04T22:50:00Z",
-   "window_et": "5:50 PM\u20135:55 PM ET",
+   "window": "2026-12-04T22:55:00Z",
+   "window_et": "5:55 PM\u20136:00 PM ET",
    "status": "NO_PLAY",
    "side": null,
    "stake": null,
@@ -106,22 +82,5 @@
   "piggy": 11.8875,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 98.5%",
-   "side": "down",
-   "pct": 98.5,
-   "t_et": "6:07:41 PM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 95.0%",
-   "side": "down",
-   "pct": 95.0,
-   "t_et": "6:00 PM\u20136:05 PM ET"
-  }
- ]
+ "tape": []
 }
