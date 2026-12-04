@@ -1,31 +1,53 @@
 {
- "built_at": "2026-12-04T19:20:42Z",
- "built_et": "2:20:42 PM ET",
+ "built_at": "2026-12-04T19:23:16Z",
+ "built_et": "2:23:16 PM ET",
  "window": {
   "start": "2026-12-04T19:20:00Z",
   "start_ep": 1796412000,
   "end_ep": 1796412300,
   "label_et": "2:20 PM\u20132:25 PM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 49431.005000000005,
+  "path": [
+   [
+    48,
+    49431.005000000005
+   ],
+   [
+    103,
+    49346.05
+   ],
+   [
+    141,
+    49317.585
+   ],
+   [
+    197,
+    49269.104999999996
+   ]
+  ],
+  "up_mid": 0.015,
+  "down_mid": 0.985
  },
  "terry": {
   "window_et": "2:20 PM\u20132:25 PM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 37.0,
+   "probability": 2.5,
    "since_et": "2:20:02 PM ET"
   },
   "first_call": null,
-  "lock": null,
+  "lock": {
+   "side": "down",
+   "probability": 95.5,
+   "at": "2026-12-04T19:22:33Z",
+   "at_et": "2:22:33 PM ET"
+  },
   "asks": {
-   "up": 0.38,
-   "down": 0.64
+   "up": 0.01,
+   "down": null
   },
   "last_window": null,
-  "built_et": "2:20:46 PM ET"
+  "built_et": "2:23:20 PM ET"
  },
  "lane": {
   "current": null,
@@ -78,11 +100,19 @@
    "l": 162,
    "played": 751
   },
-  "pot": 10.6972,
+  "pot": 11.9472,
   "piggy": 11.8875,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 95.5%",
+   "side": "down",
+   "pct": 95.5,
+   "t_et": "2:22:33 PM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
