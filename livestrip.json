@@ -1,59 +1,56 @@
 {
- "built_at": "2026-12-04T23:34:04Z",
- "built_et": "6:34:04 PM ET",
+ "built_at": "2026-12-04T23:37:30Z",
+ "built_et": "6:37:30 PM ET",
  "window": {
-  "start": "2026-12-04T23:30:00Z",
-  "start_ep": 1796427000,
-  "end_ep": 1796427300,
-  "label_et": "6:30 PM\u20136:35 PM ET",
-  "ptb": 44832.315,
+  "start": "2026-12-04T23:35:00Z",
+  "start_ep": 1796427300,
+  "end_ep": 1796427600,
+  "label_et": "6:35 PM\u20136:40 PM ET",
+  "ptb": 45162.994999999995,
   "path": [
    [
-    44,
-    44832.315
+    71,
+    45162.994999999995
    ],
    [
-    103,
-    45343.45
+    118,
+    45099.045
    ],
    [
-    161,
-    45065.125
-   ],
-   [
-    234,
-    45030.45
+    151,
+    45132.67
    ]
   ],
-  "up_mid": 0.85,
-  "down_mid": 0.045
+  "up_mid": 0.495,
+  "down_mid": 0.49
  },
  "terry": {
-  "window_et": "6:30 PM\u20136:35 PM ET",
+  "window_et": "6:35 PM\u20136:40 PM ET",
   "lean": {
    "side": "uncertain",
    "probability": null,
-   "since_et": "6:30:03 PM ET"
+   "since_et": "6:35:02 PM ET"
   },
   "first_call": null,
-  "lock": {
-   "side": "up",
-   "probability": 96.5,
-   "at": "2026-12-04T23:33:42Z",
-   "at_et": "6:33:42 PM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": null,
-   "down": 0.01
+   "up": 0.58,
+   "down": 0.43
   },
-  "last_window": null,
-  "built_et": "6:34:14 PM ET"
+  "last_window": {
+   "window": "2026-12-04T23:30:00Z",
+   "window_et": "6:30 PM\u20136:35 PM ET",
+   "lock_side": "up",
+   "lock_pct": 96.5,
+   "result_side": null
+  },
+  "built_et": "6:37:33 PM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-04T23:15:00Z",
-   "window_et": "6:15 PM\u20136:20 PM ET",
+   "window": "2026-12-04T23:20:00Z",
+   "window_et": "6:20 PM\u20136:25 PM ET",
    "status": "NO_PLAY",
    "side": null,
    "stake": null,
@@ -106,12 +103,12 @@
  },
  "tape": [
   {
-   "kind": "lock",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "LOCK UP 96.5%",
+   "text": "last window LOCK UP 96.5%",
    "side": "up",
    "pct": 96.5,
-   "t_et": "6:33:42 PM ET"
+   "t_et": "6:30 PM\u20136:35 PM ET"
   }
  ]
 }
