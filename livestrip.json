@@ -1,53 +1,57 @@
 {
- "built_at": "2026-12-05T19:59:58Z",
- "built_et": "2:59:58 PM ET",
+ "built_at": "2026-12-05T20:02:22Z",
+ "built_et": "3:02:22 PM ET",
  "window": {
-  "start": "2026-12-05T19:55:00Z",
-  "start_ep": 1796500500,
-  "end_ep": 1796500800,
-  "label_et": "2:55 PM\u20133:00 PM ET",
-  "ptb": 42940.645000000004,
+  "start": "2026-12-05T20:00:00Z",
+  "start_ep": 1796500800,
+  "end_ep": 1796501100,
+  "label_et": "3:00 PM\u20133:05 PM ET",
+  "ptb": 43174.34,
   "path": [
    [
-    63,
-    42940.645000000004
+    57,
+    43174.34
    ],
    [
-    133,
-    42999.795
-   ],
-   [
-    188,
-    43084.945
-   ],
-   [
-    291,
-    43165.64
+    110,
+    43235.884999999995
    ]
   ],
-  "up_mid": 0.525,
-  "down_mid": 0.475
+  "up_mid": 0.555,
+  "down_mid": 0.405
  },
  "terry": {
   "window_et": "3:00 PM\u20133:05 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": null,
-   "since_et": "3:00:01 PM ET"
+   "side": "up",
+   "probability": 77.2,
+   "since_et": "3:02:23 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 76.8,
+   "ask": 0.74,
+   "at": "2026-12-05T20:02:23Z",
+   "at_et": "3:02:23 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.44,
-   "down": 0.57
+   "up": 0.78,
+   "down": 0.24
   },
-  "last_window": null,
-  "built_et": "3:00:05 PM ET"
+  "last_window": {
+   "window": "2026-12-05T19:55:00Z",
+   "window_et": "2:55 PM\u20133:00 PM ET",
+   "lock_side": "up",
+   "lock_pct": 96.5,
+   "result_side": null
+  },
+  "built_et": "3:02:28 PM ET"
  },
  "lane": {
   "current": {
-   "window": "2026-12-05T19:55:00Z",
-   "window_et": "2:55 PM\u20133:00 PM ET",
+   "window": "2026-12-05T20:00:00Z",
+   "window_et": "3:00 PM\u20133:05 PM ET",
    "status": "NO_PLAY",
    "side": "up",
    "stake": null,
@@ -62,8 +66,8 @@
    "replay_spent": null
   },
   "last": {
-   "window": "2026-12-05T19:55:00Z",
-   "window_et": "2:55 PM\u20133:00 PM ET",
+   "window": "2026-12-05T20:00:00Z",
+   "window_et": "3:00 PM\u20133:05 PM ET",
    "status": "NO_PLAY",
    "side": "up",
    "stake": null,
@@ -115,6 +119,22 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 76.8% @ 74c",
+   "side": "up",
+   "pct": 76.8,
+   "t_et": "3:02:23 PM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 96.5%",
+   "side": "up",
+   "pct": 96.5,
+   "t_et": "2:55 PM\u20133:00 PM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
