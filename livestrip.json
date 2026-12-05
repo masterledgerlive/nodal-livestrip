@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T10:05:53Z",
- "built_et": "5:05:53 AM ET",
+ "built_at": "2026-12-05T10:08:15Z",
+ "built_et": "5:08:15 AM ET",
  "window": {
   "start": "2026-12-05T10:05:00Z",
   "start_ep": 1796465100,
@@ -11,46 +11,90 @@
    [
     52,
     44678.315
+   ],
+   [
+    112,
+    44649.805
+   ],
+   [
+    170,
+    44661.86
    ]
   ],
-  "up_mid": 0.565,
-  "down_mid": 0.415
+  "up_mid": 0.76,
+  "down_mid": 0.275
  },
  "terry": {
   "window_et": "5:05 AM\u20135:10 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 69.4,
-   "since_et": "5:05:03 AM ET"
+   "side": "up",
+   "probability": 82.5,
+   "since_et": "5:07:12 AM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 80.1,
+   "ask": 0.72,
+   "at": "2026-12-05T10:07:12Z",
+   "at_et": "5:07:12 AM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.69,
-   "down": 0.32
+   "up": 0.77,
+   "down": 0.24
   },
   "last_window": null,
-  "built_et": "5:05:56 AM ET"
+  "built_et": "5:08:21 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-05T09:50:00Z",
-   "window_et": "4:50 AM\u20134:55 AM ET",
-   "status": "NO_PLAY",
-   "side": null,
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
+  "current": {
+   "window": "2026-12-05T10:05:00Z",
+   "window_et": "5:05 AM\u20135:10 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.261,
+   "entry_price": 0.69,
+   "shares": 0.37,
    "result": null,
    "profit": null,
    "payout": null,
-   "order_id": null,
+   "order_id": "E4T1CBS015PB",
    "call_made_et": null,
-   "stake_rule": null,
+   "stake_rule": "GROWTH priced $0.2610 \u2014 solve on run base $8.53 (1 tokens) at ladder TF 1.00%, ask 0.71, win streak 1, succession x1.250, overdue x1.00 (q 0.2170, due >=5, deep >=10), run cum_pl -5.0000 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $8.53 + own booked cum +0.0000; whole bank $25.59 stands as reserve (not solved on)",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-12-05T10:05:00Z",
+   "window_et": "5:05 AM\u20135:10 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.261,
+   "entry_price": 0.69,
+   "shares": 0.37,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E4T1CBS015PB",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.2610 \u2014 solve on run base $8.53 (1 tokens) at ladder TF 1.00%, ask 0.71, win streak 1, succession x1.250, overdue x1.00 (q 0.2170, due >=5, deep >=10), run cum_pl -5.0000 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $8.53 + own booked cum +0.0000; whole bank $25.59 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-12-05T10:05:00Z",
+   "window_et": "5:05 AM\u20135:10 AM ET",
+   "status": "PLAYED",
+   "side": "up",
+   "stake": 0.261,
+   "entry_price": 0.69,
+   "shares": 0.37,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E4T1CBS015PB",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.2610 \u2014 solve on run base $8.53 (1 tokens) at ladder TF 1.00%, ask 0.71, win streak 1, succession x1.250, overdue x1.00 (q 0.2170, due >=5, deep >=10), run cum_pl -5.0000 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $8.53 + own booked cum +0.0000; whole bank $25.59 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -81,13 +125,29 @@
   "record": {
    "w": 635,
    "l": 176,
-   "played": 811
+   "played": 812
   },
-  "pot": 0.2931,
-  "piggy": 0.9679,
+  "pot": 8.2743,
+  "piggy": 8.5296,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 69c \u00b7 $0.261",
+   "side": "up",
+   "pct": null,
+   "t_et": "5:05 AM\u20135:10 AM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 80.1% @ 72c",
+   "side": "up",
+   "pct": 80.1,
+   "t_et": "5:07:12 AM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
