@@ -1,109 +1,56 @@
 {
- "built_at": "2026-12-05T07:54:02Z",
- "built_et": "2:54:02 AM ET",
+ "built_at": "2026-12-05T07:56:15Z",
+ "built_et": "2:56:15 AM ET",
  "window": {
-  "start": "2026-12-05T07:50:00Z",
-  "start_ep": 1796457000,
-  "end_ep": 1796457300,
-  "label_et": "2:50 AM\u20132:55 AM ET",
-  "ptb": 44652.545,
+  "start": "2026-12-05T07:55:00Z",
+  "start_ep": 1796457300,
+  "end_ep": 1796457600,
+  "label_et": "2:55 AM\u20133:00 AM ET",
+  "ptb": 44713.765,
   "path": [
    [
     49,
-    44652.545
-   ],
-   [
-    100,
-    44750.729999999996
-   ],
-   [
-    143,
-    44803.240000000005
-   ],
-   [
-    202,
-    44767.575
+    44713.765
    ]
   ],
-  "up_mid": 0.905,
-  "down_mid": 0.045
+  "up_mid": 0.495,
+  "down_mid": 0.445
  },
  "terry": {
-  "window_et": "2:50 AM\u20132:55 AM ET",
+  "window_et": "2:55 AM\u20133:00 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 32.9,
-   "since_et": "2:54:03 AM ET"
+   "side": "uncertain",
+   "probability": 60.5,
+   "since_et": "2:55:02 AM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 76.8,
-   "ask": 0.72,
-   "at": "2026-12-05T07:51:33Z",
-   "at_et": "2:51:33 AM ET"
-  },
-  "lock": {
-   "side": "up",
-   "probability": 94.5,
-   "at": "2026-12-05T07:53:12Z",
-   "at_et": "2:53:12 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.38,
-   "down": 0.63
+   "up": 0.59,
+   "down": 0.43
   },
   "last_window": null,
-  "built_et": "2:54:07 AM ET"
+  "built_et": "2:56:18 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-05T07:50:00Z",
-   "window_et": "2:50 AM\u20132:55 AM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.05,
-   "entry_price": 0.79,
-   "shares": 0.07,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E4R38AK015P4",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $0.19 (0 tokens) at ladder TF 1.00%, ask 0.75, win streak 0, succession x1.000 (confidence floor: Terry 76.76% < 80%), overdue x1.00 (q 0.2181, due >=5, deep >=10), run cum_pl -0.7734 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $0.97 + own booked cum -0.7734; whole bank $2.17 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-05T07:50:00Z",
    "window_et": "2:50 AM\u20132:55 AM ET",
-   "status": "PLAYED",
+   "status": "EXITED_MARK",
    "side": "up",
    "stake": 0.05,
    "entry_price": 0.79,
    "shares": 0.07,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.0133,
+   "payout": 0.0686,
    "order_id": "E4R38AK015P4",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $0.19 (0 tokens) at ladder TF 1.00%, ask 0.75, win streak 0, succession x1.000 (confidence floor: Terry 76.76% < 80%), overdue x1.00 (q 0.2181, due >=5, deep >=10), run cum_pl -0.7734 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $0.97 + own booked cum -0.7734; whole bank $2.17 stands as reserve (not solved on)",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-05T07:50:00Z",
-   "window_et": "2:50 AM\u20132:55 AM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.05,
-   "entry_price": 0.79,
-   "shares": 0.07,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E4R38AK015P4",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $0.19 (0 tokens) at ladder TF 1.00%, ask 0.75, win streak 0, succession x1.000 (confidence floor: Terry 76.76% < 80%), overdue x1.00 (q 0.2181, due >=5, deep >=10), run cum_pl -0.7734 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $0.97 + own booked cum -0.7734; whole bank $2.17 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -132,39 +79,15 @@
    }
   },
   "record": {
-   "w": 631,
+   "w": 632,
    "l": 176,
    "played": 808
   },
-  "pot": 0.1828,
+  "pot": 0.2461,
   "piggy": 0.9679,
   "protocol": "RIDET-17"
  },
  "tape": [
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 79c \u00b7 $0.05",
-   "side": "up",
-   "pct": null,
-   "t_et": "2:50 AM\u20132:55 AM ET"
-  },
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK UP 94.5%",
-   "side": "up",
-   "pct": 94.5,
-   "t_et": "2:53:12 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 76.8% @ 72c",
-   "side": "up",
-   "pct": 76.8,
-   "t_et": "2:51:33 AM ET"
-  },
   {
    "kind": "result",
    "who": "OUR LANE",
