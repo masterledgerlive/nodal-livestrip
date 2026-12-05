@@ -1,75 +1,69 @@
 {
- "built_at": "2026-12-05T07:28:27Z",
- "built_et": "2:28:27 AM ET",
+ "built_at": "2026-12-05T07:31:41Z",
+ "built_et": "2:31:41 AM ET",
  "window": {
-  "start": "2026-12-05T07:25:00Z",
-  "start_ep": 1796455500,
-  "end_ep": 1796455800,
-  "label_et": "2:25 AM\u20132:30 AM ET",
-  "ptb": 44820.104999999996,
+  "start": "2026-12-05T07:30:00Z",
+  "start_ep": 1796455800,
+  "end_ep": 1796456100,
+  "label_et": "2:30 AM\u20132:35 AM ET",
+  "ptb": 45092.7,
   "path": [
    [
-    22,
-    44820.104999999996
+    37,
+    45092.7
    ],
    [
-    84,
-    44998.325
-   ],
-   [
-    118,
-    44961.725000000006
-   ],
-   [
-    160,
-    44952.84
-   ],
-   [
-    195,
-    44960.15
+    87,
+    45082.244999999995
    ]
   ],
-  "up_mid": 0.625,
-  "down_mid": 0.435
+  "up_mid": 0.715,
+  "down_mid": 0.275
  },
  "terry": {
-  "window_et": "2:25 AM\u20132:30 AM ET",
+  "window_et": "2:30 AM\u20132:35 AM ET",
   "lean": {
    "side": "up",
-   "probability": 68.5,
-   "since_et": "2:28:32 AM ET"
+   "probability": 94.7,
+   "since_et": "2:31:29 AM ET"
   },
   "first_call": {
    "side": "up",
-   "probability": 75.5,
-   "ask": 0.69,
-   "at": "2026-12-05T07:28:32Z",
-   "at_et": "2:28:32 AM ET"
+   "probability": 91.2,
+   "ask": 0.82,
+   "at": "2026-12-05T07:31:29Z",
+   "at_et": "2:31:29 AM ET"
   },
   "lock": null,
   "asks": {
-   "up": 0.65,
-   "down": 0.38
+   "up": 0.89,
+   "down": 0.12
   },
-  "last_window": null,
-  "built_et": "2:28:34 AM ET"
+  "last_window": {
+   "window": "2026-12-05T07:25:00Z",
+   "window_et": "2:25 AM\u20132:30 AM ET",
+   "lock_side": "up",
+   "lock_pct": 97.5,
+   "result_side": null
+  },
+  "built_et": "2:31:44 AM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-05T07:20:00Z",
-   "window_et": "2:20 AM\u20132:25 AM ET",
-   "status": "PLAYED",
+   "window": "2026-12-05T07:25:00Z",
+   "window_et": "2:25 AM\u20132:30 AM ET",
+   "status": "EXITED_30",
    "side": "up",
    "stake": 0.05,
-   "entry_price": 0.66,
+   "entry_price": 0.69,
    "shares": 0.07,
-   "result": "LOSS",
-   "profit": -0.0462,
-   "payout": 0.0,
-   "order_id": "E4QNPBRG15P2",
+   "result": "WIN",
+   "profit": 0.0196,
+   "payout": 0.0679,
+   "order_id": "E4QRPV1015P2",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $0.25 (0 tokens) at ladder TF 1.00%, ask 0.69, win streak 0, succession x1.000 (confidence floor: Terry 76.09% < 80%), overdue x1.00 (q 0.2170, due >=5, deep >=10), run cum_pl -0.7138 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $0.97 + own booked cum -0.7138; whole bank $2.22 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $0.21 (0 tokens) at ladder TF 1.00%, ask 0.67, win streak 0, succession x1.000 (confidence floor: Terry 75.50% < 80%), overdue x1.00 (q 0.2179, due >=5, deep >=10), run cum_pl -0.7600 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $0.97 + own booked cum -0.7600; whole bank $2.17 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -101,11 +95,11 @@
    }
   },
   "record": {
-   "w": 628,
+   "w": 629,
    "l": 175,
-   "played": 803
+   "played": 804
   },
-  "pot": 0.2335,
+  "pot": 0.2548,
   "piggy": 0.9679,
   "protocol": "RIDET-17"
  },
@@ -113,10 +107,34 @@
   {
    "kind": "first_call",
    "who": "TERRY",
-   "text": "FIRST CALL UP 75.5% @ 69c",
+   "text": "FIRST CALL UP 91.2% @ 82c",
    "side": "up",
-   "pct": 75.5,
-   "t_et": "2:28:32 AM ET"
+   "pct": 91.2,
+   "t_et": "2:31:29 AM ET"
+  },
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "UP \u2014 WIN +0.0196",
+   "side": "up",
+   "pct": null,
+   "t_et": "2:25 AM\u20132:30 AM ET"
+  },
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 69c \u00b7 $0.05",
+   "side": "up",
+   "pct": null,
+   "t_et": "2:25 AM\u20132:30 AM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 97.5%",
+   "side": "up",
+   "pct": 97.5,
+   "t_et": "2:25 AM\u20132:30 AM ET"
   },
   {
    "kind": "result",
