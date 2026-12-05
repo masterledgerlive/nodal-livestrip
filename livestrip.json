@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T18:36:40Z",
- "built_et": "1:36:40 PM ET",
+ "built_at": "2026-12-05T18:38:49Z",
+ "built_et": "1:38:49 PM ET",
  "window": {
   "start": "2026-12-05T18:35:00Z",
   "start_ep": 1796495700,
@@ -19,16 +19,28 @@
    [
     104,
     43340.84
+   ],
+   [
+    129,
+    43313.58
+   ],
+   [
+    168,
+    43316.735
+   ],
+   [
+    218,
+    43334.81
    ]
   ],
-  "up_mid": 0.135,
-  "down_mid": 0.885
+  "up_mid": 0.375,
+  "down_mid": 0.625
  },
  "terry": {
   "window_et": "1:35 PM\u20131:40 PM ET",
   "lean": {
    "side": "down",
-   "probability": 10.1,
+   "probability": 0.8,
    "since_et": "1:36:30 PM ET"
   },
   "first_call": {
@@ -38,26 +50,31 @@
    "at": "2026-12-05T18:36:30Z",
    "at_et": "1:36:30 PM ET"
   },
-  "lock": null,
+  "lock": {
+   "side": "down",
+   "probability": 95.5,
+   "at": "2026-12-05T18:37:33Z",
+   "at_et": "1:37:33 PM ET"
+  },
   "asks": {
-   "up": 0.13,
-   "down": 0.88
+   "up": 0.01,
+   "down": null
   },
   "last_window": null,
-  "built_et": "1:36:44 PM ET"
+  "built_et": "1:38:55 PM ET"
  },
  "lane": {
   "current": {
    "window": "2026-12-05T18:35:00Z",
    "window_et": "1:35 PM\u20131:40 PM ET",
-   "status": "PLAYED",
+   "status": "EXITED_MARK",
    "side": "down",
    "stake": 1.075,
    "entry_price": 0.93,
    "shares": 1.21,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.0605,
+   "payout": 1.1858,
    "order_id": "E51AFF8015P4",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $1.0750 \u2014 solve on run base $13.29 (2 tokens) at ladder TF 1.00%, ask 0.89, win streak 0, succession x1.000, overdue x1.00 (q 0.2152, due >=5, deep >=10), run cum_pl -0.9501 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $8.53 + own booked cum +4.7565; whole bank $31.12 stands as reserve (not solved on)",
@@ -66,35 +83,20 @@
   "last": {
    "window": "2026-12-05T18:35:00Z",
    "window_et": "1:35 PM\u20131:40 PM ET",
-   "status": "PLAYED",
+   "status": "EXITED_MARK",
    "side": "down",
    "stake": 1.075,
    "entry_price": 0.93,
    "shares": 1.21,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.0605,
+   "payout": 1.1858,
    "order_id": "E51AFF8015P4",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $1.0750 \u2014 solve on run base $13.29 (2 tokens) at ladder TF 1.00%, ask 0.89, win streak 0, succession x1.000, overdue x1.00 (q 0.2152, due >=5, deep >=10), run cum_pl -0.9501 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $8.53 + own booked cum +4.7565; whole bank $31.12 stands as reserve (not solved on)",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-05T18:35:00Z",
-   "window_et": "1:35 PM\u20131:40 PM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 1.075,
-   "entry_price": 0.93,
-   "shares": 1.21,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E51AFF8015P4",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $1.0750 \u2014 solve on run base $13.29 (2 tokens) at ladder TF 1.00%, ask 0.89, win streak 0, succession x1.000, overdue x1.00 (q 0.2152, due >=5, deep >=10), run cum_pl -0.9501 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $8.53 + own booked cum +4.7565; whole bank $31.12 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -115,7 +117,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 1.2603,
+   "profits_available": 1.3208,
    "record": {
     "w": 0,
     "l": 0,
@@ -123,22 +125,22 @@
    }
   },
   "record": {
-   "w": 693,
+   "w": 694,
    "l": 190,
    "played": 884
   },
-  "pot": 0.3194,
+  "pot": 1.2049,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
   {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY DOWN @ 93c \u00b7 $1.075",
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 95.5%",
    "side": "down",
-   "pct": null,
-   "t_et": "1:35 PM\u20131:40 PM ET"
+   "pct": 95.5,
+   "t_et": "1:37:33 PM ET"
   },
   {
    "kind": "first_call",
