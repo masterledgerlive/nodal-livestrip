@@ -1,87 +1,59 @@
 {
- "built_at": "2026-12-05T15:13:44Z",
- "built_et": "10:13:44 AM ET",
+ "built_at": "2026-12-05T15:16:39Z",
+ "built_et": "10:16:39 AM ET",
  "window": {
-  "start": "2026-12-05T15:10:00Z",
-  "start_ep": 1796483400,
-  "end_ep": 1796483700,
-  "label_et": "10:10 AM\u201310:15 AM ET",
-  "ptb": 42642.675,
+  "start": "2026-12-05T15:15:00Z",
+  "start_ep": 1796483700,
+  "end_ep": 1796484000,
+  "label_et": "10:15 AM\u201310:20 AM ET",
+  "ptb": 42470.31,
   "path": [
    [
-    37,
-    42642.675
+    17,
+    42470.31
    ],
    [
-    89,
-    42599.675
+    48,
+    42542.425
    ],
    [
-    130,
-    42632.055
-   ],
-   [
-    163,
-    42566.805
-   ],
-   [
-    206,
-    42378.95
+    92,
+    42471.61
    ]
   ],
-  "up_mid": 0.505,
-  "down_mid": 0.495
+  "up_mid": 0.745,
+  "down_mid": 0.27
  },
  "terry": {
-  "window_et": "10:10 AM\u201310:15 AM ET",
+  "window_et": "10:15 AM\u201310:20 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 0.2,
-   "since_et": "10:11:41 AM ET"
+   "side": "up",
+   "probability": 90.1,
+   "since_et": "10:16:30 AM ET"
   },
   "first_call": {
-   "side": "down",
-   "probability": 75.2,
-   "ask": 0.7,
-   "at": "2026-12-05T15:11:41Z",
-   "at_et": "10:11:41 AM ET"
+   "side": "up",
+   "probability": 78.6,
+   "ask": 0.74,
+   "at": "2026-12-05T15:16:30Z",
+   "at_et": "10:16:30 AM ET"
   },
-  "lock": {
-   "side": "down",
-   "probability": 97.5,
-   "at": "2026-12-05T15:13:12Z",
-   "at_et": "10:13:12 AM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.88,
+   "down": 0.13
   },
   "last_window": {
-   "window": "2026-12-05T15:05:00Z",
-   "window_et": "10:05 AM\u201310:10 AM ET",
-   "lock_side": "down",
-   "lock_pct": 98.5,
-   "result_side": null
-  },
-  "built_et": "10:13:46 AM ET"
- },
- "lane": {
-  "current": {
    "window": "2026-12-05T15:10:00Z",
    "window_et": "10:10 AM\u201310:15 AM ET",
-   "status": "EXITED_MARK",
-   "side": "down",
-   "stake": 0.319,
-   "entry_price": 0.71,
-   "shares": 0.46,
-   "result": "WIN",
-   "profit": 0.5842,
-   "payout": 0.9108,
-   "order_id": "E4YCPJ9G15P6",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.3190 \u2014 solve on run base $13.67 (2 tokens) at ladder TF 1.00%, ask 0.70, win streak 0, succession x1.000 (confidence floor: Terry 75.25% < 80%), overdue x1.00 (q 0.2167, due >=5, deep >=10), run cum_pl -0.7275 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $8.53 + own booked cum +5.1401; whole bank $30.85 stands as reserve (not solved on)",
-   "replay_spent": null
+   "lock_side": "down",
+   "lock_pct": 97.5,
+   "result_side": null
   },
+  "built_et": "10:16:42 AM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-05T15:10:00Z",
    "window_et": "10:10 AM\u201310:15 AM ET",
@@ -119,7 +91,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 2.0671,
+   "profits_available": 2.2281,
    "record": {
     "w": 0,
     "l": 0,
@@ -131,26 +103,26 @@
    "l": 187,
    "played": 864
   },
-  "pot": 0.9569,
+  "pot": 1.8679,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
   {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 97.5%",
-   "side": "down",
-   "pct": 97.5,
-   "t_et": "10:13:12 AM ET"
-  },
-  {
    "kind": "first_call",
    "who": "TERRY",
-   "text": "FIRST CALL DOWN 75.2% @ 70c",
+   "text": "FIRST CALL UP 78.6% @ 74c",
+   "side": "up",
+   "pct": 78.6,
+   "t_et": "10:16:30 AM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK DOWN 97.5%",
    "side": "down",
-   "pct": 75.2,
-   "t_et": "10:11:41 AM ET"
+   "pct": 97.5,
+   "t_et": "10:10 AM\u201310:15 AM ET"
   },
   {
    "kind": "result",
@@ -166,14 +138,6 @@
    "text": "AUTO-BUY UP @ 61c \u00b7 $0.3039",
    "side": "up",
    "pct": null,
-   "t_et": "10:05 AM\u201310:10 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 98.5%",
-   "side": "down",
-   "pct": 98.5,
    "t_et": "10:05 AM\u201310:10 AM ET"
   },
   {
