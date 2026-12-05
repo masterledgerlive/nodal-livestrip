@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-05T04:15:26Z",
- "built_et": "11:15:26 PM ET",
+ "built_at": "2026-12-05T04:18:02Z",
+ "built_et": "11:18:02 PM ET",
  "window": {
   "start": "2026-12-05T04:15:00Z",
   "start_ep": 1796444100,
@@ -11,34 +11,67 @@
    [
     24,
     44653.555
+   ],
+   [
+    69,
+    44568.215
+   ],
+   [
+    104,
+    44474.99
+   ],
+   [
+    159,
+    44540.18
    ]
   ],
-  "up_mid": 0.465,
-  "down_mid": 0.515
+  "up_mid": 0.165,
+  "down_mid": 0.875
  },
  "terry": {
   "window_et": "11:15 PM\u201311:20 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 33.2,
-   "since_et": "11:15:03 PM ET"
+   "side": "down",
+   "probability": 14.9,
+   "since_et": "11:16:30 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "down",
+   "probability": 88.9,
+   "ask": 0.88,
+   "at": "2026-12-05T04:16:30Z",
+   "at_et": "11:16:30 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.28,
-   "down": 0.73
+   "up": 0.18,
+   "down": 0.84
   },
   "last_window": null,
-  "built_et": "11:15:31 PM ET"
+  "built_et": "11:18:09 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-05T04:10:00Z",
-   "window_et": "11:10 PM\u201311:15 PM ET",
+  "current": {
+   "window": "2026-12-05T04:15:00Z",
+   "window_et": "11:15 PM\u201311:20 PM ET",
    "status": "NO_PLAY",
-   "side": "up",
+   "side": "down",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-05T04:15:00Z",
+   "window_et": "11:15 PM\u201311:20 PM ET",
+   "status": "NO_PLAY",
+   "side": "down",
    "stake": null,
    "entry_price": null,
    "shares": null,
@@ -88,6 +121,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 88.9% @ 88c",
+   "side": "down",
+   "pct": 88.9,
+   "t_et": "11:16:30 PM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
