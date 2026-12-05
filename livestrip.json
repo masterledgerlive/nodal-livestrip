@@ -1,92 +1,62 @@
 {
- "built_at": "2026-12-05T06:41:58Z",
- "built_et": "1:41:58 AM ET",
+ "built_at": "2026-12-05T06:46:50Z",
+ "built_et": "1:46:50 AM ET",
  "window": {
-  "start": "2026-12-05T06:40:00Z",
-  "start_ep": 1796452800,
-  "end_ep": 1796453100,
-  "label_et": "1:40 AM\u20131:45 AM ET",
-  "ptb": 44648.025,
+  "start": "2026-12-05T06:45:00Z",
+  "start_ep": 1796453100,
+  "end_ep": 1796453400,
+  "label_et": "1:45 AM\u20131:50 AM ET",
+  "ptb": 44561.505000000005,
   "path": [
    [
-    69,
-    44648.025
+    62,
+    44561.505000000005
    ]
   ],
-  "up_mid": 0.705,
-  "down_mid": 0.245
+  "up_mid": 0.49,
+  "down_mid": 0.58
  },
  "terry": {
-  "window_et": "1:40 AM\u20131:45 AM ET",
+  "window_et": "1:45 AM\u20131:50 AM ET",
   "lean": {
    "side": "up",
-   "probability": 74.6,
-   "since_et": "1:41:29 AM ET"
+   "probability": 99.4,
+   "since_et": "1:46:29 AM ET"
   },
   "first_call": {
    "side": "up",
-   "probability": 87.0,
-   "ask": 0.8,
-   "at": "2026-12-05T06:41:29Z",
-   "at_et": "1:41:29 AM ET"
+   "probability": 78.7,
+   "ask": 0.73,
+   "at": "2026-12-05T06:46:29Z",
+   "at_et": "1:46:29 AM ET"
   },
   "lock": null,
   "asks": {
-   "up": 0.72,
-   "down": 0.29
+   "up": 0.95,
+   "down": 0.06
   },
   "last_window": null,
-  "built_et": "1:42:08 AM ET"
+  "built_et": "1:46:57 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-05T06:40:00Z",
-   "window_et": "1:40 AM\u20131:45 AM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.05,
-   "entry_price": 0.78,
-   "shares": 0.07,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E4Q37MBG15P5",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $0.20 (0 tokens) at ladder TF 1.00%, ask 0.69, win streak 0, succession x1.000, overdue x1.00 (q 0.2176, due >=5, deep >=10), run cum_pl -0.7672 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $0.97 + own booked cum -0.7672; whole bank $2.16 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-05T06:40:00Z",
    "window_et": "1:40 AM\u20131:45 AM ET",
-   "status": "PLAYED",
+   "status": "EXITED_MARK",
    "side": "up",
    "stake": 0.05,
    "entry_price": 0.78,
    "shares": 0.07,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.014,
+   "payout": 0.0686,
    "order_id": "E4Q37MBG15P5",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $0.20 (0 tokens) at ladder TF 1.00%, ask 0.69, win streak 0, succession x1.000, overdue x1.00 (q 0.2176, due >=5, deep >=10), run cum_pl -0.7672 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $0.97 + own booked cum -0.7672; whole bank $2.16 stands as reserve (not solved on)",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-05T06:40:00Z",
-   "window_et": "1:40 AM\u20131:45 AM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.05,
-   "entry_price": 0.78,
-   "shares": 0.07,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E4Q37MBG15P5",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $0.20 (0 tokens) at ladder TF 1.00%, ask 0.69, win streak 0, succession x1.000, overdue x1.00 (q 0.2176, due >=5, deep >=10), run cum_pl -0.7672 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $0.97 + own booked cum -0.7672; whole bank $2.16 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -115,30 +85,22 @@
    }
   },
   "record": {
-   "w": 622,
+   "w": 623,
    "l": 173,
    "played": 796
   },
-  "pot": 0.1725,
+  "pot": 0.2365,
   "piggy": 0.9679,
   "protocol": "RIDET-17"
  },
  "tape": [
   {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 78c \u00b7 $0.05",
-   "side": "up",
-   "pct": null,
-   "t_et": "1:40 AM\u20131:45 AM ET"
-  },
-  {
    "kind": "first_call",
    "who": "TERRY",
-   "text": "FIRST CALL UP 87.0% @ 80c",
+   "text": "FIRST CALL UP 78.7% @ 73c",
    "side": "up",
-   "pct": 87.0,
-   "t_et": "1:41:29 AM ET"
+   "pct": 78.7,
+   "t_et": "1:46:29 AM ET"
   },
   {
    "kind": "result",
