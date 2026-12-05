@@ -1,83 +1,39 @@
 {
- "built_at": "2026-12-05T22:54:18Z",
- "built_et": "5:54:18 PM ET",
+ "built_at": "2026-12-05T22:56:19Z",
+ "built_et": "5:56:19 PM ET",
  "window": {
-  "start": "2026-12-05T22:50:00Z",
-  "start_ep": 1796511000,
-  "end_ep": 1796511300,
-  "label_et": "5:50 PM\u20135:55 PM ET",
-  "ptb": 43291.125,
+  "start": "2026-12-05T22:55:00Z",
+  "start_ep": 1796511300,
+  "end_ep": 1796511600,
+  "label_et": "5:55 PM\u20136:00 PM ET",
+  "ptb": 43182.79,
   "path": [
    [
-    59,
-    43291.125
-   ],
-   [
-    120,
-    43295.545
-   ],
-   [
-    160,
-    43277.185
-   ],
-   [
-    218,
-    43208.98
+    38,
+    43182.79
    ]
   ],
-  "up_mid": 0.855,
-  "down_mid": 0.135
+  "up_mid": 0.445,
+  "down_mid": 0.555
  },
  "terry": {
-  "window_et": "5:50 PM\u20135:55 PM ET",
+  "window_et": "5:55 PM\u20136:00 PM ET",
   "lean": {
-   "side": "down",
-   "probability": 1.8,
-   "since_et": "5:53:38 PM ET"
+   "side": "uncertain",
+   "probability": 23.5,
+   "since_et": "5:55:01 PM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 77.6,
-   "ask": 0.76,
-   "at": "2026-12-05T22:51:49Z",
-   "at_et": "5:51:49 PM ET"
-  },
-  "lock": {
-   "side": "down",
-   "probability": 95.5,
-   "at": "2026-12-05T22:54:20Z",
-   "at_et": "5:54:20 PM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.02,
-   "down": 0.99
+   "up": 0.29,
+   "down": 0.72
   },
-  "last_window": {
-   "window": "2026-12-05T22:45:00Z",
-   "window_et": "5:45 PM\u20135:50 PM ET",
-   "lock_side": "down",
-   "lock_pct": 98.5,
-   "result_side": null
-  },
-  "built_et": "5:54:25 PM ET"
+  "last_window": null,
+  "built_et": "5:56:28 PM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-05T22:50:00Z",
-   "window_et": "5:50 PM\u20135:55 PM ET",
-   "status": "POT_DONE",
-   "side": "up",
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": null,
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-05T22:50:00Z",
    "window_et": "5:50 PM\u20135:55 PM ET",
@@ -131,30 +87,5 @@
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 95.5%",
-   "side": "down",
-   "pct": 95.5,
-   "t_et": "5:54:20 PM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 77.6% @ 76c",
-   "side": "up",
-   "pct": 77.6,
-   "t_et": "5:51:49 PM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 98.5%",
-   "side": "down",
-   "pct": 98.5,
-   "t_et": "5:45 PM\u20135:50 PM ET"
-  }
- ]
+ "tape": []
 }
