@@ -1,31 +1,50 @@
 {
- "built_at": "2026-12-05T19:15:17Z",
- "built_et": "2:15:17 PM ET",
+ "built_at": "2026-12-05T19:17:02Z",
+ "built_et": "2:17:02 PM ET",
  "window": {
   "start": "2026-12-05T19:15:00Z",
   "start_ep": 1796498100,
   "end_ep": 1796498400,
   "label_et": "2:15 PM\u20132:20 PM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 43388.985,
+  "path": [
+   [
+    26,
+    43388.985
+   ],
+   [
+    65,
+    43378.34
+   ],
+   [
+    102,
+    43303.255000000005
+   ]
+  ],
+  "up_mid": 0.455,
+  "down_mid": 0.595
  },
  "terry": {
   "window_et": "2:15 PM\u20132:20 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 72.2,
-   "since_et": "2:15:03 PM ET"
+   "side": "up",
+   "probability": 84.5,
+   "since_et": "2:16:51 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 78.3,
+   "ask": 0.72,
+   "at": "2026-12-05T19:16:51Z",
+   "at_et": "2:16:51 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.64,
-   "down": 0.37
+   "up": 0.75,
+   "down": 0.26
   },
   "last_window": null,
-  "built_et": "2:15:20 PM ET"
+  "built_et": "2:17:06 PM ET"
  },
  "lane": {
   "current": null,
@@ -37,9 +56,9 @@
    "stake": 0.5429,
    "entry_price": 0.78,
    "shares": 0.7,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "LOSS",
+   "profit": -0.546,
+   "payout": 0.0,
    "order_id": "E51TFXP015P5",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.5429 \u2014 solve on run base $15.31 (2 tokens) at ladder TF 1.00%, ask 0.78, win streak 0, succession x1.000, overdue x1.00 (q 0.2135, due >=5, deep >=10), run cum_pl +1.1723 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $8.53 + own booked cum +6.7842; whole bank $33.39 stands as reserve (not solved on)",
@@ -66,7 +85,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 3.3827,
+   "profits_available": 1.9284,
    "record": {
     "w": 0,
     "l": 0,
@@ -75,7 +94,7 @@
   },
   "record": {
    "w": 700,
-   "l": 190,
+   "l": 191,
    "played": 891
   },
   "pot": 2.1326,
@@ -83,6 +102,22 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 78.3% @ 72c",
+   "side": "up",
+   "pct": 78.3,
+   "t_et": "2:16:51 PM ET"
+  },
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 LOSS -0.5460",
+   "side": "down",
+   "pct": null,
+   "t_et": "2:10 PM\u20132:15 PM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
