@@ -1,63 +1,48 @@
 {
- "built_at": "2026-12-05T01:29:19Z",
- "built_et": "8:29:19 PM ET",
+ "built_at": "2026-12-05T01:31:43Z",
+ "built_et": "8:31:43 PM ET",
  "window": {
-  "start": "2026-12-05T01:25:00Z",
-  "start_ep": 1796433900,
-  "end_ep": 1796434200,
-  "label_et": "8:25 PM\u20138:30 PM ET",
-  "ptb": 44247.425,
+  "start": "2026-12-05T01:30:00Z",
+  "start_ep": 1796434200,
+  "end_ep": 1796434500,
+  "label_et": "8:30 PM\u20138:35 PM ET",
+  "ptb": 44063.759999999995,
   "path": [
    [
-    47,
-    44247.425
-   ],
-   [
-    111,
-    44199.26
-   ],
-   [
-    154,
-    44197.59
-   ],
-   [
-    204,
-    44092.145000000004
-   ],
-   [
-    262,
-    44022.825
+    75,
+    44063.759999999995
    ]
   ],
   "up_mid": 0.505,
-  "down_mid": 0.495
+  "down_mid": 0.42
  },
  "terry": {
-  "window_et": "8:25 PM\u20138:30 PM ET",
+  "window_et": "8:30 PM\u20138:35 PM ET",
   "lean": {
    "side": "uncertain",
    "probability": null,
-   "since_et": "8:25:04 PM ET"
+   "since_et": "8:30:03 PM ET"
   },
   "first_call": null,
-  "lock": {
-   "side": "down",
-   "probability": 96.5,
-   "at": "2026-12-05T01:27:55Z",
-   "at_et": "8:27:55 PM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.39,
+   "down": 0.62
   },
-  "last_window": null,
-  "built_et": "8:29:25 PM ET"
+  "last_window": {
+   "window": "2026-12-05T01:25:00Z",
+   "window_et": "8:25 PM\u20138:30 PM ET",
+   "lock_side": "down",
+   "lock_pct": 96.5,
+   "result_side": null
+  },
+  "built_et": "8:31:49 PM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-05T01:10:00Z",
-   "window_et": "8:10 PM\u20138:15 PM ET",
+   "window": "2026-12-05T01:15:00Z",
+   "window_et": "8:15 PM\u20138:20 PM ET",
    "status": "NO_PLAY",
    "side": null,
    "stake": null,
@@ -110,12 +95,12 @@
  },
  "tape": [
   {
-   "kind": "lock",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "LOCK DOWN 96.5%",
+   "text": "last window LOCK DOWN 96.5%",
    "side": "down",
    "pct": 96.5,
-   "t_et": "8:27:55 PM ET"
+   "t_et": "8:25 PM\u20138:30 PM ET"
   },
   {
    "kind": "result",
