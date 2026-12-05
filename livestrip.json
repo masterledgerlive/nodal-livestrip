@@ -1,39 +1,73 @@
 {
- "built_at": "2026-12-05T21:00:20Z",
- "built_et": "4:00:20 PM ET",
+ "built_at": "2026-12-05T21:02:51Z",
+ "built_et": "4:02:51 PM ET",
  "window": {
   "start": "2026-12-05T21:00:00Z",
   "start_ep": 1796504400,
   "end_ep": 1796504700,
   "label_et": "4:00 PM\u20134:05 PM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 43205.68,
+  "path": [
+   [
+    56,
+    43205.68
+   ],
+   [
+    106,
+    43210.67
+   ],
+   [
+    140,
+    43196.505
+   ]
+  ],
+  "up_mid": 0.715,
+  "down_mid": 0.255
  },
  "terry": {
   "window_et": "4:00 PM\u20134:05 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 30.7,
-   "since_et": "4:00:03 PM ET"
+   "side": "down",
+   "probability": 37.5,
+   "since_et": "4:02:48 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 75.4,
+   "ask": 0.7,
+   "at": "2026-12-05T21:01:30Z",
+   "at_et": "4:01:30 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.37,
-   "down": 0.64
+   "up": 0.44,
+   "down": 0.57
   },
   "last_window": null,
-  "built_et": "4:00:24 PM ET"
+  "built_et": "4:02:54 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-05T20:55:00Z",
-   "window_et": "3:55 PM\u20134:00 PM ET",
+  "current": {
+   "window": "2026-12-05T21:00:00Z",
+   "window_et": "4:00 PM\u20134:05 PM ET",
    "status": "POT_DONE",
-   "side": "down",
+   "side": "up",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-05T21:00:00Z",
+   "window_et": "4:00 PM\u20134:05 PM ET",
+   "status": "POT_DONE",
+   "side": "up",
    "stake": null,
    "entry_price": null,
    "shares": null,
@@ -82,5 +116,14 @@
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 75.4% @ 70c",
+   "side": "up",
+   "pct": 75.4,
+   "t_et": "4:01:30 PM ET"
+  }
+ ]
 }
