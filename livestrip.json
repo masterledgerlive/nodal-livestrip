@@ -1,67 +1,40 @@
 {
- "built_at": "2026-12-05T05:14:15Z",
- "built_et": "12:14:15 AM ET",
+ "built_at": "2026-12-05T05:16:26Z",
+ "built_et": "12:16:26 AM ET",
  "window": {
-  "start": "2026-12-05T05:10:00Z",
-  "start_ep": 1796447400,
-  "end_ep": 1796447700,
-  "label_et": "12:10 AM\u201312:15 AM ET",
-  "ptb": 44807.16,
+  "start": "2026-12-05T05:15:00Z",
+  "start_ep": 1796447700,
+  "end_ep": 1796448000,
+  "label_et": "12:15 AM\u201312:20 AM ET",
+  "ptb": 44729.585,
   "path": [
    [
-    21,
-    44807.16
+    38,
+    44729.585
    ],
    [
-    82,
-    44662.335
-   ],
-   [
-    117,
-    44666.2
-   ],
-   [
-    167,
-    44625.275
-   ],
-   [
-    200,
-    44654.505000000005
-   ],
-   [
-    254,
-    44672.88
+    77,
+    44637.61
    ]
   ],
-  "up_mid": 0.475,
-  "down_mid": 0.525
+  "up_mid": 0.505,
+  "down_mid": 0.595
  },
  "terry": {
-  "window_et": "12:10 AM\u201312:15 AM ET",
+  "window_et": "12:15 AM\u201312:20 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 1.5,
-   "since_et": "12:10:06 AM ET"
+   "probability": 37.5,
+   "since_et": "12:15:01 AM ET"
   },
   "first_call": null,
-  "lock": {
-   "side": "down",
-   "probability": 97.5,
-   "at": "2026-12-05T05:12:33Z",
-   "at_et": "12:12:33 AM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.4,
+   "down": 0.61
   },
-  "last_window": {
-   "window": "2026-12-05T05:05:00Z",
-   "window_et": "12:05 AM\u201312:10 AM ET",
-   "lock_side": "up",
-   "lock_pct": 95.5,
-   "result_side": null
-  },
-  "built_et": "12:14:19 AM ET"
+  "last_window": null,
+  "built_et": "12:16:37 AM ET"
  },
  "lane": {
   "current": null,
@@ -119,22 +92,6 @@
   "protocol": "RIDET-17"
  },
  "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 97.5%",
-   "side": "down",
-   "pct": 97.5,
-   "t_et": "12:12:33 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 95.5%",
-   "side": "up",
-   "pct": 95.5,
-   "t_et": "12:05 AM\u201312:10 AM ET"
-  },
   {
    "kind": "result",
    "who": "OUR LANE",
