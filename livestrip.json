@@ -1,53 +1,48 @@
 {
- "built_at": "2026-12-06T00:36:16Z",
- "built_et": "7:36:16 PM ET",
+ "built_at": "2026-12-06T00:40:04Z",
+ "built_et": "7:40:04 PM ET",
  "window": {
-  "start": "2026-12-06T00:35:00Z",
-  "start_ep": 1796517300,
-  "end_ep": 1796517600,
-  "label_et": "7:35 PM\u20137:40 PM ET",
-  "ptb": 43257.7,
-  "path": [
-   [
-    49,
-    43257.7
-   ]
-  ],
-  "up_mid": 0.82,
-  "down_mid": 0.195
+  "start": "2026-12-06T00:40:00Z",
+  "start_ep": 1796517600,
+  "end_ep": 1796517900,
+  "label_et": "7:40 PM\u20137:45 PM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "7:35 PM\u20137:40 PM ET",
+  "window_et": "7:40 PM\u20137:45 PM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 81.3,
-   "since_et": "7:35:02 PM ET"
+   "probability": 48.6,
+   "since_et": "7:40:03 PM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.72,
-   "down": 0.29
+   "up": 0.51,
+   "down": 0.5
   },
   "last_window": null,
-  "built_et": "7:36:18 PM ET"
+  "built_et": "7:40:12 PM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-06T00:30:00Z",
-   "window_et": "7:30 PM\u20137:35 PM ET",
-   "status": "POT_DONE",
+   "window": "2026-12-06T00:35:00Z",
+   "window_et": "7:35 PM\u20137:40 PM ET",
+   "status": "PLAYED",
    "side": "up",
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
+   "stake": 0.0767,
+   "entry_price": 0.54,
+   "shares": 0.13,
    "result": null,
    "profit": null,
    "payout": null,
-   "order_id": null,
+   "order_id": "E56FB8CG15P5",
    "call_made_et": null,
-   "stake_rule": null,
+   "stake_rule": "GROWTH priced $0.0767 \u2014 solve on run base $5.12 (0 tokens) at ladder TF 1.00%, ask 0.60, win streak 0, succession x1.000 (confidence floor: Terry 77.07% < 80%), overdue x1.00 (q n/a, due >=None, deep >=None), run cum_pl +0.0000 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $5.12 + own booked cum +0.0000; whole bank $15.35 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -81,11 +76,20 @@
   "record": {
    "w": 0,
    "l": 0,
-   "played": 0
+   "played": 1
   },
-  "pot": 5.116,
+  "pot": 3.7968,
   "piggy": 5.116,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP @ 54c \u00b7 $0.0767",
+   "side": "up",
+   "pct": null,
+   "t_et": "7:35 PM\u20137:40 PM ET"
+  }
+ ]
 }
