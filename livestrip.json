@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T12:45:35Z",
- "built_et": "7:45:35 AM ET",
+ "built_at": "2026-12-06T12:47:46Z",
+ "built_et": "7:47:46 AM ET",
  "window": {
   "start": "2026-12-06T12:45:00Z",
   "start_ep": 1796561100,
@@ -11,34 +11,72 @@
    [
     34,
     46962.505000000005
+   ],
+   [
+    63,
+    47008.415
+   ],
+   [
+    105,
+    46923.59
+   ],
+   [
+    158,
+    46811.61
    ]
   ],
-  "up_mid": 0.295,
-  "down_mid": 0.685
+  "up_mid": 0.075,
+  "down_mid": 0.95
  },
  "terry": {
   "window_et": "7:45 AM\u20137:50 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 17.5,
-   "since_et": "7:45:01 AM ET"
+   "side": "down",
+   "probability": 2.4,
+   "since_et": "7:46:29 AM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "down",
+   "probability": 78.1,
+   "ask": 0.77,
+   "at": "2026-12-06T12:46:29Z",
+   "at_et": "7:46:29 AM ET"
+  },
+  "lock": {
+   "side": "down",
+   "probability": 96.5,
+   "at": "2026-12-06T12:47:33Z",
+   "at_et": "7:47:33 AM ET"
+  },
   "asks": {
-   "up": 0.17,
-   "down": 0.84
+   "up": 0.02,
+   "down": 0.99
   },
   "last_window": null,
-  "built_et": "7:45:38 AM ET"
+  "built_et": "7:47:50 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-06T12:40:00Z",
-   "window_et": "7:40 AM\u20137:45 AM ET",
+  "current": {
+   "window": "2026-12-06T12:45:00Z",
+   "window_et": "7:45 AM\u20137:50 AM ET",
    "status": "POT_DONE",
-   "side": "up",
+   "side": "down",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-06T12:45:00Z",
+   "window_et": "7:45 AM\u20137:50 AM ET",
+   "status": "POT_DONE",
+   "side": "down",
    "stake": null,
    "entry_price": null,
    "shares": null,
@@ -87,5 +125,22 @@
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 96.5%",
+   "side": "down",
+   "pct": 96.5,
+   "t_et": "7:47:33 AM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 78.1% @ 77c",
+   "side": "down",
+   "pct": 78.1,
+   "t_et": "7:46:29 AM ET"
+  }
+ ]
 }
