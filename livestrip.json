@@ -1,75 +1,39 @@
 {
- "built_at": "2026-12-06T02:33:06Z",
- "built_et": "9:33:06 PM ET",
+ "built_at": "2026-12-06T02:36:14Z",
+ "built_et": "9:36:14 PM ET",
  "window": {
-  "start": "2026-12-06T02:30:00Z",
-  "start_ep": 1796524200,
-  "end_ep": 1796524500,
-  "label_et": "9:30 PM\u20139:35 PM ET",
-  "ptb": 43664.729999999996,
+  "start": "2026-12-06T02:35:00Z",
+  "start_ep": 1796524500,
+  "end_ep": 1796524800,
+  "label_et": "9:35 PM\u20139:40 PM ET",
+  "ptb": 43699.775,
   "path": [
    [
-    75,
-    43664.729999999996
-   ],
-   [
-    148,
-    43671.755000000005
+    80,
+    43699.775
    ]
   ],
-  "up_mid": 0.945,
-  "down_mid": 0.055
+  "up_mid": 0.535,
+  "down_mid": 0.395
  },
  "terry": {
-  "window_et": "9:30 PM\u20139:35 PM ET",
+  "window_et": "9:35 PM\u20139:40 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 94.7,
-   "since_et": "9:31:31 PM ET"
+   "side": "uncertain",
+   "probability": 70.7,
+   "since_et": "9:35:04 PM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 93.6,
-   "ask": 0.88,
-   "at": "2026-12-06T02:31:31Z",
-   "at_et": "9:31:31 PM ET"
-  },
-  "lock": {
-   "side": "up",
-   "probability": 97.5,
-   "at": "2026-12-06T02:32:33Z",
-   "at_et": "9:32:33 PM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.96,
-   "down": 0.05
+   "up": 0.65,
+   "down": 0.37
   },
-  "last_window": {
-   "window": "2026-12-06T02:25:00Z",
-   "window_et": "9:25 PM\u20139:30 PM ET",
-   "lock_side": "down",
-   "lock_pct": 95.5,
-   "result_side": null
-  },
-  "built_et": "9:33:11 PM ET"
+  "last_window": null,
+  "built_et": "9:36:25 PM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-06T02:30:00Z",
-   "window_et": "9:30 PM\u20139:35 PM ET",
-   "status": "EXITED_MARK",
-   "side": "up",
-   "stake": 0.882,
-   "entry_price": 0.92,
-   "shares": 0.97,
-   "result": "WIN",
-   "profit": 0.0582,
-   "payout": 0.9506,
-   "order_id": "E5840JG015P7",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.8820 \u2014 solve on run base $6.98 (1 tokens) at ladder TF 1.00%, ask 0.91, win streak 1, succession x1.250, overdue x1.00 (q 0.2667, due >=4, deep >=8), run cum_pl -4.0217 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -4.0217; whole bank $12.83 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-06T02:30:00Z",
    "window_et": "9:30 PM\u20139:35 PM ET",
@@ -119,35 +83,11 @@
    "l": 4,
    "played": 16
   },
-  "pot": 1.1407,
+  "pot": 1.8907,
   "piggy": 11.0,
   "protocol": "RIDET-17"
  },
  "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK UP 97.5%",
-   "side": "up",
-   "pct": 97.5,
-   "t_et": "9:32:33 PM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 93.6% @ 88c",
-   "side": "up",
-   "pct": 93.6,
-   "t_et": "9:31:31 PM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 95.5%",
-   "side": "down",
-   "pct": 95.5,
-   "t_et": "9:25 PM\u20139:30 PM ET"
-  },
   {
    "kind": "result",
    "who": "OUR LANE",
