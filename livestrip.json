@@ -1,64 +1,40 @@
 {
- "built_at": "2026-12-06T14:52:24Z",
- "built_et": "9:52:24 AM ET",
+ "built_at": "2026-12-06T14:55:18Z",
+ "built_et": "9:55:18 AM ET",
  "window": {
-  "start": "2026-12-06T14:50:00Z",
-  "start_ep": 1796568600,
-  "end_ep": 1796568900,
-  "label_et": "9:50 AM\u20139:55 AM ET",
-  "ptb": 46004.715,
-  "path": [
-   [
-    51,
-    46004.715
-   ],
-   [
-    109,
-    45893.18
-   ]
-  ],
-  "up_mid": 0.185,
-  "down_mid": 0.865
+  "start": "2026-12-06T14:55:00Z",
+  "start_ep": 1796568900,
+  "end_ep": 1796569200,
+  "label_et": "9:55 AM\u201310:00 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "9:50 AM\u20139:55 AM ET",
+  "window_et": "9:55 AM\u201310:00 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 11.4,
-   "since_et": "9:51:30 AM ET"
+   "side": "uncertain",
+   "probability": 38.1,
+   "since_et": "9:55:03 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 86.6,
-   "ask": 0.85,
-   "at": "2026-12-06T14:51:30Z",
-   "at_et": "9:51:30 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.12,
-   "down": 0.9
+   "up": 0.39,
+   "down": 0.62
   },
-  "last_window": null,
-  "built_et": "9:52:32 AM ET"
- },
- "lane": {
-  "current": {
+  "last_window": {
    "window": "2026-12-06T14:50:00Z",
    "window_et": "9:50 AM\u20139:55 AM ET",
-   "status": "POT_DONE",
-   "side": "down",
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": null,
-   "replay_spent": null
+   "lock_side": "down",
+   "lock_pct": 95.5,
+   "result_side": null
   },
+  "built_et": "9:55:25 AM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-06T14:50:00Z",
    "window_et": "9:50 AM\u20139:55 AM ET",
@@ -114,12 +90,12 @@
  },
  "tape": [
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL DOWN 86.6% @ 85c",
+   "text": "last window LOCK DOWN 95.5%",
    "side": "down",
-   "pct": 86.6,
-   "t_et": "9:51:30 AM ET"
+   "pct": 95.5,
+   "t_et": "9:50 AM\u20139:55 AM ET"
   }
  ]
 }
