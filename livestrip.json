@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T05:12:26Z",
- "built_et": "12:12:26 AM ET",
+ "built_at": "2026-12-06T05:14:26Z",
+ "built_et": "12:14:26 AM ET",
  "window": {
   "start": "2026-12-06T05:10:00Z",
   "start_ep": 1796533800,
@@ -19,16 +19,24 @@
    [
     149,
     43835.229999999996
+   ],
+   [
+    195,
+    43813.425
+   ],
+   [
+    251,
+    43849.15
    ]
   ],
-  "up_mid": 0.115,
-  "down_mid": 0.875
+  "up_mid": 0.34,
+  "down_mid": 0.66
  },
  "terry": {
   "window_et": "12:10 AM\u201312:15 AM ET",
   "lean": {
    "side": "down",
-   "probability": 11.2,
+   "probability": 1.7,
    "since_et": "12:11:44 AM ET"
   },
   "first_call": {
@@ -38,10 +46,15 @@
    "at": "2026-12-06T05:11:44Z",
    "at_et": "12:11:44 AM ET"
   },
-  "lock": null,
+  "lock": {
+   "side": "down",
+   "probability": 95.5,
+   "at": "2026-12-06T05:12:51Z",
+   "at_et": "12:12:51 AM ET"
+  },
   "asks": {
-   "up": 0.1,
-   "down": 0.91
+   "up": 0.01,
+   "down": null
   },
   "last_window": {
    "window": "2026-12-06T05:05:00Z",
@@ -50,20 +63,20 @@
    "lock_pct": 96.0,
    "result_side": null
   },
-  "built_et": "12:12:30 AM ET"
+  "built_et": "12:14:31 AM ET"
  },
  "lane": {
   "current": {
    "window": "2026-12-06T05:10:00Z",
    "window_et": "12:10 AM\u201312:15 AM ET",
-   "status": "PLAYED",
+   "status": "EXITED_MARK",
    "side": "down",
    "stake": 0.9893,
    "entry_price": 0.86,
    "shares": 1.11,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.1443,
+   "payout": 1.0989,
    "order_id": "E5ADAAHG15P4",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.9893 \u2014 solve on run base $9.78 (1 tokens) at ladder TF 1.00%, ask 0.89, win streak 1, succession x1.250, overdue x1.00 (q 0.1111, due >=9, deep >=18), run cum_pl -1.2180 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -1.2180; whole bank $16.10 stands as reserve (not solved on)",
@@ -72,35 +85,20 @@
   "last": {
    "window": "2026-12-06T05:10:00Z",
    "window_et": "12:10 AM\u201312:15 AM ET",
-   "status": "PLAYED",
+   "status": "EXITED_MARK",
    "side": "down",
    "stake": 0.9893,
    "entry_price": 0.86,
    "shares": 1.11,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.1443,
+   "payout": 1.0989,
    "order_id": "E5ADAAHG15P4",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.9893 \u2014 solve on run base $9.78 (1 tokens) at ladder TF 1.00%, ask 0.89, win streak 1, succession x1.250, overdue x1.00 (q 0.1111, due >=9, deep >=18), run cum_pl -1.2180 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -1.2180; whole bank $16.10 stands as reserve (not solved on)",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-06T05:10:00Z",
-   "window_et": "12:10 AM\u201312:15 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.9893,
-   "entry_price": 0.86,
-   "shares": 1.11,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E5ADAAHG15P4",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.9893 \u2014 solve on run base $9.78 (1 tokens) at ladder TF 1.00%, ask 0.89, win streak 1, succession x1.250, overdue x1.00 (q 0.1111, due >=9, deep >=18), run cum_pl -1.2180 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -1.2180; whole bank $16.10 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -129,22 +127,22 @@
    }
   },
   "record": {
-   "w": 40,
+   "w": 41,
    "l": 5,
    "played": 46
   },
-  "pot": 4.1412,
+  "pot": 4.0248,
   "piggy": 11.0,
   "protocol": "RIDET-17"
  },
  "tape": [
   {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY DOWN @ 86c \u00b7 $0.9893",
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 95.5%",
    "side": "down",
-   "pct": null,
-   "t_et": "12:10 AM\u201312:15 AM ET"
+   "pct": 95.5,
+   "t_et": "12:12:51 AM ET"
   },
   {
    "kind": "first_call",
