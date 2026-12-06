@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T03:51:08Z",
- "built_et": "10:51:08 PM ET",
+ "built_at": "2026-12-06T03:54:07Z",
+ "built_et": "10:54:07 PM ET",
  "window": {
   "start": "2026-12-06T03:50:00Z",
   "start_ep": 1796529000,
@@ -11,23 +11,42 @@
    [
     67,
     44115.244999999995
+   ],
+   [
+    137,
+    44123.405
+   ],
+   [
+    187,
+    44065.34
    ]
   ],
-  "up_mid": 0.43,
-  "down_mid": 0.645
+  "up_mid": 0.125,
+  "down_mid": 0.955
  },
  "terry": {
   "window_et": "10:50 PM\u201310:55 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 31.9,
-   "since_et": "10:50:00 PM ET"
+   "side": "down",
+   "probability": 0.4,
+   "since_et": "10:51:52 PM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "down",
+   "probability": 75.1,
+   "ask": 0.68,
+   "at": "2026-12-06T03:51:52Z",
+   "at_et": "10:51:52 PM ET"
+  },
+  "lock": {
+   "side": "down",
+   "probability": 96.5,
+   "at": "2026-12-06T03:52:54Z",
+   "at_et": "10:52:54 PM ET"
+  },
   "asks": {
-   "up": 0.4,
-   "down": 0.61
+   "up": 0.01,
+   "down": null
   },
   "last_window": {
    "window": "2026-12-06T03:45:00Z",
@@ -36,24 +55,39 @@
    "lock_pct": 97.5,
    "result_side": null
   },
-  "built_et": "10:51:15 PM ET"
+  "built_et": "10:54:13 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-06T03:45:00Z",
-   "window_et": "10:45 PM\u201310:50 PM ET",
+  "current": {
+   "window": "2026-12-06T03:50:00Z",
+   "window_et": "10:50 PM\u201310:55 PM ET",
    "status": "EXITED_MARK",
    "side": "down",
-   "stake": 0.129,
-   "entry_price": 0.7,
-   "shares": 0.2,
+   "stake": 0.1408,
+   "entry_price": 0.76,
+   "shares": 0.21,
    "result": "WIN",
-   "profit": 0.058,
-   "payout": 0.198,
-   "order_id": "E596RDKG15P2",
+   "profit": 0.0462,
+   "payout": 0.2058,
+   "order_id": "E598Q65015PA",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.1290 \u2014 solve on run base $7.26 (1 tokens) at ladder TF 1.00%, ask 0.64, win streak 0, succession x1.000 (confidence floor: Terry 78.79% < 80%), overdue x1.00 (q 0.1667, due >=6, deep >=12), run cum_pl -3.4638 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -3.7445; whole bank $11.52 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.1408 \u2014 solve on run base $7.26 (1 tokens) at ladder TF 1.00%, ask 0.66, win streak 0, succession x1.000 (confidence floor: Terry 75.07% < 80%), overdue x1.00 (q 0.1613, due >=7, deep >=13), run cum_pl -3.4058 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -3.7445; whole bank $11.33 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-06T03:50:00Z",
+   "window_et": "10:50 PM\u201310:55 PM ET",
+   "status": "EXITED_MARK",
+   "side": "down",
+   "stake": 0.1408,
+   "entry_price": 0.76,
+   "shares": 0.21,
+   "result": "WIN",
+   "profit": 0.0462,
+   "payout": 0.2058,
+   "order_id": "E598Q65015PA",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.1408 \u2014 solve on run base $7.26 (1 tokens) at ladder TF 1.00%, ask 0.66, win streak 0, succession x1.000 (confidence floor: Terry 75.07% < 80%), overdue x1.00 (q 0.1613, due >=7, deep >=13), run cum_pl -3.4058 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -3.7445; whole bank $11.33 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -85,15 +119,31 @@
    }
   },
   "record": {
-   "w": 26,
+   "w": 27,
    "l": 5,
-   "played": 31
+   "played": 32
   },
-  "pot": 0.33,
+  "pot": 0.3762,
   "piggy": 11.0,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 96.5%",
+   "side": "down",
+   "pct": 96.5,
+   "t_et": "10:52:54 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 75.1% @ 68c",
+   "side": "down",
+   "pct": 75.1,
+   "t_et": "10:51:52 PM ET"
+  },
   {
    "kind": "last_lock",
    "who": "TERRY",
