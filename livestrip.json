@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T05:16:39Z",
- "built_et": "12:16:39 AM ET",
+ "built_at": "2026-12-06T05:19:08Z",
+ "built_et": "12:19:08 AM ET",
  "window": {
   "start": "2026-12-06T05:15:00Z",
   "start_ep": 1796534100,
@@ -15,46 +15,99 @@
    [
     91,
     43782.46
+   ],
+   [
+    129,
+    43769.53
+   ],
+   [
+    190,
+    43832.384999999995
+   ],
+   [
+    249,
+    43832.5
    ]
   ],
-  "up_mid": 0.225,
-  "down_mid": 0.825
+  "up_mid": 0.045,
+  "down_mid": 0.955
  },
  "terry": {
   "window_et": "12:15 AM\u201312:20 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 25.9,
-   "since_et": "12:15:00 AM ET"
+   "side": "down",
+   "probability": 4.4,
+   "since_et": "12:17:30 AM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "down",
+   "probability": 77.5,
+   "ask": 0.77,
+   "at": "2026-12-06T05:17:30Z",
+   "at_et": "12:17:30 AM ET"
+  },
+  "lock": {
+   "side": "down",
+   "probability": 94.5,
+   "at": "2026-12-06T05:18:28Z",
+   "at_et": "12:18:28 AM ET"
+  },
   "asks": {
-   "up": 0.22,
-   "down": 0.8
+   "up": 0.05,
+   "down": 0.96
   },
   "last_window": null,
-  "built_et": "12:16:43 AM ET"
+  "built_et": "12:19:12 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-06T05:10:00Z",
-   "window_et": "12:10 AM\u201312:15 AM ET",
-   "status": "EXITED_MARK",
+  "current": {
+   "window": "2026-12-06T05:15:00Z",
+   "window_et": "12:15 AM\u201312:20 AM ET",
+   "status": "PLAYED",
    "side": "down",
-   "stake": 0.9893,
-   "entry_price": 0.86,
-   "shares": 1.11,
-   "result": "WIN",
-   "profit": 0.1443,
-   "payout": 1.0989,
-   "order_id": "E5ADAAHG15P4",
+   "stake": 0.2552,
+   "entry_price": 0.75,
+   "shares": 0.35,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E5AFX1R015P2",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.9893 \u2014 solve on run base $9.78 (1 tokens) at ladder TF 1.00%, ask 0.89, win streak 1, succession x1.250, overdue x1.00 (q 0.1111, due >=9, deep >=18), run cum_pl -1.2180 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -1.2180; whole bank $16.10 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.2552 \u2014 solve on run base $9.93 (1 tokens) at ladder TF 1.00%, ask 0.72, win streak 1, succession x1.000 (confidence floor: Terry 77.54% < 80%), overdue x1.00 (q 0.1087, due >=10, deep >=19), run cum_pl -1.0737 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -1.0737; whole bank $16.27 stands as reserve (not solved on)",
    "replay_spent": null
   },
-  "position": null,
+  "last": {
+   "window": "2026-12-06T05:15:00Z",
+   "window_et": "12:15 AM\u201312:20 AM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.2552,
+   "entry_price": 0.75,
+   "shares": 0.35,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E5AFX1R015P2",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.2552 \u2014 solve on run base $9.93 (1 tokens) at ladder TF 1.00%, ask 0.72, win streak 1, succession x1.000 (confidence floor: Terry 77.54% < 80%), overdue x1.00 (q 0.1087, due >=10, deep >=19), run cum_pl -1.0737 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -1.0737; whole bank $16.27 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "position": {
+   "window": "2026-12-06T05:15:00Z",
+   "window_et": "12:15 AM\u201312:20 AM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.2552,
+   "entry_price": 0.75,
+   "shares": 0.35,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E5AFX1R015P2",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.2552 \u2014 solve on run base $9.93 (1 tokens) at ladder TF 1.00%, ask 0.72, win streak 1, succession x1.000 (confidence floor: Terry 77.54% < 80%), overdue x1.00 (q 0.1087, due >=10, deep >=19), run cum_pl -1.0737 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -1.0737; whole bank $16.27 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
   "early": {
    "current": null,
    "last": {
@@ -85,11 +138,36 @@
   "record": {
    "w": 41,
    "l": 5,
-   "played": 46
+   "played": 47
   },
-  "pot": 5.2748,
+  "pot": 3.7696,
   "piggy": 11.0,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY DOWN @ 75c \u00b7 $0.2552",
+   "side": "down",
+   "pct": null,
+   "t_et": "12:15 AM\u201312:20 AM ET"
+  },
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 94.5%",
+   "side": "down",
+   "pct": 94.5,
+   "t_et": "12:18:28 AM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 77.5% @ 77c",
+   "side": "down",
+   "pct": 77.5,
+   "t_et": "12:17:30 AM ET"
+  }
+ ]
 }
