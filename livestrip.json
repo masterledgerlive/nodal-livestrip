@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T03:12:17Z",
- "built_et": "10:12:17 PM ET",
+ "built_at": "2026-12-06T03:14:40Z",
+ "built_et": "10:14:40 PM ET",
  "window": {
   "start": "2026-12-06T03:10:00Z",
   "start_ep": 1796526600,
@@ -15,17 +15,25 @@
    [
     121,
     44081.345
+   ],
+   [
+    180,
+    43994.009999999995
+   ],
+   [
+    245,
+    43985.715
    ]
   ],
-  "up_mid": 0.725,
-  "down_mid": 0.335
+  "up_mid": 0.195,
+  "down_mid": 0.92
  },
  "terry": {
   "window_et": "10:10 PM\u201310:15 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 54.7,
-   "since_et": "10:11:36 PM ET"
+   "side": "down",
+   "probability": 3.8,
+   "since_et": "10:13:44 PM ET"
   },
   "first_call": {
    "side": "up",
@@ -34,13 +42,24 @@
    "at": "2026-12-06T03:11:36Z",
    "at_et": "10:11:36 PM ET"
   },
-  "lock": null,
-  "asks": {
-   "up": 0.58,
-   "down": 0.44
+  "lock": {
+   "side": "down",
+   "probability": 96.5,
+   "at": "2026-12-06T03:14:05Z",
+   "at_et": "10:14:05 PM ET"
   },
-  "last_window": null,
-  "built_et": "10:12:22 PM ET"
+  "asks": {
+   "up": 0.01,
+   "down": null
+  },
+  "last_window": {
+   "window": "2026-12-06T03:05:00Z",
+   "window_et": "10:05 PM\u201310:10 PM ET",
+   "lock_side": "up",
+   "lock_pct": 98.5,
+   "result_side": null
+  },
+  "built_et": "10:14:48 PM ET"
  },
  "lane": {
   "current": {
@@ -123,7 +142,7 @@
    "l": 4,
    "played": 24
   },
-  "pot": 2.3554,
+  "pot": 2.0214,
   "piggy": 11.0,
   "protocol": "RIDET-17"
  },
@@ -137,12 +156,28 @@
    "t_et": "10:10 PM\u201310:15 PM ET"
   },
   {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 96.5%",
+   "side": "down",
+   "pct": 96.5,
+   "t_et": "10:14:05 PM ET"
+  },
+  {
    "kind": "first_call",
    "who": "TERRY",
    "text": "FIRST CALL UP 75.6% @ 75c",
    "side": "up",
    "pct": 75.6,
    "t_et": "10:11:36 PM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 98.5%",
+   "side": "up",
+   "pct": 98.5,
+   "t_et": "10:05 PM\u201310:10 PM ET"
   }
  ]
 }
