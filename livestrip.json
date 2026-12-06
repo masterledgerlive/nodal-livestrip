@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T10:16:25Z",
- "built_et": "5:16:25 AM ET",
+ "built_at": "2026-12-06T10:18:56Z",
+ "built_et": "5:18:56 AM ET",
  "window": {
   "start": "2026-12-06T10:15:00Z",
   "start_ep": 1796552100,
@@ -15,43 +15,87 @@
    [
     69,
     44819.91
+   ],
+   [
+    119,
+    44795.03
+   ],
+   [
+    153,
+    44879.145000000004
+   ],
+   [
+    197,
+    44865.89
    ]
   ],
-  "up_mid": 0.775,
-  "down_mid": 0.115
+  "up_mid": 0.985,
+  "down_mid": 0.02
  },
  "terry": {
   "window_et": "5:15 AM\u20135:20 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 86.1,
-   "since_et": "5:15:02 AM ET"
+   "side": "up",
+   "probability": 99.6,
+   "since_et": "5:16:29 AM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "up",
+   "probability": 84.3,
+   "ask": 0.78,
+   "at": "2026-12-06T10:16:29Z",
+   "at_et": "5:16:29 AM ET"
+  },
+  "lock": {
+   "side": "up",
+   "probability": 98.5,
+   "at": "2026-12-06T10:17:33Z",
+   "at_et": "5:17:33 AM ET"
+  },
   "asks": {
-   "up": 0.81,
-   "down": 0.2
+   "up": null,
+   "down": 0.01
   },
-  "last_window": null,
-  "built_et": "5:16:28 AM ET"
- },
- "lane": {
-  "current": null,
-  "last": {
+  "last_window": {
    "window": "2026-12-06T10:10:00Z",
    "window_et": "5:10 AM\u20135:15 AM ET",
+   "lock_side": "down",
+   "lock_pct": 94.5,
+   "result_side": null
+  },
+  "built_et": "5:19:03 AM ET"
+ },
+ "lane": {
+  "current": {
+   "window": "2026-12-06T10:15:00Z",
+   "window_et": "5:15 AM\u20135:20 AM ET",
    "status": "EXITED_MARK",
-   "side": "down",
-   "stake": 0.3654,
-   "entry_price": 0.8,
-   "shares": 0.42,
+   "side": "up",
+   "stake": 0.1549,
+   "entry_price": 0.74,
+   "shares": 0.22,
    "result": "WIN",
-   "profit": 0.0756,
-   "payout": 0.4116,
-   "order_id": "E5EPWRF015P2",
+   "profit": 0.0528,
+   "payout": 0.2156,
+   "order_id": "E5ERSHK015P7",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.3654 \u2014 solve on run base $5.95 (1 tokens) at ladder TF 1.00%, ask 0.86, win streak 0, succession x1.000, overdue x1.00 (q 0.1429, due >=7, deep >=14), run cum_pl -5.2336 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -5.0511; whole bank $12.60 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.1549 \u2014 solve on run base $6.02 (1 tokens) at ladder TF 1.00%, ask 0.72, win streak 0, succession x1.000, overdue x1.00 (q 0.1413, due >=8, deep >=15), run cum_pl -5.1580 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -4.9755; whole bank $12.70 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-06T10:15:00Z",
+   "window_et": "5:15 AM\u20135:20 AM ET",
+   "status": "EXITED_MARK",
+   "side": "up",
+   "stake": 0.1549,
+   "entry_price": 0.74,
+   "shares": 0.22,
+   "result": "WIN",
+   "profit": 0.0528,
+   "payout": 0.2156,
+   "order_id": "E5ERSHK015P7",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.1549 \u2014 solve on run base $6.02 (1 tokens) at ladder TF 1.00%, ask 0.72, win streak 0, succession x1.000, overdue x1.00 (q 0.1413, due >=8, deep >=15), run cum_pl -5.1580 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -4.9755; whole bank $12.70 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -83,15 +127,39 @@
    }
   },
   "record": {
-   "w": 79,
+   "w": 80,
    "l": 13,
-   "played": 92
+   "played": 93
   },
-  "pot": 0.6779,
+  "pot": 0.2307,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 98.5%",
+   "side": "up",
+   "pct": 98.5,
+   "t_et": "5:17:33 AM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 84.3% @ 78c",
+   "side": "up",
+   "pct": 84.3,
+   "t_et": "5:16:29 AM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK DOWN 94.5%",
+   "side": "down",
+   "pct": 94.5,
+   "t_et": "5:10 AM\u20135:15 AM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
