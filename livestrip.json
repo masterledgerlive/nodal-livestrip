@@ -1,39 +1,73 @@
 {
- "built_at": "2026-12-06T14:25:35Z",
- "built_et": "9:25:35 AM ET",
+ "built_at": "2026-12-06T14:27:34Z",
+ "built_et": "9:27:34 AM ET",
  "window": {
   "start": "2026-12-06T14:25:00Z",
   "start_ep": 1796567100,
   "end_ep": 1796567400,
   "label_et": "9:25 AM\u20139:30 AM ET",
-  "ptb": 45901.93,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 45963.72,
+  "path": [
+   [
+    56,
+    45963.72
+   ],
+   [
+    92,
+    45954.455
+   ],
+   [
+    121,
+    45901.36
+   ]
+  ],
+  "up_mid": 0.365,
+  "down_mid": 0.61
  },
  "terry": {
   "window_et": "9:25 AM\u20139:30 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 47.0,
-   "since_et": "9:25:01 AM ET"
+   "side": "down",
+   "probability": 36.2,
+   "since_et": "9:27:10 AM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "down",
+   "probability": 75.2,
+   "ask": 0.68,
+   "at": "2026-12-06T14:27:10Z",
+   "at_et": "9:27:10 AM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.47,
-   "down": 0.54
+   "up": 0.42,
+   "down": 0.59
   },
   "last_window": null,
-  "built_et": "9:25:43 AM ET"
+  "built_et": "9:27:40 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-06T14:20:00Z",
-   "window_et": "9:20 AM\u20139:25 AM ET",
+  "current": {
+   "window": "2026-12-06T14:25:00Z",
+   "window_et": "9:25 AM\u20139:30 AM ET",
    "status": "POT_DONE",
-   "side": "up",
+   "side": "down",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-06T14:25:00Z",
+   "window_et": "9:25 AM\u20139:30 AM ET",
+   "status": "POT_DONE",
+   "side": "down",
    "stake": null,
    "entry_price": null,
    "shares": null,
@@ -82,5 +116,14 @@
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 75.2% @ 68c",
+   "side": "down",
+   "pct": 75.2,
+   "t_et": "9:27:10 AM ET"
+  }
+ ]
 }
