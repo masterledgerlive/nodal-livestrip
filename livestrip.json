@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T21:22:06Z",
- "built_et": "4:22:06 PM ET",
+ "built_at": "2026-12-06T21:24:43Z",
+ "built_et": "4:24:43 PM ET",
  "window": {
   "start": "2026-12-06T21:20:00Z",
   "start_ep": 1796592000,
@@ -19,17 +19,25 @@
    [
     127,
     46670.0
+   ],
+   [
+    198,
+    46647.165
+   ],
+   [
+    280,
+    46596.53
    ]
   ],
-  "up_mid": 0.865,
-  "down_mid": 0.135
+  "up_mid": 0.05,
+  "down_mid": 0.935
  },
  "terry": {
   "window_et": "4:20 PM\u20134:25 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 96.9,
-   "since_et": "4:21:30 PM ET"
+   "side": "down",
+   "probability": 1.9,
+   "since_et": "4:24:06 PM ET"
   },
   "first_call": {
    "side": "up",
@@ -38,10 +46,15 @@
    "at": "2026-12-06T21:21:30Z",
    "at_et": "4:21:30 PM ET"
   },
-  "lock": null,
+  "lock": {
+   "side": "up",
+   "probability": 96.5,
+   "at": "2026-12-06T21:22:33Z",
+   "at_et": "4:22:33 PM ET"
+  },
   "asks": {
-   "up": 0.95,
-   "down": 0.06
+   "up": 0.01,
+   "down": null
   },
   "last_window": {
    "window": "2026-12-06T21:15:00Z",
@@ -50,7 +63,7 @@
    "lock_pct": 95.5,
    "result_side": null
   },
-  "built_et": "4:22:12 PM ET"
+  "built_et": "4:24:49 PM ET"
  },
  "lane": {
   "current": {
@@ -123,6 +136,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 96.5%",
+   "side": "up",
+   "pct": 96.5,
+   "t_et": "4:22:33 PM ET"
+  },
   {
    "kind": "first_call",
    "who": "TERRY",
