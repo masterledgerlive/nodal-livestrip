@@ -1,28 +1,47 @@
 {
- "built_at": "2026-12-06T12:20:05Z",
- "built_et": "7:20:05 AM ET",
+ "built_at": "2026-12-06T12:22:25Z",
+ "built_et": "7:22:25 AM ET",
  "window": {
   "start": "2026-12-06T12:20:00Z",
   "start_ep": 1796559600,
   "end_ep": 1796559900,
   "label_et": "7:20 AM\u20137:25 AM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 45306.22,
+  "path": [
+   [
+    38,
+    45306.22
+   ],
+   [
+    77,
+    45298.955
+   ],
+   [
+    123,
+    45301.755
+   ]
+  ],
+  "up_mid": 0.32,
+  "down_mid": 0.645
  },
  "terry": {
   "window_et": "7:20 AM\u20137:25 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 21.7,
-   "since_et": "7:20:02 AM ET"
+   "side": "down",
+   "probability": 36.8,
+   "since_et": "7:21:30 AM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "down",
+   "probability": 85.0,
+   "ask": 0.84,
+   "at": "2026-12-06T12:21:30Z",
+   "at_et": "7:21:30 AM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.26,
-   "down": 0.75
+   "up": 0.35,
+   "down": 0.66
   },
   "last_window": {
    "window": "2026-12-06T12:15:00Z",
@@ -31,13 +50,28 @@
    "lock_pct": 94.5,
    "result_side": null
   },
-  "built_et": "7:20:12 AM ET"
+  "built_et": "7:22:28 AM ET"
  },
  "lane": {
-  "current": null,
+  "current": {
+   "window": "2026-12-06T12:20:00Z",
+   "window_et": "7:20 AM\u20137:25 AM ET",
+   "status": "POT_DONE",
+   "side": "down",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
   "last": {
-   "window": "2026-12-06T12:15:00Z",
-   "window_et": "7:15 AM\u20137:20 AM ET",
+   "window": "2026-12-06T12:20:00Z",
+   "window_et": "7:20 AM\u20137:25 AM ET",
    "status": "POT_DONE",
    "side": "down",
    "stake": null,
@@ -89,6 +123,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 85.0% @ 84c",
+   "side": "down",
+   "pct": 85.0,
+   "t_et": "7:21:30 AM ET"
+  },
   {
    "kind": "last_lock",
    "who": "TERRY",
