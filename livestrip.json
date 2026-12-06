@@ -1,68 +1,39 @@
 {
- "built_at": "2026-12-06T14:43:25Z",
- "built_et": "9:43:25 AM ET",
+ "built_at": "2026-12-06T14:45:52Z",
+ "built_et": "9:45:52 AM ET",
  "window": {
-  "start": "2026-12-06T14:40:00Z",
-  "start_ep": 1796568000,
-  "end_ep": 1796568300,
-  "label_et": "9:40 AM\u20139:45 AM ET",
-  "ptb": 46256.649999999994,
+  "start": "2026-12-06T14:45:00Z",
+  "start_ep": 1796568300,
+  "end_ep": 1796568600,
+  "label_et": "9:45 AM\u20139:50 AM ET",
+  "ptb": 46243.1,
   "path": [
    [
-    35,
-    46256.649999999994
-   ],
-   [
-    120,
-    46300.625
-   ],
-   [
-    188,
-    46306.005
+    21,
+    46243.1
    ]
   ],
-  "up_mid": 0.605,
-  "down_mid": 0.245
+  "up_mid": 0.42,
+  "down_mid": 0.565
  },
  "terry": {
-  "window_et": "9:40 AM\u20139:45 AM ET",
+  "window_et": "9:45 AM\u20139:50 AM ET",
   "lean": {
-   "side": "up",
-   "probability": 34.2,
-   "since_et": "9:42:35 AM ET"
+   "side": "uncertain",
+   "probability": 15.4,
+   "since_et": "9:45:02 AM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 75.3,
-   "ask": 0.72,
-   "at": "2026-12-06T14:41:35Z",
-   "at_et": "9:41:35 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.34,
-   "down": 0.68
+   "up": 0.21,
+   "down": 0.8
   },
   "last_window": null,
-  "built_et": "9:43:33 AM ET"
+  "built_et": "9:45:58 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-06T14:40:00Z",
-   "window_et": "9:40 AM\u20139:45 AM ET",
-   "status": "POT_DONE",
-   "side": "up",
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": null,
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-06T14:40:00Z",
    "window_et": "9:40 AM\u20139:45 AM ET",
@@ -116,14 +87,5 @@
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 75.3% @ 72c",
-   "side": "up",
-   "pct": 75.3,
-   "t_et": "9:41:35 AM ET"
-  }
- ]
+ "tape": []
 }
