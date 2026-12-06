@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T10:51:07Z",
- "built_et": "5:51:07 AM ET",
+ "built_at": "2026-12-06T10:53:37Z",
+ "built_et": "5:53:37 AM ET",
  "window": {
   "start": "2026-12-06T10:50:00Z",
   "start_ep": 1796554200,
@@ -15,32 +15,71 @@
    [
     60,
     44822.11
+   ],
+   [
+    110,
+    44863.39
+   ],
+   [
+    159,
+    44896.215
+   ],
+   [
+    194,
+    44873.825
    ]
   ],
-  "up_mid": 0.365,
-  "down_mid": 0.635
+  "up_mid": 0.83,
+  "down_mid": 0.165
  },
  "terry": {
   "window_et": "5:50 AM\u20135:55 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 54.3,
-   "since_et": "5:50:02 AM ET"
+   "side": "up",
+   "probability": 57.4,
+   "since_et": "5:51:49 AM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 75.5,
+   "ask": 0.75,
+   "at": "2026-12-06T10:51:49Z",
+   "at_et": "5:51:49 AM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.53,
-   "down": 0.48
+   "up": 0.63,
+   "down": 0.38
   },
-  "last_window": null,
-  "built_et": "5:51:11 AM ET"
- },
- "lane": {
-  "current": null,
-  "last": {
+  "last_window": {
    "window": "2026-12-06T10:45:00Z",
    "window_et": "5:45 AM\u20135:50 AM ET",
+   "lock_side": "up",
+   "lock_pct": 95.5,
+   "result_side": null
+  },
+  "built_et": "5:53:43 AM ET"
+ },
+ "lane": {
+  "current": {
+   "window": "2026-12-06T10:50:00Z",
+   "window_et": "5:50 AM\u20135:55 AM ET",
+   "status": "POT_DONE",
+   "side": "up",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-06T10:50:00Z",
+   "window_et": "5:50 AM\u20135:55 AM ET",
    "status": "POT_DONE",
    "side": "up",
    "stake": null,
@@ -93,20 +132,20 @@
  },
  "tape": [
   {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "UP \u2014 LOSS -0.1950",
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 75.5% @ 75c",
    "side": "up",
-   "pct": null,
-   "t_et": "5:20 AM\u20135:25 AM ET"
+   "pct": 75.5,
+   "t_et": "5:51:49 AM ET"
   },
   {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 78c \u00b7 $0.1924",
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 95.5%",
    "side": "up",
-   "pct": null,
-   "t_et": "5:20 AM\u20135:25 AM ET"
+   "pct": 95.5,
+   "t_et": "5:45 AM\u20135:50 AM ET"
   }
  ]
 }
