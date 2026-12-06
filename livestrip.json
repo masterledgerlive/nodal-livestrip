@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T00:15:41Z",
- "built_et": "7:15:41 PM ET",
+ "built_at": "2026-12-06T00:17:22Z",
+ "built_et": "7:17:22 PM ET",
  "window": {
   "start": "2026-12-06T00:15:00Z",
   "start_ep": 1796516100,
@@ -11,34 +11,67 @@
    [
     28,
     43179.905
+   ],
+   [
+    69,
+    43224.149999999994
+   ],
+   [
+    104,
+    43243.58
+   ],
+   [
+    135,
+    43292.1
    ]
   ],
-  "up_mid": 0.545,
-  "down_mid": 0.465
+  "up_mid": 0.895,
+  "down_mid": 0.075
  },
  "terry": {
   "window_et": "7:15 PM\u20137:20 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 80.2,
-   "since_et": "7:15:04 PM ET"
+   "side": "up",
+   "probability": 93.1,
+   "since_et": "7:16:29 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 91.3,
+   "ask": 0.84,
+   "at": "2026-12-06T00:16:29Z",
+   "at_et": "7:16:29 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.76,
-   "down": 0.25
+   "up": 0.89,
+   "down": 0.12
   },
   "last_window": null,
-  "built_et": "7:15:44 PM ET"
+  "built_et": "7:17:25 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-06T00:10:00Z",
-   "window_et": "7:10 PM\u20137:15 PM ET",
+  "current": {
+   "window": "2026-12-06T00:15:00Z",
+   "window_et": "7:15 PM\u20137:20 PM ET",
    "status": "POT_DONE",
-   "side": "down",
+   "side": "up",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-06T00:15:00Z",
+   "window_et": "7:15 PM\u20137:20 PM ET",
+   "status": "POT_DONE",
+   "side": "up",
    "stake": null,
    "entry_price": null,
    "shares": null,
@@ -87,5 +120,14 @@
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 91.3% @ 84c",
+   "side": "up",
+   "pct": 91.3,
+   "t_et": "7:16:29 PM ET"
+  }
+ ]
 }
