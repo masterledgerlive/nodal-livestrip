@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T19:35:55Z",
- "built_et": "2:35:55 PM ET",
+ "built_at": "2026-12-06T19:39:16Z",
+ "built_et": "2:39:16 PM ET",
  "window": {
   "start": "2026-12-06T19:35:00Z",
   "start_ep": 1796585700,
@@ -15,34 +15,76 @@
    [
     59,
     46076.73
+   ],
+   [
+    114,
+    46036.240000000005
+   ],
+   [
+    150,
+    46046.945
+   ],
+   [
+    195,
+    46038.34
+   ],
+   [
+    259,
+    46048.14
    ]
   ],
-  "up_mid": 0.555,
-  "down_mid": 0.435
+  "up_mid": 0.015,
+  "down_mid": 0.895
  },
  "terry": {
   "window_et": "2:35 PM\u20132:40 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 37.6,
-   "since_et": "2:35:03 PM ET"
+   "side": "down",
+   "probability": 1.1,
+   "since_et": "2:36:31 PM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "down",
+   "probability": 90.8,
+   "ask": 0.88,
+   "at": "2026-12-06T19:36:31Z",
+   "at_et": "2:36:31 PM ET"
+  },
+  "lock": {
+   "side": "down",
+   "probability": 95.5,
+   "at": "2026-12-06T19:37:55Z",
+   "at_et": "2:37:55 PM ET"
+  },
   "asks": {
-   "up": 0.39,
-   "down": 0.62
+   "up": 0.01,
+   "down": null
   },
   "last_window": null,
-  "built_et": "2:36:03 PM ET"
+  "built_et": "2:39:25 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-06T19:30:00Z",
-   "window_et": "2:30 PM\u20132:35 PM ET",
+  "current": {
+   "window": "2026-12-06T19:35:00Z",
+   "window_et": "2:35 PM\u20132:40 PM ET",
    "status": "POT_DONE",
-   "side": "up",
+   "side": "down",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-06T19:35:00Z",
+   "window_et": "2:35 PM\u20132:40 PM ET",
+   "status": "POT_DONE",
+   "side": "down",
    "stake": null,
    "entry_price": null,
    "shares": null,
@@ -91,5 +133,22 @@
   "piggy": 6.0101,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 95.5%",
+   "side": "down",
+   "pct": 95.5,
+   "t_et": "2:37:55 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 90.8% @ 88c",
+   "side": "down",
+   "pct": 90.8,
+   "t_et": "2:36:31 PM ET"
+  }
+ ]
 }
