@@ -1,37 +1,67 @@
 {
- "built_at": "2026-12-06T15:10:23Z",
- "built_et": "10:10:23 AM ET",
+ "built_at": "2026-12-06T15:12:21Z",
+ "built_et": "10:12:21 AM ET",
  "window": {
   "start": "2026-12-06T15:10:00Z",
   "start_ep": 1796569800,
   "end_ep": 1796570100,
   "label_et": "10:10 AM\u201310:15 AM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 46072.46,
+  "path": [
+   [
+    42,
+    46072.46
+   ],
+   [
+    102,
+    46116.945
+   ]
+  ],
+  "up_mid": 0.56,
+  "down_mid": 0.395
  },
  "terry": {
   "window_et": "10:10 AM\u201310:15 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 47.0,
-   "since_et": "10:10:01 AM ET"
+   "side": "up",
+   "probability": 90.6,
+   "since_et": "10:12:07 AM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 78.5,
+   "ask": 0.61,
+   "at": "2026-12-06T15:12:07Z",
+   "at_et": "10:12:07 AM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.48,
-   "down": 0.53
+   "up": 0.76,
+   "down": 0.25
   },
   "last_window": null,
-  "built_et": "10:10:30 AM ET"
+  "built_et": "10:12:24 AM ET"
  },
  "lane": {
-  "current": null,
+  "current": {
+   "window": "2026-12-06T15:10:00Z",
+   "window_et": "10:10 AM\u201310:15 AM ET",
+   "status": "POT_DONE",
+   "side": "up",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
   "last": {
-   "window": "2026-12-06T15:05:00Z",
-   "window_et": "10:05 AM\u201310:10 AM ET",
+   "window": "2026-12-06T15:10:00Z",
+   "window_et": "10:10 AM\u201310:15 AM ET",
    "status": "POT_DONE",
    "side": "up",
    "stake": null,
@@ -82,5 +112,14 @@
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 78.5% @ 61c",
+   "side": "up",
+   "pct": 78.5,
+   "t_et": "10:12:07 AM ET"
+  }
+ ]
 }
