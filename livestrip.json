@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T03:31:48Z",
- "built_et": "10:31:48 PM ET",
+ "built_at": "2026-12-06T03:34:38Z",
+ "built_et": "10:34:38 PM ET",
  "window": {
   "start": "2026-12-06T03:30:00Z",
   "start_ep": 1796527800,
@@ -15,23 +15,42 @@
    [
     98,
     44363.91
+   ],
+   [
+    144,
+    44333.64
+   ],
+   [
+    203,
+    44289.229999999996
    ]
   ],
-  "up_mid": 0.595,
-  "down_mid": 0.435
+  "up_mid": 0.075,
+  "down_mid": 0.925
  },
  "terry": {
   "window_et": "10:30 PM\u201310:35 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 44.6,
-   "since_et": "10:30:04 PM ET"
+   "side": "down",
+   "probability": 3.5,
+   "since_et": "10:32:30 PM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "down",
+   "probability": 75.3,
+   "ask": 0.79,
+   "at": "2026-12-06T03:32:30Z",
+   "at_et": "10:32:30 PM ET"
+  },
+  "lock": {
+   "side": "down",
+   "probability": 94.5,
+   "at": "2026-12-06T03:33:23Z",
+   "at_et": "10:33:23 PM ET"
+  },
   "asks": {
-   "up": 0.42,
-   "down": 0.59
+   "up": 0.01,
+   "down": null
   },
   "last_window": {
    "window": "2026-12-06T03:25:00Z",
@@ -40,24 +59,39 @@
    "lock_pct": 98.5,
    "result_side": null
   },
-  "built_et": "10:31:52 PM ET"
+  "built_et": "10:34:45 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-06T03:25:00Z",
-   "window_et": "10:25 PM\u201310:30 PM ET",
+  "current": {
+   "window": "2026-12-06T03:30:00Z",
+   "window_et": "10:30 PM\u201310:35 PM ET",
    "status": "EXITED_MARK",
-   "side": "up",
-   "stake": 0.2429,
-   "entry_price": 0.68,
-   "shares": 0.32,
+   "side": "down",
+   "stake": 0.3093,
+   "entry_price": 0.82,
+   "shares": 0.38,
    "result": "WIN",
-   "profit": 0.096,
-   "payout": 0.3136,
-   "order_id": "E58X485G15P4",
+   "profit": 0.0608,
+   "payout": 0.3724,
+   "order_id": "E58ZW8C015P1",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2429 \u2014 solve on run base $7.26 (1 tokens) at ladder TF 1.00%, ask 0.77, win streak 0, succession x1.000 (confidence floor: Terry 78.59% < 80%), overdue x1.00 (q 0.1923, due >=6, deep >=11), run cum_pl -3.7445 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -3.7445; whole bank $13.21 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.3093 \u2014 solve on run base $7.26 (1 tokens) at ladder TF 1.00%, ask 0.81, win streak 0, succession x1.000 (confidence floor: Terry 75.27% < 80%), overdue x1.00 (q 0.1852, due >=6, deep >=11), run cum_pl -3.6485 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -3.7445; whole bank $13.34 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-06T03:30:00Z",
+   "window_et": "10:30 PM\u201310:35 PM ET",
+   "status": "EXITED_MARK",
+   "side": "down",
+   "stake": 0.3093,
+   "entry_price": 0.82,
+   "shares": 0.38,
+   "result": "WIN",
+   "profit": 0.0608,
+   "payout": 0.3724,
+   "order_id": "E58ZW8C015P1",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.3093 \u2014 solve on run base $7.26 (1 tokens) at ladder TF 1.00%, ask 0.81, win streak 0, succession x1.000 (confidence floor: Terry 75.27% < 80%), overdue x1.00 (q 0.1852, due >=6, deep >=11), run cum_pl -3.6485 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -3.7445; whole bank $13.34 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -89,15 +123,31 @@
    }
   },
   "record": {
-   "w": 22,
+   "w": 23,
    "l": 5,
-   "played": 27
+   "played": 28
   },
-  "pot": 2.3351,
+  "pot": 1.1459,
   "piggy": 11.0,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 94.5%",
+   "side": "down",
+   "pct": 94.5,
+   "t_et": "10:33:23 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 75.3% @ 79c",
+   "side": "down",
+   "pct": 75.3,
+   "t_et": "10:32:30 PM ET"
+  },
   {
    "kind": "last_lock",
    "who": "TERRY",
