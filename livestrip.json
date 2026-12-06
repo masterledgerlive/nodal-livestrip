@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-06T21:31:19Z",
- "built_et": "4:31:19 PM ET",
+ "built_at": "2026-12-06T21:33:46Z",
+ "built_et": "4:33:46 PM ET",
  "window": {
   "start": "2026-12-06T21:30:00Z",
   "start_ep": 1796592600,
@@ -11,32 +11,70 @@
    [
     53,
     46633.015
+   ],
+   [
+    97,
+    46653.465
+   ],
+   [
+    151,
+    46666.655
+   ],
+   [
+    199,
+    46675.19
    ]
   ],
-  "up_mid": 0.555,
-  "down_mid": 0.465
+  "up_mid": 0.985,
+  "down_mid": 0.025
  },
  "terry": {
   "window_et": "4:30 PM\u20134:35 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 83.0,
-   "since_et": "4:30:09 PM ET"
+   "side": "up",
+   "probability": 99.7,
+   "since_et": "4:31:29 PM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "up",
+   "probability": 89.7,
+   "ask": 0.82,
+   "at": "2026-12-06T21:31:29Z",
+   "at_et": "4:31:29 PM ET"
+  },
+  "lock": {
+   "side": "up",
+   "probability": 94.5,
+   "at": "2026-12-06T21:32:37Z",
+   "at_et": "4:32:37 PM ET"
+  },
   "asks": {
-   "up": 0.75,
-   "down": 0.26
+   "up": null,
+   "down": 0.01
   },
   "last_window": null,
-  "built_et": "4:31:26 PM ET"
+  "built_et": "4:33:53 PM ET"
  },
  "lane": {
-  "current": null,
+  "current": {
+   "window": "2026-12-06T21:30:00Z",
+   "window_et": "4:30 PM\u20134:35 PM ET",
+   "status": "POT_DONE",
+   "side": "up",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
   "last": {
-   "window": "2026-12-06T21:25:00Z",
-   "window_et": "4:25 PM\u20134:30 PM ET",
+   "window": "2026-12-06T21:30:00Z",
+   "window_et": "4:30 PM\u20134:35 PM ET",
    "status": "POT_DONE",
    "side": "up",
    "stake": null,
@@ -87,5 +125,22 @@
   "piggy": 6.0101,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 94.5%",
+   "side": "up",
+   "pct": 94.5,
+   "t_et": "4:32:37 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 89.7% @ 82c",
+   "side": "up",
+   "pct": 89.7,
+   "t_et": "4:31:29 PM ET"
+  }
+ ]
 }
