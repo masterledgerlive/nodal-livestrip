@@ -1,59 +1,48 @@
 {
- "built_at": "2026-12-07T10:45:59Z",
- "built_et": "5:45:59 AM ET",
+ "built_at": "2026-12-07T10:50:57Z",
+ "built_et": "5:50:57 AM ET",
  "window": {
-  "start": "2026-12-07T10:45:00Z",
-  "start_ep": 1796640300,
-  "end_ep": 1796640600,
-  "label_et": "5:45 AM\u20135:50 AM ET",
-  "ptb": 47604.44,
-  "path": [
-   [
-    27,
-    47604.44
-   ]
-  ],
-  "up_mid": 0.505,
-  "down_mid": 0.485
+  "start": "2026-12-07T10:50:00Z",
+  "start_ep": 1796640600,
+  "end_ep": 1796640900,
+  "label_et": "5:50 AM\u20135:55 AM ET",
+  "ptb": 47617.91499999999,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "5:45 AM\u20135:50 AM ET",
+  "window_et": "5:50 AM\u20135:55 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 44.5,
-   "since_et": "5:45:02 AM ET"
+   "probability": 71.9,
+   "since_et": "5:50:02 AM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.47,
-   "down": 0.54
+   "up": 0.68,
+   "down": 0.33
   },
-  "last_window": {
-   "window": "2026-12-07T10:40:00Z",
-   "window_et": "5:40 AM\u20135:45 AM ET",
-   "lock_side": "up",
-   "lock_pct": 98.5,
-   "result_side": null
-  },
-  "built_et": "5:46:06 AM ET"
+  "last_window": null,
+  "built_et": "5:51:05 AM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-07T10:40:00Z",
-   "window_et": "5:40 AM\u20135:45 AM ET",
-   "status": "NO_FILL",
-   "side": "up",
-   "stake": 0.0928,
-   "entry_price": 0.61,
-   "shares": 0.1521,
+   "window": "2026-12-07T10:35:00Z",
+   "window_et": "5:35 AM\u20135:40 AM ET",
+   "status": "NO_PLAY",
+   "side": null,
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
-   "order_id": "E63RDT1G15P4",
+   "order_id": null,
    "call_made_et": null,
-   "stake_rule": "RIDE-T priced $0.0928 \u2014 target +$0.0593 (1% of pot $5.93) at ask 0.61, win streak 0, decay x1.000",
+   "stake_rule": null,
    "replay_spent": null
   },
   "position": null,
@@ -77,7 +66,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 4.3973,
+   "profits_available": 4.2681,
    "record": {
     "w": 0,
     "l": 0,
@@ -86,21 +75,29 @@
   },
   "record": {
    "w": 61,
-   "l": 10,
-   "played": 71
+   "l": 11,
+   "played": 72
   },
-  "pot": 5.9344,
+  "pot": 5.8052,
   "piggy": 11.1322,
   "protocol": "RIDET-17"
  },
  "tape": [
   {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 98.5%",
-   "side": "up",
-   "pct": 98.5,
-   "t_et": "5:40 AM\u20135:45 AM ET"
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 LOSS -0.1292",
+   "side": "down",
+   "pct": null,
+   "t_et": "5:45 AM\u20135:50 AM ET"
+  },
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY DOWN @ 68c \u00b7 $0.1321",
+   "side": "down",
+   "pct": null,
+   "t_et": "5:45 AM\u20135:50 AM ET"
   }
  ]
 }
