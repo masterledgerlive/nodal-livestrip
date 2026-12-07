@@ -1,77 +1,43 @@
 {
- "built_at": "2026-12-07T11:24:38Z",
- "built_et": "6:24:38 AM ET",
+ "built_at": "2026-12-07T11:27:25Z",
+ "built_et": "6:27:25 AM ET",
  "window": {
-  "start": "2026-12-07T11:20:00Z",
-  "start_ep": 1796642400,
-  "end_ep": 1796642700,
-  "label_et": "6:20 AM\u20136:25 AM ET",
-  "ptb": 47574.095,
+  "start": "2026-12-07T11:25:00Z",
+  "start_ep": 1796642700,
+  "end_ep": 1796643000,
+  "label_et": "6:25 AM\u20136:30 AM ET",
+  "ptb": 47689.725,
   "path": [
    [
-    71,
-    47574.095
+    51,
+    47689.725
    ],
    [
-    138,
-    47598.155
-   ],
-   [
-    205,
-    47596.740000000005
-   ],
-   [
-    286,
-    47614.315
+    115,
+    47694.119999999995
    ]
   ],
-  "up_mid": 0.505,
-  "down_mid": 0.495
+  "up_mid": 0.945,
+  "down_mid": 0.055
  },
  "terry": {
-  "window_et": "6:20 AM\u20136:25 AM ET",
+  "window_et": "6:25 AM\u20136:30 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 1.1,
-   "since_et": "6:21:29 AM ET"
+   "side": "uncertain",
+   "probability": 98.9,
+   "since_et": "6:25:02 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 87.5,
-   "ask": 0.82,
-   "at": "2026-12-07T11:21:29Z",
-   "at_et": "6:21:29 AM ET"
-  },
-  "lock": {
-   "side": "down",
-   "probability": 93.5,
-   "at": "2026-12-07T11:22:47Z",
-   "at_et": "6:22:47 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.99,
+   "down": 0.02
   },
   "last_window": null,
-  "built_et": "6:24:46 AM ET"
+  "built_et": "6:27:32 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-07T11:20:00Z",
-   "window_et": "6:20 AM\u20136:25 AM ET",
-   "status": "EXITED_MARK",
-   "side": "down",
-   "stake": 0.7559,
-   "entry_price": 0.86,
-   "shares": 0.81,
-   "result": "WIN",
-   "profit": 0.0972,
-   "payout": 0.7938,
-   "order_id": "E649TNV015P1",
-   "call_made_et": null,
-   "stake_rule": "RIDE-T priced $0.7559 \u2014 target +$0.0569 (1% of pot $5.69) at ask 0.93, win streak 0, decay x1.000",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-07T11:20:00Z",
    "window_et": "6:20 AM\u20136:25 AM ET",
@@ -126,22 +92,6 @@
   "protocol": "RIDET-17"
  },
  "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 93.5%",
-   "side": "down",
-   "pct": 93.5,
-   "t_et": "6:22:47 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 87.5% @ 82c",
-   "side": "down",
-   "pct": 87.5,
-   "t_et": "6:21:29 AM ET"
-  },
   {
    "kind": "result",
    "who": "OUR LANE",
