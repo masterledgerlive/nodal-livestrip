@@ -1,31 +1,55 @@
 {
- "built_at": "2026-12-07T08:00:20Z",
- "built_et": "3:00:20 AM ET",
+ "built_at": "2026-12-07T08:03:48Z",
+ "built_et": "3:03:48 AM ET",
  "window": {
   "start": "2026-12-07T08:00:00Z",
   "start_ep": 1796630400,
   "end_ep": 1796630700,
   "label_et": "3:00 AM\u20133:05 AM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 48047.405,
+  "path": [
+   [
+    69,
+    48047.405
+   ],
+   [
+    130,
+    48066.095
+   ],
+   [
+    184,
+    48014.425
+   ]
+  ],
+  "up_mid": 0.505,
+  "down_mid": 0.015
  },
  "terry": {
   "window_et": "3:00 AM\u20133:05 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 66.5,
+   "probability": 94.8,
    "since_et": "3:00:03 AM ET"
   },
   "first_call": null,
-  "lock": null,
-  "asks": {
-   "up": 0.59,
-   "down": 0.42
+  "lock": {
+   "side": "up",
+   "probability": 98.5,
+   "at": "2026-12-07T08:02:36Z",
+   "at_et": "3:02:36 AM ET"
   },
-  "last_window": null,
-  "built_et": "3:00:27 AM ET"
+  "asks": {
+   "up": null,
+   "down": 0.01
+  },
+  "last_window": {
+   "window": "2026-12-07T07:55:00Z",
+   "window_et": "2:55 AM\u20133:00 AM ET",
+   "lock_side": "down",
+   "lock_pct": 97.5,
+   "result_side": null
+  },
+  "built_et": "3:03:54 AM ET"
  },
  "lane": {
   "current": null,
@@ -78,9 +102,42 @@
    "l": 3,
    "played": 50
   },
-  "pot": 6.005,
+  "pot": 7.255,
   "piggy": 4.4989,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 98.5%",
+   "side": "up",
+   "pct": 98.5,
+   "t_et": "3:02:36 AM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK DOWN 97.5%",
+   "side": "down",
+   "pct": 97.5,
+   "t_et": "2:55 AM\u20133:00 AM ET"
+  },
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 LOSS -0.1891",
+   "side": "down",
+   "pct": null,
+   "t_et": "1:05 AM\u20131:10 AM ET"
+  },
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY DOWN @ 61c \u00b7 $0.2004",
+   "side": "down",
+   "pct": null,
+   "t_et": "1:05 AM\u20131:10 AM ET"
+  }
+ ]
 }
