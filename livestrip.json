@@ -1,53 +1,48 @@
 {
- "built_at": "2026-12-07T07:56:23Z",
- "built_et": "2:56:23 AM ET",
+ "built_at": "2026-12-07T08:00:20Z",
+ "built_et": "3:00:20 AM ET",
  "window": {
-  "start": "2026-12-07T07:55:00Z",
-  "start_ep": 1796630100,
-  "end_ep": 1796630400,
-  "label_et": "2:55 AM\u20133:00 AM ET",
-  "ptb": 47902.04,
-  "path": [
-   [
-    40,
-    47902.04
-   ]
-  ],
-  "up_mid": 0.605,
-  "down_mid": 0.455
+  "start": "2026-12-07T08:00:00Z",
+  "start_ep": 1796630400,
+  "end_ep": 1796630700,
+  "label_et": "3:00 AM\u20133:05 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "2:55 AM\u20133:00 AM ET",
+  "window_et": "3:00 AM\u20133:05 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 67.2,
-   "since_et": "2:55:06 AM ET"
+   "probability": 66.5,
+   "since_et": "3:00:03 AM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.66,
-   "down": 0.35
+   "up": 0.59,
+   "down": 0.42
   },
   "last_window": null,
-  "built_et": "2:56:32 AM ET"
+  "built_et": "3:00:27 AM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-07T07:40:00Z",
-   "window_et": "2:40 AM\u20132:45 AM ET",
-   "status": "NO_PLAY",
-   "side": null,
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
+   "window": "2026-12-07T07:55:00Z",
+   "window_et": "2:55 AM\u20133:00 AM ET",
+   "status": "EXITED_MARK",
+   "side": "down",
+   "stake": 0.5853,
+   "entry_price": 0.79,
+   "shares": 0.7,
+   "result": "WIN",
+   "profit": 0.14,
+   "payout": 0.693,
+   "order_id": "E61CSWT015PA",
    "call_made_et": null,
-   "stake_rule": null,
+   "stake_rule": "GROWTH priced $0.5853 \u2014 solve on run base $11.15 (1 tokens) at ladder TF 1.00%, ask 0.84, win streak 0, succession x1.000 (confidence floor: Terry 75.68% < 80%), overdue x1.00 (q 0.0612, due >=17, deep >=33), run cum_pl +5.1379 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $6.01 + own booked cum +5.1379; whole bank $11.58 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -79,12 +74,12 @@
    }
   },
   "record": {
-   "w": 46,
+   "w": 47,
    "l": 3,
-   "played": 49
+   "played": 50
   },
-  "pot": 7.2227,
-  "piggy": 4.3589,
+  "pot": 6.005,
+  "piggy": 4.4989,
   "protocol": "RIDET-17"
  },
  "tape": []
