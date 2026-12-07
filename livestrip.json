@@ -1,21 +1,34 @@
 {
- "built_at": "2026-12-07T03:01:31Z",
- "built_et": "10:01:31 PM ET",
+ "built_at": "2026-12-07T03:04:10Z",
+ "built_et": "10:04:10 PM ET",
  "window": {
   "start": "2026-12-07T03:00:00Z",
   "start_ep": 1796612400,
   "end_ep": 1796612700,
   "label_et": "10:00 PM\u201310:05 PM ET",
-  "ptb": 47359.825,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 47387.78,
+  "path": [
+   [
+    100,
+    47387.78
+   ],
+   [
+    143,
+    47392.36
+   ],
+   [
+    186,
+    47393.255000000005
+   ]
+  ],
+  "up_mid": 0.955,
+  "down_mid": 0.035
  },
  "terry": {
   "window_et": "10:00 PM\u201310:05 PM ET",
   "lean": {
    "side": "up",
-   "probability": 94.7,
+   "probability": 98.1,
    "since_et": "10:01:30 PM ET"
   },
   "first_call": {
@@ -25,30 +38,50 @@
    "at": "2026-12-07T03:01:30Z",
    "at_et": "10:01:30 PM ET"
   },
-  "lock": null,
+  "lock": {
+   "side": "up",
+   "probability": 93.5,
+   "at": "2026-12-07T03:02:39Z",
+   "at_et": "10:02:39 PM ET"
+  },
   "asks": {
-   "up": 0.9,
-   "down": 0.11
+   "up": null,
+   "down": 0.01
   },
   "last_window": null,
-  "built_et": "10:01:40 PM ET"
+  "built_et": "10:04:17 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-07T02:50:00Z",
-   "window_et": "9:50 PM\u20139:55 PM ET",
+  "current": {
+   "window": "2026-12-07T03:00:00Z",
+   "window_et": "10:00 PM\u201310:05 PM ET",
    "status": "EXITED_MARK",
-   "side": "down",
-   "stake": 0.2778,
-   "entry_price": 0.86,
-   "shares": 0.33,
+   "side": "up",
+   "stake": 0.4202,
+   "entry_price": 0.9,
+   "shares": 0.48,
    "result": "WIN",
-   "profit": 0.0396,
-   "payout": 0.3234,
-   "order_id": "E5X0DQ1G15P4",
+   "profit": 0.0384,
+   "payout": 0.4704,
+   "order_id": "E5X4TW3015P9",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2778 \u2014 solve on run base $5.69 (0 tokens) at ladder TF 1.00%, ask 0.83, win streak 0, succession x1.000 (confidence floor: Terry 76.81% < 80%), overdue x1.00 (q 0.1250, due >=8, deep >=16), run cum_pl -0.3198 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $6.01 + own booked cum -0.3198; whole bank $5.88 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.4202 \u2014 solve on run base $5.73 (0 tokens) at ladder TF 1.00%, ask 0.88, win streak 0, succession x1.000, overdue x1.00 (q 0.1176, due >=9, deep >=17), run cum_pl -0.2802 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $6.01 + own booked cum -0.2802; whole bank $5.92 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-07T03:00:00Z",
+   "window_et": "10:00 PM\u201310:05 PM ET",
+   "status": "EXITED_MARK",
+   "side": "up",
+   "stake": 0.4202,
+   "entry_price": 0.9,
+   "shares": 0.48,
+   "result": "WIN",
+   "profit": 0.0384,
+   "payout": 0.4704,
+   "order_id": "E5X4TW3015P9",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.4202 \u2014 solve on run base $5.73 (0 tokens) at ladder TF 1.00%, ask 0.88, win streak 0, succession x1.000, overdue x1.00 (q 0.1176, due >=9, deep >=17), run cum_pl -0.2802 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $6.01 + own booked cum -0.2802; whole bank $5.92 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -80,15 +113,23 @@
    }
   },
   "record": {
-   "w": 15,
+   "w": 16,
    "l": 2,
-   "played": 17
+   "played": 18
   },
-  "pot": 5.8195,
+  "pot": 4.6379,
   "piggy": 0.1034,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 93.5%",
+   "side": "up",
+   "pct": 93.5,
+   "t_et": "10:02:39 PM ET"
+  },
   {
    "kind": "first_call",
    "who": "TERRY",
@@ -112,22 +153,6 @@
    "side": "down",
    "pct": null,
    "t_et": "9:45 PM\u20139:50 PM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "UP \u2014 WIN +0.0228",
-   "side": "up",
-   "pct": null,
-   "t_et": "9:25 PM\u20139:30 PM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 94c \u00b7 $0.3205",
-   "side": "up",
-   "pct": null,
-   "t_et": "9:25 PM\u20139:30 PM ET"
   }
  ]
 }
