@@ -1,57 +1,48 @@
 {
- "built_at": "2026-12-07T08:07:06Z",
- "built_et": "3:07:06 AM ET",
+ "built_at": "2026-12-07T08:10:13Z",
+ "built_et": "3:10:13 AM ET",
  "window": {
-  "start": "2026-12-07T08:05:00Z",
-  "start_ep": 1796630700,
-  "end_ep": 1796631000,
-  "label_et": "3:05 AM\u20133:10 AM ET",
-  "ptb": 48068.33,
-  "path": [
-   [
-    32,
-    48068.33
-   ],
-   [
-    88,
-    48032.955
-   ]
-  ],
-  "up_mid": 0.605,
-  "down_mid": 0.445
+  "start": "2026-12-07T08:10:00Z",
+  "start_ep": 1796631000,
+  "end_ep": 1796631300,
+  "label_et": "3:10 AM\u20133:15 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "3:05 AM\u20133:10 AM ET",
+  "window_et": "3:10 AM\u20133:15 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 49.2,
-   "since_et": "3:05:06 AM ET"
+   "probability": 54.8,
+   "since_et": "3:10:03 AM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.47,
-   "down": 0.54
+   "up": 0.55,
+   "down": 0.46
   },
   "last_window": null,
-  "built_et": "3:07:11 AM ET"
+  "built_et": "3:10:18 AM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-07T07:55:00Z",
-   "window_et": "2:55 AM\u20133:00 AM ET",
-   "status": "EXITED_MARK",
-   "side": "down",
-   "stake": 0.5853,
-   "entry_price": 0.79,
-   "shares": 0.7,
-   "result": "WIN",
-   "profit": 0.14,
-   "payout": 0.693,
-   "order_id": "E61CSWT015PA",
+   "window": "2026-12-07T08:05:00Z",
+   "window_et": "3:05 AM\u20133:10 AM ET",
+   "status": "PENDING_FILL",
+   "side": "up",
+   "stake": 0.4515,
+   "entry_price": 0.8,
+   "shares": 0.5644,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E61H27JG15P6",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.5853 \u2014 solve on run base $11.15 (1 tokens) at ladder TF 1.00%, ask 0.84, win streak 0, succession x1.000 (confidence floor: Terry 75.68% < 80%), overdue x1.00 (q 0.0612, due >=17, deep >=33), run cum_pl +5.1379 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $6.01 + own booked cum +5.1379; whole bank $11.58 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.4515 \u2014 solve on run base $11.29 (1 tokens) at ladder TF 1.00%, ask 0.80, win streak 0, succession x1.000 (confidence floor: Terry 75.49% < 80%), overdue x1.00 (q 0.0600, due >=17, deep >=34), run cum_pl +5.2779 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $6.01 + own booked cum +5.2779; whole bank $11.75 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -87,11 +78,19 @@
    "l": 3,
    "played": 50
   },
-  "pot": 7.255,
+  "pot": 6.8035,
   "piggy": 4.4989,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY UP \u2014 fill pending \u00b7 $0.4515 @ 80c",
+   "side": "up",
+   "pct": null,
+   "t_et": "3:05 AM\u20133:10 AM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
