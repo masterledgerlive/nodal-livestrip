@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-07T08:17:11Z",
- "built_et": "3:17:11 AM ET",
+ "built_at": "2026-12-07T08:19:33Z",
+ "built_et": "3:19:33 AM ET",
  "window": {
   "start": "2026-12-07T08:15:00Z",
   "start_ep": 1796631300,
@@ -19,17 +19,29 @@
    [
     104,
     48075.065
+   ],
+   [
+    153,
+    48113.85
+   ],
+   [
+    188,
+    48157.395000000004
+   ],
+   [
+    258,
+    48085.055
    ]
   ],
-  "up_mid": 0.27,
-  "down_mid": 0.715
+  "up_mid": 0.025,
+  "down_mid": 0.525
  },
  "terry": {
   "window_et": "3:15 AM\u20133:20 AM ET",
   "lean": {
    "side": "down",
-   "probability": 56.3,
-   "since_et": "3:16:33 AM ET"
+   "probability": 1.4,
+   "since_et": "3:18:55 AM ET"
   },
   "first_call": {
    "side": "down",
@@ -38,13 +50,24 @@
    "at": "2026-12-07T08:16:33Z",
    "at_et": "3:16:33 AM ET"
   },
-  "lock": null,
-  "asks": {
-   "up": 0.55,
-   "down": 0.46
+  "lock": {
+   "side": "down",
+   "probability": 97.5,
+   "at": "2026-12-07T08:19:05Z",
+   "at_et": "3:19:05 AM ET"
   },
-  "last_window": null,
-  "built_et": "3:17:14 AM ET"
+  "asks": {
+   "up": 0.01,
+   "down": null
+  },
+  "last_window": {
+   "window": "2026-12-07T08:10:00Z",
+   "window_et": "3:10 AM\u20133:15 AM ET",
+   "lock_side": "up",
+   "lock_pct": 94.5,
+   "result_side": null
+  },
+  "built_et": "3:19:39 AM ET"
  },
  "lane": {
   "current": {
@@ -127,7 +150,7 @@
    "l": 3,
    "played": 52
   },
-  "pot": 7.0138,
+  "pot": 5.7648,
   "piggy": 4.5629,
   "protocol": "RIDET-17"
  },
@@ -141,12 +164,28 @@
    "t_et": "3:15 AM\u20133:20 AM ET"
   },
   {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 97.5%",
+   "side": "down",
+   "pct": 97.5,
+   "t_et": "3:19:05 AM ET"
+  },
+  {
    "kind": "first_call",
    "who": "TERRY",
    "text": "FIRST CALL DOWN 76.8% @ 74c",
    "side": "down",
    "pct": 76.8,
    "t_et": "3:16:33 AM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 94.5%",
+   "side": "up",
+   "pct": 94.5,
+   "t_et": "3:10 AM\u20133:15 AM ET"
   }
  ]
 }
