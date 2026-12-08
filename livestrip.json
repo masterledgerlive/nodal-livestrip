@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-08T16:56:30Z",
- "built_et": "11:56:30 AM ET",
+ "built_at": "2026-12-08T16:59:51Z",
+ "built_et": "11:59:51 AM ET",
  "window": {
   "start": "2026-12-08T16:55:00Z",
   "start_ep": 1796748900,
@@ -11,16 +11,24 @@
    [
     59,
     46287.375
+   ],
+   [
+    163,
+    46239.990000000005
+   ],
+   [
+    255,
+    46252.585
    ]
   ],
-  "up_mid": 0.425,
-  "down_mid": 0.595
+  "up_mid": 0.14,
+  "down_mid": 0.86
  },
  "terry": {
   "window_et": "11:55 AM\u201312:00 PM ET",
   "lean": {
    "side": "down",
-   "probability": 6.8,
+   "probability": 0.0,
    "since_et": "11:56:30 AM ET"
   },
   "first_call": {
@@ -30,10 +38,15 @@
    "at": "2026-12-08T16:56:30Z",
    "at_et": "11:56:30 AM ET"
   },
-  "lock": null,
+  "lock": {
+   "side": "down",
+   "probability": 97.5,
+   "at": "2026-12-08T16:57:32Z",
+   "at_et": "11:57:32 AM ET"
+  },
   "asks": {
-   "up": 0.15,
-   "down": 0.86
+   "up": 0.01,
+   "down": null
   },
   "last_window": {
    "window": "2026-12-08T16:50:00Z",
@@ -42,13 +55,28 @@
    "lock_pct": 98.5,
    "result_side": null
   },
-  "built_et": "11:56:40 AM ET"
+  "built_et": "11:59:59 AM ET"
  },
  "lane": {
-  "current": null,
+  "current": {
+   "window": "2026-12-08T16:55:00Z",
+   "window_et": "11:55 AM\u201312:00 PM ET",
+   "status": "POT_DONE",
+   "side": "down",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
   "last": {
-   "window": "2026-12-08T16:50:00Z",
-   "window_et": "11:50 AM\u201311:55 AM ET",
+   "window": "2026-12-08T16:55:00Z",
+   "window_et": "11:55 AM\u201312:00 PM ET",
    "status": "POT_DONE",
    "side": "down",
    "stake": null,
@@ -100,6 +128,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 97.5%",
+   "side": "down",
+   "pct": 97.5,
+   "t_et": "11:57:32 AM ET"
+  },
   {
    "kind": "first_call",
    "who": "TERRY",
