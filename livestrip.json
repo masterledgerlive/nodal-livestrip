@@ -1,79 +1,55 @@
 {
- "built_at": "2026-12-08T11:17:45Z",
- "built_et": "6:17:45 AM ET",
+ "built_at": "2026-12-08T11:22:12Z",
+ "built_et": "6:22:12 AM ET",
  "window": {
-  "start": "2026-12-08T11:15:00Z",
-  "start_ep": 1796728500,
-  "end_ep": 1796728800,
-  "label_et": "6:15 AM\u20136:20 AM ET",
-  "ptb": 47779.68,
+  "start": "2026-12-08T11:20:00Z",
+  "start_ep": 1796728800,
+  "end_ep": 1796729100,
+  "label_et": "6:20 AM\u20136:25 AM ET",
+  "ptb": 47817.615,
   "path": [
    [
-    55,
-    47779.68
+    19,
+    47817.615
    ],
    [
-    105,
-    47840.035
-   ],
-   [
-    148,
-    47912.39
+    116,
+    47857.445
    ]
   ],
-  "up_mid": 0.965,
-  "down_mid": 0.035
+  "up_mid": 0.535,
+  "down_mid": 0.425
  },
  "terry": {
-  "window_et": "6:15 AM\u20136:20 AM ET",
+  "window_et": "6:20 AM\u20136:25 AM ET",
   "lean": {
    "side": "up",
-   "probability": 99.1,
-   "since_et": "6:16:30 AM ET"
+   "probability": 91.0,
+   "since_et": "6:22:05 AM ET"
   },
   "first_call": {
    "side": "up",
-   "probability": 77.3,
-   "ask": 0.73,
-   "at": "2026-12-08T11:16:30Z",
-   "at_et": "6:16:30 AM ET"
+   "probability": 76.1,
+   "ask": 0.74,
+   "at": "2026-12-08T11:22:05Z",
+   "at_et": "6:22:05 AM ET"
   },
-  "lock": {
-   "side": "up",
-   "probability": 97.5,
-   "at": "2026-12-08T11:17:32Z",
-   "at_et": "6:17:32 AM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": null,
-   "down": 0.01
+   "up": 0.91,
+   "down": 0.1
   },
   "last_window": {
-   "window": "2026-12-08T11:10:00Z",
-   "window_et": "6:10 AM\u20136:15 AM ET",
-   "lock_side": "up",
-   "lock_pct": 96.5,
-   "result_side": null
-  },
-  "built_et": "6:17:47 AM ET"
- },
- "lane": {
-  "current": {
    "window": "2026-12-08T11:15:00Z",
    "window_et": "6:15 AM\u20136:20 AM ET",
-   "status": "EXITED_MARK",
-   "side": "up",
-   "stake": 0.4129,
-   "entry_price": 0.85,
-   "shares": 0.47,
-   "result": "WIN",
-   "profit": 0.0611,
-   "payout": 0.4606,
-   "order_id": "E6RTKE5G15P5",
-   "call_made_et": null,
-   "stake_rule": "RIDE-T priced $0.4129 \u2014 target +$0.0617 (1% of pot $6.17) at ask 0.87, win streak 0, decay x1.000",
-   "replay_spent": null
+   "lock_side": "up",
+   "lock_pct": 97.5,
+   "result_side": null
   },
+  "built_et": "6:22:20 AM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-08T11:15:00Z",
    "window_et": "6:15 AM\u20136:20 AM ET",
@@ -129,28 +105,20 @@
  },
  "tape": [
   {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK UP 97.5%",
-   "side": "up",
-   "pct": 97.5,
-   "t_et": "6:17:32 AM ET"
-  },
-  {
    "kind": "first_call",
    "who": "TERRY",
-   "text": "FIRST CALL UP 77.3% @ 73c",
+   "text": "FIRST CALL UP 76.1% @ 74c",
    "side": "up",
-   "pct": 77.3,
-   "t_et": "6:16:30 AM ET"
+   "pct": 76.1,
+   "t_et": "6:22:05 AM ET"
   },
   {
    "kind": "last_lock",
    "who": "TERRY",
-   "text": "last window LOCK UP 96.5%",
+   "text": "last window LOCK UP 97.5%",
    "side": "up",
-   "pct": 96.5,
-   "t_et": "6:10 AM\u20136:15 AM ET"
+   "pct": 97.5,
+   "t_et": "6:15 AM\u20136:20 AM ET"
   }
  ]
 }
