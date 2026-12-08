@@ -1,68 +1,34 @@
 {
- "built_at": "2026-12-08T04:18:36Z",
- "built_et": "11:18:36 PM ET",
+ "built_at": "2026-12-08T04:20:48Z",
+ "built_et": "11:20:48 PM ET",
  "window": {
-  "start": "2026-12-08T04:15:00Z",
-  "start_ep": 1796703300,
-  "end_ep": 1796703600,
-  "label_et": "11:15 PM\u201311:20 PM ET",
-  "ptb": 47042.195,
-  "path": [
-   [
-    72,
-    47042.195
-   ],
-   [
-    137,
-    47067.375
-   ],
-   [
-    199,
-    47031.705
-   ]
-  ],
-  "up_mid": 0.745,
-  "down_mid": 0.26
+  "start": "2026-12-08T04:20:00Z",
+  "start_ep": 1796703600,
+  "end_ep": 1796703900,
+  "label_et": "11:20 PM\u201311:25 PM ET",
+  "ptb": 47073.575,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "11:15 PM\u201311:20 PM ET",
+  "window_et": "11:20 PM\u201311:25 PM ET",
   "lean": {
-   "side": "down",
-   "probability": 47.7,
-   "since_et": "11:18:18 PM ET"
+   "side": "uncertain",
+   "probability": 87.2,
+   "since_et": "11:20:00 PM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 75.0,
-   "ask": 0.66,
-   "at": "2026-12-08T04:16:31Z",
-   "at_et": "11:16:31 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.48,
-   "down": 0.56
+   "up": 0.83,
+   "down": 0.18
   },
   "last_window": null,
-  "built_et": "11:18:42 PM ET"
+  "built_et": "11:20:56 PM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-08T04:15:00Z",
-   "window_et": "11:15 PM\u201311:20 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.2847,
-   "entry_price": 0.64,
-   "shares": 0.42,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E6JTABVG15P7",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2847 \u2014 solve on run base $13.40 (2 tokens) at ladder TF 1.00%, ask 0.68, win streak 0, succession x1.000 (confidence floor: Terry 75.01% < 80%), overdue x1.00 (q 0.0962, due >=11, deep >=21), run cum_pl +8.5167 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $5.01 + own booked cum +8.3913; whole bank $12.51 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-08T04:15:00Z",
    "window_et": "11:15 PM\u201311:20 PM ET",
@@ -79,22 +45,7 @@
    "stake_rule": "GROWTH priced $0.2847 \u2014 solve on run base $13.40 (2 tokens) at ladder TF 1.00%, ask 0.68, win streak 0, succession x1.000 (confidence floor: Terry 75.01% < 80%), overdue x1.00 (q 0.0962, due >=11, deep >=21), run cum_pl +8.5167 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $5.01 + own booked cum +8.3913; whole bank $12.51 stands as reserve (not solved on)",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-08T04:15:00Z",
-   "window_et": "11:15 PM\u201311:20 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.2847,
-   "entry_price": 0.64,
-   "shares": 0.42,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E6JTABVG15P7",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2847 \u2014 solve on run base $13.40 (2 tokens) at ladder TF 1.00%, ask 0.68, win streak 0, succession x1.000 (confidence floor: Terry 75.01% < 80%), overdue x1.00 (q 0.0962, due >=11, deep >=21), run cum_pl +8.5167 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $5.01 + own booked cum +8.3913; whole bank $12.51 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -115,7 +66,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 12.2383,
+   "profits_available": 13.0293,
    "record": {
     "w": 0,
     "l": 0,
@@ -127,7 +78,7 @@
    "l": 5,
    "played": 53
   },
-  "pot": 3.8742,
+  "pot": 5.9152,
   "piggy": 8.3693,
   "protocol": "RIDET-17"
  },
@@ -139,14 +90,6 @@
    "side": "up",
    "pct": null,
    "t_et": "11:15 PM\u201311:20 PM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 75.0% @ 66c",
-   "side": "up",
-   "pct": 75.0,
-   "t_et": "11:16:31 PM ET"
   },
   {
    "kind": "result",
