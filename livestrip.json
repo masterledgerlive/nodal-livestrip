@@ -1,39 +1,69 @@
 {
- "built_at": "2026-12-08T20:15:42Z",
- "built_et": "3:15:42 PM ET",
+ "built_at": "2026-12-08T20:19:06Z",
+ "built_et": "3:19:06 PM ET",
  "window": {
   "start": "2026-12-08T20:15:00Z",
   "start_ep": 1796760900,
   "end_ep": 1796761200,
   "label_et": "3:15 PM\u20133:20 PM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 47757.235,
+  "path": [
+   [
+    92,
+    47757.235
+   ],
+   [
+    184,
+    47759.275
+   ]
+  ],
+  "up_mid": 0.875,
+  "down_mid": 0.125
  },
  "terry": {
   "window_et": "3:15 PM\u20133:20 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 64.6,
-   "since_et": "3:15:06 PM ET"
+   "side": "up",
+   "probability": 72.9,
+   "since_et": "3:16:29 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 89.2,
+   "ask": 0.79,
+   "at": "2026-12-08T20:16:29Z",
+   "at_et": "3:16:29 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.64,
-   "down": 0.37
+   "up": 0.78,
+   "down": 0.23
   },
   "last_window": null,
-  "built_et": "3:15:47 PM ET"
+  "built_et": "3:19:14 PM ET"
  },
  "lane": {
-  "current": null,
+  "current": {
+   "window": "2026-12-08T20:15:00Z",
+   "window_et": "3:15 PM\u20133:20 PM ET",
+   "status": "POT_DONE",
+   "side": "up",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
   "last": {
-   "window": "2026-12-08T20:00:00Z",
-   "window_et": "3:00 PM\u20133:05 PM ET",
-   "status": "NO_PLAY",
-   "side": null,
+   "window": "2026-12-08T20:15:00Z",
+   "window_et": "3:15 PM\u20133:20 PM ET",
+   "status": "POT_DONE",
+   "side": "up",
    "stake": null,
    "entry_price": null,
    "shares": null,
@@ -82,5 +112,14 @@
   "piggy": 10.0931,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 89.2% @ 79c",
+   "side": "up",
+   "pct": 89.2,
+   "t_et": "3:16:29 PM ET"
+  }
+ ]
 }
