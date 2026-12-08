@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-08T18:11:30Z",
- "built_et": "1:11:30 PM ET",
+ "built_at": "2026-12-08T18:13:20Z",
+ "built_et": "1:13:20 PM ET",
  "window": {
   "start": "2026-12-08T18:10:00Z",
   "start_ep": 1796753400,
@@ -11,23 +11,37 @@
    [
     67,
     47677.86
+   ],
+   [
+    137,
+    47671.880000000005
+   ],
+   [
+    200,
+    47615.11
    ]
   ],
-  "up_mid": 0.525,
-  "down_mid": 0.415
+  "up_mid": 0.535,
+  "down_mid": 0.435
  },
  "terry": {
   "window_et": "1:10 PM\u20131:15 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 62.1,
-   "since_et": "1:10:03 PM ET"
+   "side": "down",
+   "probability": 17.1,
+   "since_et": "1:13:26 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 75.0,
+   "ask": 0.72,
+   "at": "2026-12-08T18:12:19Z",
+   "at_et": "1:12:19 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.63,
-   "down": 0.38
+   "up": 0.21,
+   "down": 0.81
   },
   "last_window": {
    "window": "2026-12-08T18:05:00Z",
@@ -36,13 +50,28 @@
    "lock_pct": 96.5,
    "result_side": null
   },
-  "built_et": "1:11:37 PM ET"
+  "built_et": "1:13:27 PM ET"
  },
  "lane": {
-  "current": null,
+  "current": {
+   "window": "2026-12-08T18:10:00Z",
+   "window_et": "1:10 PM\u20131:15 PM ET",
+   "status": "POT_DONE",
+   "side": "up",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
   "last": {
-   "window": "2026-12-08T18:00:00Z",
-   "window_et": "1:00 PM\u20131:05 PM ET",
+   "window": "2026-12-08T18:10:00Z",
+   "window_et": "1:10 PM\u20131:15 PM ET",
    "status": "POT_DONE",
    "side": "up",
    "stake": null,
@@ -94,6 +123,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 75.0% @ 72c",
+   "side": "up",
+   "pct": 75.0,
+   "t_et": "1:12:19 PM ET"
+  },
   {
    "kind": "last_lock",
    "who": "TERRY",
