@@ -1,48 +1,63 @@
 {
- "built_at": "2026-12-08T22:47:03Z",
- "built_et": "5:47:03 PM ET",
+ "built_at": "2026-12-08T22:52:18Z",
+ "built_et": "5:52:18 PM ET",
  "window": {
-  "start": "2026-12-08T22:45:00Z",
-  "start_ep": 1796769900,
-  "end_ep": 1796770200,
-  "label_et": "5:45 PM\u20135:50 PM ET",
-  "ptb": 47520.19,
+  "start": "2026-12-08T22:50:00Z",
+  "start_ep": 1796770200,
+  "end_ep": 1796770500,
+  "label_et": "5:50 PM\u20135:55 PM ET",
+  "ptb": 47481.765,
   "path": [
    [
-    90,
-    47520.19
+    105,
+    47481.765
    ]
   ],
-  "up_mid": 0.455,
-  "down_mid": 0.525
+  "up_mid": 0.28,
+  "down_mid": 0.745
  },
  "terry": {
-  "window_et": "5:45 PM\u20135:50 PM ET",
+  "window_et": "5:50 PM\u20135:55 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 55.0,
-   "since_et": "5:45:02 PM ET"
+   "side": "down",
+   "probability": 11.9,
+   "since_et": "5:51:35 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "down",
+   "probability": 78.2,
+   "ask": 0.78,
+   "at": "2026-12-08T22:51:35Z",
+   "at_et": "5:51:35 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.55,
-   "down": 0.46
+   "up": 0.13,
+   "down": 0.88
   },
-  "last_window": {
-   "window": "2026-12-08T22:40:00Z",
-   "window_et": "5:40 PM\u20135:45 PM ET",
-   "lock_side": "up",
-   "lock_pct": 94.5,
-   "result_side": null
-  },
-  "built_et": "5:47:07 PM ET"
+  "last_window": null,
+  "built_et": "5:52:26 PM ET"
  },
  "lane": {
-  "current": null,
+  "current": {
+   "window": "2026-12-08T22:50:00Z",
+   "window_et": "5:50 PM\u20135:55 PM ET",
+   "status": "POT_DONE",
+   "side": "down",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
   "last": {
-   "window": "2026-12-08T22:35:00Z",
-   "window_et": "5:35 PM\u20135:40 PM ET",
+   "window": "2026-12-08T22:50:00Z",
+   "window_et": "5:50 PM\u20135:55 PM ET",
    "status": "POT_DONE",
    "side": "down",
    "stake": null,
@@ -95,12 +110,12 @@
  },
  "tape": [
   {
-   "kind": "last_lock",
+   "kind": "first_call",
    "who": "TERRY",
-   "text": "last window LOCK UP 94.5%",
-   "side": "up",
-   "pct": 94.5,
-   "t_et": "5:40 PM\u20135:45 PM ET"
+   "text": "FIRST CALL DOWN 78.2% @ 78c",
+   "side": "down",
+   "pct": 78.2,
+   "t_et": "5:51:35 PM ET"
   }
  ]
 }
