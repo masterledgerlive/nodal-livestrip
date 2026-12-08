@@ -1,60 +1,43 @@
 {
- "built_at": "2026-12-08T16:13:56Z",
- "built_et": "11:13:56 AM ET",
+ "built_at": "2026-12-08T16:17:09Z",
+ "built_et": "11:17:09 AM ET",
  "window": {
-  "start": "2026-12-08T16:10:00Z",
-  "start_ep": 1796746200,
-  "end_ep": 1796746500,
-  "label_et": "11:10 AM\u201311:15 AM ET",
-  "ptb": 46308.305,
+  "start": "2026-12-08T16:15:00Z",
+  "start_ep": 1796746500,
+  "end_ep": 1796746800,
+  "label_et": "11:15 AM\u201311:20 AM ET",
+  "ptb": 46419.485,
   "path": [
    [
-    68,
-    46308.305
+    31,
+    46419.485
+   ],
+   [
+    111,
+    46381.65
    ]
   ],
-  "up_mid": 0.485,
-  "down_mid": 0.555
+  "up_mid": 0.535,
+  "down_mid": 0.385
  },
  "terry": {
-  "window_et": "11:10 AM\u201311:15 AM ET",
+  "window_et": "11:15 AM\u201311:20 AM ET",
   "lean": {
-   "side": "up",
-   "probability": 37.3,
-   "since_et": "11:13:39 AM ET"
+   "side": "uncertain",
+   "probability": 68.6,
+   "since_et": "11:15:03 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 75.4,
-   "ask": 0.73,
-   "at": "2026-12-08T16:11:59Z",
-   "at_et": "11:11:59 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.42,
-   "down": 0.62
+   "up": 0.64,
+   "down": 0.37
   },
   "last_window": null,
-  "built_et": "11:14:04 AM ET"
+  "built_et": "11:17:17 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-08T16:10:00Z",
-   "window_et": "11:10 AM\u201311:15 AM ET",
-   "status": "POT_DONE",
-   "side": "down",
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": null,
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-08T16:10:00Z",
    "window_et": "11:10 AM\u201311:15 AM ET",
@@ -108,14 +91,5 @@
   "piggy": 10.0931,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 75.4% @ 73c",
-   "side": "down",
-   "pct": 75.4,
-   "t_et": "11:11:59 AM ET"
-  }
- ]
+ "tape": []
 }
