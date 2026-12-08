@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-08T11:42:28Z",
- "built_et": "6:42:28 AM ET",
+ "built_at": "2026-12-08T11:44:45Z",
+ "built_et": "6:44:45 AM ET",
  "window": {
   "start": "2026-12-08T11:40:00Z",
   "start_ep": 1796730000,
@@ -15,16 +15,20 @@
    [
     138,
     47879.009999999995
+   ],
+   [
+    224,
+    47889.595
    ]
   ],
-  "up_mid": 0.615,
-  "down_mid": 0.375
+  "up_mid": 0.835,
+  "down_mid": 0.385
  },
  "terry": {
   "window_et": "6:40 AM\u20136:45 AM ET",
   "lean": {
    "side": "up",
-   "probability": 81.4,
+   "probability": 98.8,
    "since_et": "6:42:18 AM ET"
   },
   "first_call": {
@@ -34,30 +38,50 @@
    "at": "2026-12-08T11:42:18Z",
    "at_et": "6:42:18 AM ET"
   },
-  "lock": null,
+  "lock": {
+   "side": "up",
+   "probability": 98.5,
+   "at": "2026-12-08T11:44:28Z",
+   "at_et": "6:44:28 AM ET"
+  },
   "asks": {
-   "up": 0.77,
-   "down": 0.24
+   "up": null,
+   "down": 0.01
   },
   "last_window": null,
-  "built_et": "6:42:33 AM ET"
+  "built_et": "6:44:55 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-08T11:35:00Z",
-   "window_et": "6:35 AM\u20136:40 AM ET",
-   "status": "NO_FILL",
+  "current": {
+   "window": "2026-12-08T11:40:00Z",
+   "window_et": "6:40 AM\u20136:45 AM ET",
+   "status": "EXITED_MARK",
    "side": "up",
-   "stake": 0.35,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
+   "stake": 0.3254,
+   "entry_price": 0.79,
+   "shares": 0.39,
+   "result": "WIN",
+   "profit": 0.0741,
+   "payout": 0.3822,
+   "order_id": "E6S6EP9015P1",
    "call_made_et": null,
-   "stake_rule": null,
+   "stake_rule": "RIDE-T priced $0.3254 \u2014 target +$0.0620 (1% of pot $6.20) at ask 0.84, win streak 0, decay x1.000",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-08T11:40:00Z",
+   "window_et": "6:40 AM\u20136:45 AM ET",
+   "status": "EXITED_MARK",
+   "side": "up",
+   "stake": 0.3254,
+   "entry_price": 0.79,
+   "shares": 0.39,
+   "result": "WIN",
+   "profit": 0.0741,
+   "payout": 0.3822,
+   "order_id": "E6S6EP9015P1",
+   "call_made_et": null,
+   "stake_rule": "RIDE-T priced $0.3254 \u2014 target +$0.0620 (1% of pot $6.20) at ask 0.84, win streak 0, decay x1.000",
    "replay_spent": null
   },
   "position": null,
@@ -81,7 +105,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 15.8454,
+   "profits_available": 15.9195,
    "record": {
     "w": 0,
     "l": 0,
@@ -89,15 +113,23 @@
    }
   },
   "record": {
-   "w": 63,
+   "w": 64,
    "l": 10,
-   "played": 73
+   "played": 74
   },
-  "pot": 6.1989,
-  "piggy": 11.3707,
+  "pot": 6.2162,
+  "piggy": 11.4448,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 98.5%",
+   "side": "up",
+   "pct": 98.5,
+   "t_et": "6:44:28 AM ET"
+  },
   {
    "kind": "first_call",
    "who": "TERRY",
