@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-08T15:17:07Z",
- "built_et": "10:17:07 AM ET",
+ "built_at": "2026-12-08T15:19:33Z",
+ "built_et": "10:19:33 AM ET",
  "window": {
   "start": "2026-12-08T15:15:00Z",
   "start_ep": 1796742900,
@@ -11,17 +11,25 @@
    [
     70,
     46675.545
+   ],
+   [
+    149,
+    46618.345
+   ],
+   [
+    230,
+    46807.065
    ]
   ],
-  "up_mid": 0.195,
-  "down_mid": 0.77
+  "up_mid": 0.305,
+  "down_mid": 0.585
  },
  "terry": {
   "window_et": "10:15 AM\u201310:20 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 4.2,
-   "since_et": "10:16:29 AM ET"
+   "side": "up",
+   "probability": 98.0,
+   "since_et": "10:18:45 AM ET"
   },
   "first_call": {
    "side": "down",
@@ -30,13 +38,18 @@
    "at": "2026-12-08T15:16:29Z",
    "at_et": "10:16:29 AM ET"
   },
-  "lock": null,
+  "lock": {
+   "side": "up",
+   "probability": 97.0,
+   "at": "2026-12-08T15:19:17Z",
+   "at_et": "10:19:17 AM ET"
+  },
   "asks": {
-   "up": 0.05,
-   "down": 0.96
+   "up": null,
+   "down": 0.01
   },
   "last_window": null,
-  "built_et": "10:17:16 AM ET"
+  "built_et": "10:19:41 AM ET"
  },
  "lane": {
   "current": {
@@ -131,6 +144,14 @@
    "side": "down",
    "pct": null,
    "t_et": "10:15 AM\u201310:20 AM ET"
+  },
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 97.0%",
+   "side": "up",
+   "pct": 97.0,
+   "t_et": "10:19:17 AM ET"
   },
   {
    "kind": "first_call",
