@@ -1,24 +1,15 @@
 {
- "built_at": "2026-12-09T15:37:05Z",
- "built_et": "10:37:05 AM ET",
+ "built_at": "2026-12-09T15:40:50Z",
+ "built_et": "10:40:50 AM ET",
  "window": {
-  "start": "2026-12-09T15:35:00Z",
-  "start_ep": 1796830500,
-  "end_ep": 1796830800,
-  "label_et": "10:35 AM\u201310:40 AM ET",
-  "ptb": 50722.665,
-  "path": [
-   [
-    37,
-    50722.665
-   ],
-   [
-    133,
-    50784.265
-   ]
-  ],
-  "up_mid": 0.955,
-  "down_mid": 0.075
+  "start": "2026-12-09T15:40:00Z",
+  "start_ep": 1796830800,
+  "end_ep": 1796831100,
+  "label_et": "10:40 AM\u201310:45 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
   "window_et": "10:35 AM\u201310:40 AM ET",
@@ -45,19 +36,19 @@
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-09T15:30:00Z",
-   "window_et": "10:30 AM\u201310:35 AM ET",
-   "status": "PLAYED",
+   "window": "2026-12-09T15:35:00Z",
+   "window_et": "10:35 AM\u201310:40 AM ET",
+   "status": "EXITED_MARK",
    "side": "up",
-   "stake": 0.178,
-   "entry_price": 0.68,
-   "shares": 0.24,
-   "result": "LOSS",
-   "profit": -0.1632,
-   "payout": 0.0,
-   "order_id": "E7H2M6DG15P1",
+   "stake": 0.4407,
+   "entry_price": 0.85,
+   "shares": 0.51,
+   "result": "WIN",
+   "profit": 0.0255,
+   "payout": 0.459,
+   "order_id": "E7H568Y015P2",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.1780 \u2014 solve on run base $6.58 (1 tokens) at ladder TF 1.00%, ask 0.73, win streak 0, succession x1.000 (confidence floor: Terry 75.36% < 80%), overdue x1.00 (q 0.2258, due >=5, deep >=9), run cum_pl -3.6292 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum -3.6292; whole bank $7.37 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.4407 \u2014 solve on run base $6.59 (1 tokens) at ladder TF 1.00%, ask 0.87, win streak 0, succession x1.000, overdue x1.00 (q 0.2381, due >=5, deep >=9), run cum_pl -3.6264 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum -3.6264; whole bank $7.37 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -81,7 +72,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 12.0385,
+   "profits_available": 12.064,
    "record": {
     "w": 0,
     "l": 0,
@@ -89,11 +80,11 @@
    }
   },
   "record": {
-   "w": 48,
+   "w": 49,
    "l": 15,
-   "played": 63
+   "played": 64
   },
-  "pot": 1.1509,
+  "pot": 0.6836,
   "piggy": 6.2223,
   "protocol": "RIDET-17"
  },
@@ -121,22 +112,6 @@
    "side": "up",
    "pct": null,
    "t_et": "10:30 AM\u201310:35 AM ET"
-  },
-  {
-   "kind": "result",
-   "who": "OUR LANE",
-   "text": "UP \u2014 WIN +0.0493",
-   "side": "up",
-   "pct": null,
-   "t_et": "10:05 AM\u201310:10 AM ET"
-  },
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 60c \u00b7 $0.1098",
-   "side": "up",
-   "pct": null,
-   "t_et": "10:05 AM\u201310:10 AM ET"
   }
  ]
 }
