@@ -1,48 +1,76 @@
 {
- "built_at": "2026-12-09T14:35:38Z",
- "built_et": "9:35:38 AM ET",
+ "built_at": "2026-12-09T14:39:55Z",
+ "built_et": "9:39:55 AM ET",
  "window": {
   "start": "2026-12-09T14:35:00Z",
   "start_ep": 1796826900,
   "end_ep": 1796827200,
   "label_et": "9:35 AM\u20139:40 AM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 49693.619999999995,
+  "path": [
+   [
+    68,
+    49693.619999999995
+   ],
+   [
+    163,
+    49701.095
+   ],
+   [
+    252,
+    49922.36
+   ]
+  ],
+  "up_mid": 0.575,
+  "down_mid": 0.095
  },
  "terry": {
-  "window_et": "9:35 AM\u20139:40 AM ET",
+  "window_et": "9:40 AM\u20139:45 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 38.4,
-   "since_et": "9:35:01 AM ET"
+   "probability": null,
+   "since_et": "9:40:01 AM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.43,
-   "down": 0.58
+   "up": 0.46,
+   "down": 0.55
   },
   "last_window": null,
-  "built_et": "9:35:47 AM ET"
+  "built_et": "9:40:04 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-09T14:30:00Z",
-   "window_et": "9:30 AM\u20139:35 AM ET",
-   "status": "NO_FILL",
+  "current": {
+   "window": "2026-12-09T14:35:00Z",
+   "window_et": "9:35 AM\u20139:40 AM ET",
+   "status": "EXITED_30",
    "side": "up",
-   "stake": 0.1749,
-   "entry_price": 0.74,
-   "shares": 0.2364,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
+   "stake": 0.05,
+   "entry_price": 0.32,
+   "shares": 0.16,
+   "result": "WIN",
+   "profit": 0.1072,
+   "payout": 0.1584,
+   "order_id": "E7G9D7AG15PB",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.1749 \u2014 solve on run base $6.14 (1 tokens) at ladder TF 1.00%, ask 0.74, win streak 0, succession x1.000 (confidence floor: Terry 79.52% < 80%), overdue x1.00 (q 0.2453, due >=5, deep >=9), run cum_pl -4.0683 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum -4.0683; whole bank $6.91 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $6.14 (1 tokens) at ladder TF 1.00%, ask 0.31, win streak 0, succession x1.000, overdue x1.00 (q 0.2453, due >=5, deep >=9), run cum_pl -4.0683 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum -4.0683; whole bank $6.91 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-09T14:35:00Z",
+   "window_et": "9:35 AM\u20139:40 AM ET",
+   "status": "EXITED_30",
+   "side": "up",
+   "stake": 0.05,
+   "entry_price": 0.32,
+   "shares": 0.16,
+   "result": "WIN",
+   "profit": 0.1072,
+   "payout": 0.1584,
+   "order_id": "E7G9D7AG15PB",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $6.14 (1 tokens) at ladder TF 1.00%, ask 0.31, win streak 0, succession x1.000, overdue x1.00 (q 0.2453, due >=5, deep >=9), run cum_pl -4.0683 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum -4.0683; whole bank $6.91 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -66,7 +94,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 11.5966,
+   "profits_available": 11.7188,
    "record": {
     "w": 0,
     "l": 0,
@@ -74,11 +102,11 @@
    }
   },
   "record": {
-   "w": 40,
+   "w": 41,
    "l": 13,
-   "played": 53
+   "played": 54
   },
-  "pot": 0.6908,
+  "pot": 0.3313,
   "piggy": 6.2223,
   "protocol": "RIDET-17"
  },
@@ -86,18 +114,18 @@
   {
    "kind": "result",
    "who": "OUR LANE",
-   "text": "UP \u2014 WIN +0.0119",
+   "text": "UP \u2014 WIN +0.1072",
    "side": "up",
    "pct": null,
-   "t_et": "9:05 AM\u20139:10 AM ET"
+   "t_et": "9:35 AM\u20139:40 AM ET"
   },
   {
    "kind": "play",
    "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 66c \u00b7 $0.1089",
+   "text": "AUTO-BUY UP @ 32c \u00b7 $0.05",
    "side": "up",
    "pct": null,
-   "t_et": "9:05 AM\u20139:10 AM ET"
+   "t_et": "9:35 AM\u20139:40 AM ET"
   }
  ]
 }
