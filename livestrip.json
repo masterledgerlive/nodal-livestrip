@@ -1,39 +1,69 @@
 {
- "built_at": "2026-12-09T05:10:38Z",
- "built_et": "12:10:38 AM ET",
+ "built_at": "2026-12-09T05:13:11Z",
+ "built_et": "12:13:11 AM ET",
  "window": {
   "start": "2026-12-09T05:10:00Z",
   "start_ep": 1796793000,
   "end_ep": 1796793300,
   "label_et": "12:10 AM\u201312:15 AM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 47429.945,
+  "path": [
+   [
+    99,
+    47429.945
+   ],
+   [
+    197,
+    47480.945
+   ]
+  ],
+  "up_mid": 0.625,
+  "down_mid": 0.41
  },
  "terry": {
   "window_et": "12:10 AM\u201312:15 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 9.9,
-   "since_et": "12:10:01 AM ET"
+   "side": "down",
+   "probability": 47.9,
+   "since_et": "12:13:08 AM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "down",
+   "probability": 93.2,
+   "ask": 0.87,
+   "at": "2026-12-09T05:11:29Z",
+   "at_et": "12:11:29 AM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.16,
-   "down": 0.85
+   "up": 0.51,
+   "down": 0.5
   },
   "last_window": null,
-  "built_et": "12:10:46 AM ET"
+  "built_et": "12:13:20 AM ET"
  },
  "lane": {
-  "current": null,
+  "current": {
+   "window": "2026-12-09T05:10:00Z",
+   "window_et": "12:10 AM\u201312:15 AM ET",
+   "status": "POT_DONE",
+   "side": "down",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
   "last": {
-   "window": "2026-12-09T04:55:00Z",
-   "window_et": "11:55 PM\u201312:00 AM ET",
-   "status": "NO_PLAY",
-   "side": null,
+   "window": "2026-12-09T05:10:00Z",
+   "window_et": "12:10 AM\u201312:15 AM ET",
+   "status": "POT_DONE",
+   "side": "down",
    "stake": null,
    "entry_price": null,
    "shares": null,
@@ -83,6 +113,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 93.2% @ 87c",
+   "side": "down",
+   "pct": 93.2,
+   "t_et": "12:11:29 AM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
