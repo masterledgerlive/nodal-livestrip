@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-09T10:31:15Z",
- "built_et": "5:31:15 AM ET",
+ "built_at": "2026-12-09T10:33:15Z",
+ "built_et": "5:33:15 AM ET",
  "window": {
   "start": "2026-12-09T10:30:00Z",
   "start_ep": 1796812200,
@@ -11,23 +11,41 @@
    [
     42,
     48673.805
+   ],
+   [
+    99,
+    48667.335
+   ],
+   [
+    144,
+    48698.93
+   ],
+   [
+    184,
+    48712.5
    ]
   ],
-  "up_mid": 0.385,
-  "down_mid": 0.515
+  "up_mid": 0.895,
+  "down_mid": 0.145
  },
  "terry": {
   "window_et": "5:30 AM\u20135:35 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 49.2,
-   "since_et": "5:30:03 AM ET"
+   "side": "up",
+   "probability": 63.1,
+   "since_et": "5:32:16 AM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 75.2,
+   "ask": 0.73,
+   "at": "2026-12-09T10:32:16Z",
+   "at_et": "5:32:16 AM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.51,
-   "down": 0.5
+   "up": 0.63,
+   "down": 0.38
   },
   "last_window": {
    "window": "2026-12-09T10:25:00Z",
@@ -36,13 +54,28 @@
    "lock_pct": 94.5,
    "result_side": null
   },
-  "built_et": "5:31:18 AM ET"
+  "built_et": "5:33:18 AM ET"
  },
  "lane": {
-  "current": null,
+  "current": {
+   "window": "2026-12-09T10:30:00Z",
+   "window_et": "5:30 AM\u20135:35 AM ET",
+   "status": "POT_DONE",
+   "side": "up",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
   "last": {
-   "window": "2026-12-09T10:20:00Z",
-   "window_et": "5:20 AM\u20135:25 AM ET",
+   "window": "2026-12-09T10:30:00Z",
+   "window_et": "5:30 AM\u20135:35 AM ET",
    "status": "POT_DONE",
    "side": "up",
    "stake": null,
@@ -94,6 +127,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 75.2% @ 73c",
+   "side": "up",
+   "pct": 75.2,
+   "t_et": "5:32:16 AM ET"
+  },
   {
    "kind": "last_lock",
    "who": "TERRY",
