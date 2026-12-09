@@ -1,39 +1,65 @@
 {
- "built_at": "2026-12-09T00:30:09Z",
- "built_et": "7:30:09 PM ET",
+ "built_at": "2026-12-09T00:32:44Z",
+ "built_et": "7:32:44 PM ET",
  "window": {
   "start": "2026-12-09T00:30:00Z",
   "start_ep": 1796776200,
   "end_ep": 1796776500,
   "label_et": "7:30 PM\u20137:35 PM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 47401.41,
+  "path": [
+   [
+    79,
+    47401.41
+   ]
+  ],
+  "up_mid": 0.435,
+  "down_mid": 0.655
  },
  "terry": {
   "window_et": "7:30 PM\u20137:35 PM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 42.8,
-   "since_et": "7:30:04 PM ET"
+   "probability": 59.5,
+   "since_et": "7:32:39 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "down",
+   "probability": 77.6,
+   "ask": 0.77,
+   "at": "2026-12-09T00:32:02Z",
+   "at_et": "7:32:02 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.42,
-   "down": 0.59
+   "up": 0.61,
+   "down": 0.4
   },
   "last_window": null,
-  "built_et": "7:30:17 PM ET"
+  "built_et": "7:32:49 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-09T00:25:00Z",
-   "window_et": "7:25 PM\u20137:30 PM ET",
+  "current": {
+   "window": "2026-12-09T00:30:00Z",
+   "window_et": "7:30 PM\u20137:35 PM ET",
    "status": "POT_DONE",
-   "side": "up",
+   "side": "down",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-09T00:30:00Z",
+   "window_et": "7:30 PM\u20137:35 PM ET",
+   "status": "POT_DONE",
+   "side": "down",
    "stake": null,
    "entry_price": null,
    "shares": null,
@@ -82,5 +108,14 @@
   "piggy": 10.0931,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 77.6% @ 77c",
+   "side": "down",
+   "pct": 77.6,
+   "t_et": "7:32:02 PM ET"
+  }
+ ]
 }
