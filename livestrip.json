@@ -1,60 +1,40 @@
 {
- "built_at": "2026-12-09T22:32:29Z",
- "built_et": "5:32:29 PM ET",
+ "built_at": "2026-12-09T22:35:22Z",
+ "built_et": "5:35:22 PM ET",
  "window": {
-  "start": "2026-12-09T22:30:00Z",
-  "start_ep": 1796855400,
-  "end_ep": 1796855700,
-  "label_et": "5:30 PM\u20135:35 PM ET",
-  "ptb": 50175.205,
-  "path": [
-   [
-    86,
-    50175.205
-   ]
-  ],
-  "up_mid": 0.675,
-  "down_mid": 0.275
+  "start": "2026-12-09T22:35:00Z",
+  "start_ep": 1796855700,
+  "end_ep": 1796856000,
+  "label_et": "5:35 PM\u20135:40 PM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "5:30 PM\u20135:35 PM ET",
+  "window_et": "5:35 PM\u20135:40 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 96.0,
-   "since_et": "5:31:30 PM ET"
+   "side": "uncertain",
+   "probability": 80.0,
+   "since_et": "5:35:00 PM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 87.1,
-   "ask": 0.8,
-   "at": "2026-12-09T22:31:30Z",
-   "at_et": "5:31:30 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.92,
-   "down": 0.09
+   "up": 0.72,
+   "down": 0.29
   },
-  "last_window": null,
-  "built_et": "5:32:35 PM ET"
- },
- "lane": {
-  "current": {
+  "last_window": {
    "window": "2026-12-09T22:30:00Z",
    "window_et": "5:30 PM\u20135:35 PM ET",
-   "status": "POT_DONE",
-   "side": "up",
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": null,
-   "replay_spent": null
+   "lock_side": "up",
+   "lock_pct": 93.5,
+   "result_side": null
   },
+  "built_et": "5:35:29 PM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-09T22:30:00Z",
    "window_et": "5:30 PM\u20135:35 PM ET",
@@ -110,12 +90,12 @@
  },
  "tape": [
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL UP 87.1% @ 80c",
+   "text": "last window LOCK UP 93.5%",
    "side": "up",
-   "pct": 87.1,
-   "t_et": "5:31:30 PM ET"
+   "pct": 93.5,
+   "t_et": "5:30 PM\u20135:35 PM ET"
   }
  ]
 }
