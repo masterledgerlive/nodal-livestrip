@@ -1,44 +1,65 @@
 {
- "built_at": "2026-12-09T05:41:20Z",
- "built_et": "12:41:20 AM ET",
+ "built_at": "2026-12-09T05:47:24Z",
+ "built_et": "12:47:24 AM ET",
  "window": {
-  "start": "2026-12-09T05:40:00Z",
-  "start_ep": 1796794800,
-  "end_ep": 1796795100,
-  "label_et": "12:40 AM\u201312:45 AM ET",
-  "ptb": 47562.58,
+  "start": "2026-12-09T05:45:00Z",
+  "start_ep": 1796795100,
+  "end_ep": 1796795400,
+  "label_et": "12:45 AM\u201312:50 AM ET",
+  "ptb": 47620.375,
   "path": [
    [
-    63,
-    47562.58
+    85,
+    47620.375
    ]
   ],
-  "up_mid": 0.335,
-  "down_mid": 0.575
+  "up_mid": 0.42,
+  "down_mid": 0.385
  },
  "terry": {
-  "window_et": "12:40 AM\u201312:45 AM ET",
+  "window_et": "12:45 AM\u201312:50 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 61.9,
-   "since_et": "12:40:02 AM ET"
+   "probability": 61.6,
+   "since_et": "12:47:20 AM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 80.5,
+   "ask": 0.71,
+   "at": "2026-12-09T05:46:29Z",
+   "at_et": "12:46:29 AM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.59,
-   "down": 0.42
+   "up": 0.62,
+   "down": 0.39
   },
   "last_window": null,
-  "built_et": "12:41:29 AM ET"
+  "built_et": "12:47:32 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-09T05:35:00Z",
-   "window_et": "12:35 AM\u201312:40 AM ET",
+  "current": {
+   "window": "2026-12-09T05:45:00Z",
+   "window_et": "12:45 AM\u201312:50 AM ET",
    "status": "POT_DONE",
-   "side": "down",
+   "side": "up",
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-09T05:45:00Z",
+   "window_et": "12:45 AM\u201312:50 AM ET",
+   "status": "POT_DONE",
+   "side": "up",
    "stake": null,
    "entry_price": null,
    "shares": null,
@@ -87,5 +108,14 @@
   "piggy": 8.8823,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 80.5% @ 71c",
+   "side": "up",
+   "pct": 80.5,
+   "t_et": "12:46:29 AM ET"
+  }
+ ]
 }
