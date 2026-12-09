@@ -1,24 +1,20 @@
 {
- "built_at": "2026-12-09T03:53:20Z",
- "built_et": "10:53:20 PM ET",
+ "built_at": "2026-12-09T03:57:11Z",
+ "built_et": "10:57:11 PM ET",
  "window": {
-  "start": "2026-12-09T03:50:00Z",
-  "start_ep": 1796788200,
-  "end_ep": 1796788500,
-  "label_et": "10:50 PM\u201310:55 PM ET",
-  "ptb": 47210.39,
+  "start": "2026-12-09T03:55:00Z",
+  "start_ep": 1796788500,
+  "end_ep": 1796788800,
+  "label_et": "10:55 PM\u201311:00 PM ET",
+  "ptb": 47375.17,
   "path": [
    [
-    98,
-    47210.39
-   ],
-   [
-    183,
-    47210.33
+    121,
+    47375.17
    ]
   ],
-  "up_mid": 0.64,
-  "down_mid": 0.235
+  "up_mid": 0.975,
+  "down_mid": 0.025
  },
  "terry": {
   "window_et": "10:50 PM\u201310:55 PM ET",
@@ -48,54 +44,24 @@
   "built_et": "10:53:27 PM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-09T03:50:00Z",
-   "window_et": "10:50 PM\u201310:55 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.2986,
-   "entry_price": 0.77,
-   "shares": 0.4,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E772AZT015P7",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2986 \u2014 solve on run base $10.49 (1 tokens) at ladder TF 1.00%, ask 0.74, win streak 0, succession x1.000, overdue x1.00 (q 1.0000, due >=1, deep >=2), run cum_pl +0.2794 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum +0.2794; whole bank $10.51 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-09T03:50:00Z",
    "window_et": "10:50 PM\u201310:55 PM ET",
-   "status": "PLAYED",
+   "status": "EXITED_MARK",
    "side": "up",
    "stake": 0.2986,
    "entry_price": 0.77,
    "shares": 0.4,
-   "result": null,
-   "profit": null,
-   "payout": null,
+   "result": "WIN",
+   "profit": 0.084,
+   "payout": 0.392,
    "order_id": "E772AZT015P7",
    "call_made_et": null,
    "stake_rule": "GROWTH priced $0.2986 \u2014 solve on run base $10.49 (1 tokens) at ladder TF 1.00%, ask 0.74, win streak 0, succession x1.000, overdue x1.00 (q 1.0000, due >=1, deep >=2), run cum_pl +0.2794 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum +0.2794; whole bank $10.51 stands as reserve (not solved on)",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-09T03:50:00Z",
-   "window_et": "10:50 PM\u201310:55 PM ET",
-   "status": "PLAYED",
-   "side": "up",
-   "stake": 0.2986,
-   "entry_price": 0.77,
-   "shares": 0.4,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E772AZT015P7",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2986 \u2014 solve on run base $10.49 (1 tokens) at ladder TF 1.00%, ask 0.74, win streak 0, succession x1.000, overdue x1.00 (q 1.0000, due >=1, deep >=2), run cum_pl +0.2794 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum +0.2794; whole bank $10.51 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -116,7 +82,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 15.9443,
+   "profits_available": 16.0508,
    "record": {
     "w": 0,
     "l": 0,
@@ -124,23 +90,15 @@
    }
   },
   "record": {
-   "w": 3,
+   "w": 4,
    "l": 0,
    "played": 4
   },
-  "pot": 1.3262,
+  "pot": 1.7353,
   "piggy": 8.8823,
   "protocol": "RIDET-17"
  },
  "tape": [
-  {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY UP @ 77c \u00b7 $0.2986",
-   "side": "up",
-   "pct": null,
-   "t_et": "10:50 PM\u201310:55 PM ET"
-  },
   {
    "kind": "lock",
    "who": "TERRY",
