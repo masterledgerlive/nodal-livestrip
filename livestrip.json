@@ -1,79 +1,48 @@
 {
- "built_at": "2026-12-09T14:13:20Z",
- "built_et": "9:13:20 AM ET",
+ "built_at": "2026-12-09T14:21:07Z",
+ "built_et": "9:21:07 AM ET",
  "window": {
-  "start": "2026-12-09T14:10:00Z",
-  "start_ep": 1796825400,
-  "end_ep": 1796825700,
-  "label_et": "9:10 AM\u20139:15 AM ET",
-  "ptb": 49576.36,
-  "path": [
-   [
-    108,
-    49576.36
-   ]
-  ],
-  "up_mid": 0.265,
-  "down_mid": 0.805
+  "start": "2026-12-09T14:20:00Z",
+  "start_ep": 1796826000,
+  "end_ep": 1796826300,
+  "label_et": "9:20 AM\u20139:25 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "9:10 AM\u20139:15 AM ET",
+  "window_et": "9:20 AM\u20139:25 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 0.6,
-   "since_et": "9:11:30 AM ET"
+   "side": "uncertain",
+   "probability": 45.5,
+   "since_et": "9:20:02 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 89.8,
-   "ask": 0.83,
-   "at": "2026-12-09T14:11:30Z",
-   "at_et": "9:11:30 AM ET"
-  },
-  "lock": {
-   "side": "down",
-   "probability": 97.5,
-   "at": "2026-12-09T14:12:32Z",
-   "at_et": "9:12:32 AM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.02,
-   "down": 0.99
+   "up": 0.44,
+   "down": 0.57
   },
   "last_window": null,
-  "built_et": "9:13:31 AM ET"
+  "built_et": "9:21:13 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-09T14:10:00Z",
-   "window_et": "9:10 AM\u20139:15 AM ET",
-   "status": "NO_FILL",
-   "side": "down",
-   "stake": 1.4726,
-   "entry_price": 0.96,
-   "shares": 1.534,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $1.4726 \u2014 solve on run base $6.14 (1 tokens) at ladder TF 1.00%, ask 0.96, win streak 0, succession x1.000, overdue x1.00 (q 0.2400, due >=5, deep >=9), run cum_pl -4.0763 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum -4.0763; whole bank $6.86 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
-   "window": "2026-12-09T14:10:00Z",
-   "window_et": "9:10 AM\u20139:15 AM ET",
-   "status": "NO_FILL",
+   "window": "2026-12-09T14:15:00Z",
+   "window_et": "9:15 AM\u20139:20 AM ET",
+   "status": "EXITED_MARK",
    "side": "down",
-   "stake": 1.4726,
-   "entry_price": 0.96,
-   "shares": 1.534,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
+   "stake": 0.5522,
+   "entry_price": 0.97,
+   "shares": 0.61,
+   "result": "LOSS",
+   "profit": -0.0061,
+   "payout": 0.5856,
+   "order_id": "E7G08AF015P2",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $1.4726 \u2014 solve on run base $6.14 (1 tokens) at ladder TF 1.00%, ask 0.96, win streak 0, succession x1.000, overdue x1.00 (q 0.2400, due >=5, deep >=9), run cum_pl -4.0763 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum -4.0763; whole bank $6.86 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.5522 \u2014 solve on run base $6.14 (1 tokens) at ladder TF 1.00%, ask 0.90, win streak 0, succession x1.000, overdue x1.00 (q 0.2400, due >=5, deep >=9), run cum_pl -4.0763 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $10.21 + own booked cum -4.0763; whole bank $6.86 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -97,7 +66,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 11.5886,
+   "profits_available": 11.5825,
    "record": {
     "w": 0,
     "l": 0,
@@ -106,30 +75,14 @@
   },
   "record": {
    "w": 38,
-   "l": 12,
-   "played": 50
+   "l": 13,
+   "played": 51
   },
-  "pot": 0.6373,
+  "pot": 0.6707,
   "piggy": 6.2223,
   "protocol": "RIDET-17"
  },
  "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 97.5%",
-   "side": "down",
-   "pct": 97.5,
-   "t_et": "9:12:32 AM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 89.8% @ 83c",
-   "side": "down",
-   "pct": 89.8,
-   "t_et": "9:11:30 AM ET"
-  },
   {
    "kind": "result",
    "who": "OUR LANE",
