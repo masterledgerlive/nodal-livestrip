@@ -1,54 +1,37 @@
 {
- "built_at": "2026-12-09T13:11:52Z",
- "built_et": "8:11:52 AM ET",
+ "built_at": "2026-12-09T13:15:41Z",
+ "built_et": "8:15:41 AM ET",
  "window": {
-  "start": "2026-12-09T13:10:00Z",
-  "start_ep": 1796821800,
-  "end_ep": 1796822100,
-  "label_et": "8:10 AM\u20138:15 AM ET",
-  "ptb": 49562.94,
-  "path": [
-   [
-    41,
-    49562.94
-   ]
-  ],
-  "up_mid": 0.16,
-  "down_mid": 0.945
+  "start": "2026-12-09T13:15:00Z",
+  "start_ep": 1796822100,
+  "end_ep": 1796822400,
+  "label_et": "8:15 AM\u20138:20 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "8:05 AM\u20138:10 AM ET",
+  "window_et": "8:15 AM\u20138:20 AM ET",
   "lean": {
-   "side": "up",
-   "probability": 73.7,
-   "since_et": "8:06:29 AM ET"
+   "side": "uncertain",
+   "probability": 39.6,
+   "since_et": "8:15:00 AM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 75.6,
-   "ask": 0.73,
-   "at": "2026-12-09T13:06:29Z",
-   "at_et": "8:06:29 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.74,
-   "down": 0.27
+   "up": 0.33,
+   "down": 0.68
   },
-  "last_window": {
-   "window": "2026-12-09T13:00:00Z",
-   "window_et": "8:00 AM\u20138:05 AM ET",
-   "lock_side": "up",
-   "lock_pct": 97.0,
-   "result_side": null
-  },
-  "built_et": "8:07:33 AM ET"
+  "last_window": null,
+  "built_et": "8:15:48 AM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-09T12:55:00Z",
-   "window_et": "7:55 AM\u20138:00 AM ET",
+   "window": "2026-12-09T13:00:00Z",
+   "window_et": "8:00 AM\u20138:05 AM ET",
    "status": "NO_PLAY",
    "side": null,
    "stake": null,
@@ -100,22 +83,6 @@
   "protocol": "RIDET-17"
  },
  "tape": [
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 75.6% @ 73c",
-   "side": "up",
-   "pct": 75.6,
-   "t_et": "8:06:29 AM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 97.0%",
-   "side": "up",
-   "pct": 97.0,
-   "t_et": "8:00 AM\u20138:05 AM ET"
-  },
   {
    "kind": "result",
    "who": "OUR LANE",
