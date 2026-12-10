@@ -1,48 +1,87 @@
 {
- "built_at": "2026-12-10T16:05:19Z",
- "built_et": "11:05:19 AM ET",
+ "built_at": "2026-12-10T16:08:33Z",
+ "built_et": "11:08:33 AM ET",
  "window": {
   "start": "2026-12-10T16:05:00Z",
   "start_ep": 1796918700,
   "end_ep": 1796919000,
   "label_et": "11:05 AM\u201311:10 AM ET",
-  "ptb": null,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 47276.84,
+  "path": [
+   [
+    44,
+    47276.84
+   ],
+   [
+    113,
+    47364.869999999995
+   ],
+   [
+    181,
+    47372.08
+   ]
+  ],
+  "up_mid": 0.915,
+  "down_mid": 0.085
  },
  "terry": {
   "window_et": "11:05 AM\u201311:10 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 43.1,
-   "since_et": "11:05:01 AM ET"
+   "side": "up",
+   "probability": 98.4,
+   "since_et": "11:06:30 AM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "up",
+   "probability": 79.8,
+   "ask": 0.75,
+   "at": "2026-12-10T16:06:30Z",
+   "at_et": "11:06:30 AM ET"
+  },
+  "lock": {
+   "side": "up",
+   "probability": 94.5,
+   "at": "2026-12-10T16:08:08Z",
+   "at_et": "11:08:08 AM ET"
+  },
   "asks": {
-   "up": 0.45,
-   "down": 0.56
+   "up": null,
+   "down": 0.01
   },
   "last_window": null,
-  "built_et": "11:05:23 AM ET"
+  "built_et": "11:08:39 AM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-10T16:00:00Z",
-   "window_et": "11:00 AM\u201311:05 AM ET",
-   "status": "EXITED_30",
+  "current": {
+   "window": "2026-12-10T16:05:00Z",
+   "window_et": "11:05 AM\u201311:10 AM ET",
+   "status": "EXITED_MARK",
    "side": "up",
-   "stake": 0.1429,
-   "entry_price": 0.51,
-   "shares": 0.25,
+   "stake": 0.5035,
+   "entry_price": 0.74,
+   "shares": 0.61,
    "result": "WIN",
-   "profit": 0.0875,
-   "payout": 0.215,
-   "order_id": "E863KB4G16TP",
+   "profit": 0.0976,
+   "payout": 0.549,
+   "order_id": "E865THGG16T7",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.1429 \u2014 solve on run base $10.78 (1 tokens) at ladder TF 1.00%, ask 0.57, win streak 0, succession x1.000 (confidence floor: Terry 75.06% < 80%), overdue x1.00 (q 0.2727, due >=4, deep >=8), run cum_pl -0.2215 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -0.2215; whole bank $19.69 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.5035 \u2014 solve on run base $11.05 (1 tokens) at ladder TF 1.00%, ask 0.82, win streak 0, succession x1.000 (confidence floor: Terry 79.76% < 80%), overdue x1.00 (q 0.2500, due >=4, deep >=8), run cum_pl +0.0515 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +0.0515; whole bank $19.98 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-10T16:05:00Z",
+   "window_et": "11:05 AM\u201311:10 AM ET",
+   "status": "EXITED_MARK",
+   "side": "up",
+   "stake": 0.5035,
+   "entry_price": 0.74,
+   "shares": 0.61,
+   "result": "WIN",
+   "profit": 0.0976,
+   "payout": 0.549,
+   "order_id": "E865THGG16T7",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.5035 \u2014 solve on run base $11.05 (1 tokens) at ladder TF 1.00%, ask 0.82, win streak 0, succession x1.000 (confidence floor: Terry 79.76% < 80%), overdue x1.00 (q 0.2500, due >=4, deep >=8), run cum_pl +0.0515 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +0.0515; whole bank $19.98 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -74,15 +113,31 @@
    }
   },
   "record": {
-   "w": 9,
+   "w": 10,
    "l": 3,
-   "played": 11
+   "played": 12
   },
-  "pot": 7.1355,
+  "pot": 6.9376,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 94.5%",
+   "side": "up",
+   "pct": 94.5,
+   "t_et": "11:08:08 AM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 79.8% @ 75c",
+   "side": "up",
+   "pct": 79.8,
+   "t_et": "11:06:30 AM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
