@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-10T17:16:12Z",
- "built_et": "12:16:12 PM ET",
+ "built_at": "2026-12-10T17:18:22Z",
+ "built_et": "12:18:22 PM ET",
  "window": {
   "start": "2026-12-10T17:15:00Z",
   "start_ep": 1796922900,
@@ -15,23 +15,40 @@
    [
     57,
     47560.175
+   ],
+   [
+    101,
+    47611.56
+   ],
+   [
+    143,
+    47602.66
+   ],
+   [
+    185,
+    47656.365
    ]
   ],
-  "up_mid": 0.725,
-  "down_mid": 0.275
+  "up_mid": 0.505,
+  "down_mid": 0.495
  },
  "terry": {
   "window_et": "12:15 PM\u201312:20 PM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 92.6,
+   "probability": 97.5,
    "since_et": "12:15:02 PM ET"
   },
   "first_call": null,
-  "lock": null,
+  "lock": {
+   "side": "up",
+   "probability": 97.5,
+   "at": "2026-12-10T17:17:33Z",
+   "at_et": "12:17:33 PM ET"
+  },
   "asks": {
-   "up": 0.9,
-   "down": 0.11
+   "up": null,
+   "down": 0.01
   },
   "last_window": {
    "window": "2026-12-10T17:10:00Z",
@@ -40,7 +57,7 @@
    "lock_pct": 93.5,
    "result_side": null
   },
-  "built_et": "12:16:17 PM ET"
+  "built_et": "12:18:25 PM ET"
  },
  "lane": {
   "current": null,
@@ -81,7 +98,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 11.7232,
+   "profits_available": 11.6257,
    "record": {
     "w": 0,
     "l": 0,
@@ -98,6 +115,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 97.5%",
+   "side": "up",
+   "pct": 97.5,
+   "t_et": "12:17:33 PM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
