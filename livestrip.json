@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-10T22:21:45Z",
- "built_et": "5:21:45 PM ET",
+ "built_at": "2026-12-10T22:23:46Z",
+ "built_et": "5:23:46 PM ET",
  "window": {
   "start": "2026-12-10T22:20:00Z",
   "start_ep": 1796941200,
@@ -11,23 +11,42 @@
    [
     76,
     47367.375
+   ],
+   [
+    139,
+    47371.869999999995
+   ],
+   [
+    209,
+    47387.795
    ]
   ],
-  "up_mid": 0.585,
-  "down_mid": 0.455
+  "up_mid": 0.865,
+  "down_mid": 0.125
  },
  "terry": {
   "window_et": "5:20 PM\u20135:25 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 31.0,
-   "since_et": "5:20:03 PM ET"
+   "side": "up",
+   "probability": 99.6,
+   "since_et": "5:22:56 PM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "up",
+   "probability": 88.6,
+   "ask": 0.72,
+   "at": "2026-12-10T22:22:56Z",
+   "at_et": "5:22:56 PM ET"
+  },
+  "lock": {
+   "side": "up",
+   "probability": 94.5,
+   "at": "2026-12-10T22:23:33Z",
+   "at_et": "5:23:33 PM ET"
+  },
   "asks": {
-   "up": 0.39,
-   "down": 0.62
+   "up": null,
+   "down": 0.01
   },
   "last_window": {
    "window": "2026-12-10T22:15:00Z",
@@ -36,24 +55,39 @@
    "lock_pct": 95.0,
    "result_side": null
   },
-  "built_et": "5:21:54 PM ET"
+  "built_et": "5:23:50 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-10T22:15:00Z",
-   "window_et": "5:15 PM\u20135:20 PM ET",
+  "current": {
+   "window": "2026-12-10T22:20:00Z",
+   "window_et": "5:20 PM\u20135:25 PM ET",
    "status": "EXITED_MARK",
-   "side": "down",
-   "stake": 0.2925,
-   "entry_price": 0.9,
-   "shares": 0.34,
+   "side": "up",
+   "stake": 0.2152,
+   "entry_price": 0.92,
+   "shares": 0.24,
    "result": "WIN",
-   "profit": 0.0204,
-   "payout": 0.3264,
-   "order_id": "E8BFT6BG76TP",
+   "profit": 0.0,
+   "payout": 0.2208,
+   "order_id": "E8BJ5G8G16TC",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2925 \u2014 solve on run base $14.92 (2 tokens) at ladder TF 1.00%, ask 0.86, win streak 0, succession x1.000 (confidence floor: Terry 76.69% < 80%), overdue x1.00 (q 0.1389, due >=8, deep >=15), run cum_pl +3.9933 \u00b7 AB entry cap $0.2925 at ask 0.86 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +3.9213; whole bank $21.87 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.2152 \u2014 solve on run base $14.94 (2 tokens) at ladder TF 1.00%, ask 0.88, win streak 0, succession x1.000, overdue x1.00 (q 0.1351, due >=8, deep >=15), run cum_pl +4.0137 \u00b7 AB entry cap $0.2152 at ask 0.88 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +3.9417; whole bank $21.89 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-10T22:20:00Z",
+   "window_et": "5:20 PM\u20135:25 PM ET",
+   "status": "EXITED_MARK",
+   "side": "up",
+   "stake": 0.2152,
+   "entry_price": 0.92,
+   "shares": 0.24,
+   "result": "WIN",
+   "profit": 0.0,
+   "payout": 0.2208,
+   "order_id": "E8BJ5G8G16TC",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.2152 \u2014 solve on run base $14.94 (2 tokens) at ladder TF 1.00%, ask 0.88, win streak 0, succession x1.000, overdue x1.00 (q 0.1351, due >=8, deep >=15), run cum_pl +4.0137 \u00b7 AB entry cap $0.2152 at ask 0.88 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +3.9417; whole bank $21.89 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -85,15 +119,31 @@
    }
   },
   "record": {
-   "w": 32,
+   "w": 33,
    "l": 5,
-   "played": 37
+   "played": 38
   },
   "pot": 4.5008,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 94.5%",
+   "side": "up",
+   "pct": 94.5,
+   "t_et": "5:23:33 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 88.6% @ 72c",
+   "side": "up",
+   "pct": 88.6,
+   "t_et": "5:22:56 PM ET"
+  },
   {
    "kind": "last_lock",
    "who": "TERRY",
