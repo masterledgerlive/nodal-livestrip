@@ -1,94 +1,90 @@
 {
- "built_at": "2026-12-10T15:04:57Z",
- "built_et": "10:04:57 AM ET",
+ "built_at": "2026-12-10T15:08:33Z",
+ "built_et": "10:08:33 AM ET",
  "window": {
-  "start": "2026-12-10T15:00:00Z",
-  "start_ep": 1796914800,
-  "end_ep": 1796915100,
-  "label_et": "10:00 AM\u201310:05 AM ET",
-  "ptb": 47935.19,
+  "start": "2026-12-10T15:05:00Z",
+  "start_ep": 1796915100,
+  "end_ep": 1796915400,
+  "label_et": "10:05 AM\u201310:10 AM ET",
+  "ptb": 47584.244999999995,
   "path": [
    [
-    76,
-    47935.19
+    50,
+    47584.244999999995
    ],
    [
-    163,
-    47559.729999999996
+    127,
+    47466.06
    ],
    [
-    245,
-    47482.744999999995
+    203,
+    47403.25
    ]
   ],
-  "up_mid": 0.405,
-  "down_mid": 0.595
+  "up_mid": 0.13,
+  "down_mid": 0.895
  },
  "terry": {
   "window_et": "10:05 AM\u201310:10 AM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": null,
-   "since_et": "10:05:01 AM ET"
+   "side": "down",
+   "probability": 2.2,
+   "since_et": "10:06:31 AM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "down",
+   "probability": 75.6,
+   "ask": 0.72,
+   "at": "2026-12-10T15:06:31Z",
+   "at_et": "10:06:31 AM ET"
+  },
+  "lock": {
+   "side": "down",
+   "probability": 95.5,
+   "at": "2026-12-10T15:08:32Z",
+   "at_et": "10:08:32 AM ET"
+  },
   "asks": {
-   "up": 0.61,
-   "down": 0.4
+   "up": 0.03,
+   "down": 0.98
   },
   "last_window": null,
-  "built_et": "10:05:02 AM ET"
+  "built_et": "10:08:40 AM ET"
  },
  "lane": {
   "current": {
-   "window": "2026-12-10T15:00:00Z",
-   "window_et": "10:00 AM\u201310:05 AM ET",
-   "status": "PENDING_FILL",
+   "window": "2026-12-10T15:05:00Z",
+   "window_et": "10:05 AM\u201310:10 AM ET",
+   "status": "EXITED_MARK",
    "side": "down",
-   "stake": 2.6956,
-   "entry_price": 0.99,
-   "shares": 2.7228,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E858HSG056TK",
+   "stake": 0.3235,
+   "entry_price": 0.7,
+   "shares": 0.43,
+   "result": "WIN",
+   "profit": 0.0903,
+   "payout": 0.3913,
+   "order_id": "E85ACFXG16TC",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $2.6956 \u2014 solve on run base $10.78 (1 tokens) at ladder TF 1.00%, ask 0.99, win streak 0, succession x1.000, overdue x1.00 (q 1.0000, due >=1, deep >=2), run cum_pl -0.2176 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -0.2176; whole bank $19.59 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.3235 \u2014 solve on run base $10.78 (1 tokens) at ladder TF 1.00%, ask 0.75, win streak 0, succession x1.000 (confidence floor: Terry 75.62% < 80%), overdue x1.00 (q 1.0000, due >=1, deep >=2), run cum_pl -0.2176 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -0.2176; whole bank $19.59 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "last": {
-   "window": "2026-12-10T15:00:00Z",
-   "window_et": "10:00 AM\u201310:05 AM ET",
-   "status": "PENDING_FILL",
+   "window": "2026-12-10T15:05:00Z",
+   "window_et": "10:05 AM\u201310:10 AM ET",
+   "status": "EXITED_MARK",
    "side": "down",
-   "stake": 2.6956,
-   "entry_price": 0.99,
-   "shares": 2.7228,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E858HSG056TK",
+   "stake": 0.3235,
+   "entry_price": 0.7,
+   "shares": 0.43,
+   "result": "WIN",
+   "profit": 0.0903,
+   "payout": 0.3913,
+   "order_id": "E85ACFXG16TC",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $2.6956 \u2014 solve on run base $10.78 (1 tokens) at ladder TF 1.00%, ask 0.99, win streak 0, succession x1.000, overdue x1.00 (q 1.0000, due >=1, deep >=2), run cum_pl -0.2176 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -0.2176; whole bank $19.59 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.3235 \u2014 solve on run base $10.78 (1 tokens) at ladder TF 1.00%, ask 0.75, win streak 0, succession x1.000 (confidence floor: Terry 75.62% < 80%), overdue x1.00 (q 1.0000, due >=1, deep >=2), run cum_pl -0.2176 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -0.2176; whole bank $19.59 stands as reserve (not solved on)",
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-10T15:00:00Z",
-   "window_et": "10:00 AM\u201310:05 AM ET",
-   "status": "PENDING_FILL",
-   "side": "down",
-   "stake": 2.6956,
-   "entry_price": 0.99,
-   "shares": 2.7228,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "E858HSG056TK",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $2.6956 \u2014 solve on run base $10.78 (1 tokens) at ladder TF 1.00%, ask 0.99, win streak 0, succession x1.000, overdue x1.00 (q 1.0000, due >=1, deep >=2), run cum_pl -0.2176 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum -0.2176; whole bank $19.59 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -117,22 +113,30 @@
    }
   },
   "record": {
-   "w": 0,
+   "w": 1,
    "l": 1,
-   "played": 0
+   "played": 1
   },
-  "pot": 5.891,
-  "piggy": 11.0,
+  "pot": 7.3591,
+  "piggy": 11.0903,
   "protocol": "RIDET-17"
  },
  "tape": [
   {
-   "kind": "play",
-   "who": "OUR LANE",
-   "text": "AUTO-BUY DOWN \u2014 fill pending \u00b7 $2.6956 @ 99c",
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 95.5%",
    "side": "down",
-   "pct": null,
-   "t_et": "10:00 AM\u201310:05 AM ET"
+   "pct": 95.5,
+   "t_et": "10:08:32 AM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 75.6% @ 72c",
+   "side": "down",
+   "pct": 75.6,
+   "t_et": "10:06:31 AM ET"
   },
   {
    "kind": "result",
