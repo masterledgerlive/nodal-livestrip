@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-10T18:30:40Z",
- "built_et": "1:30:40 PM ET",
+ "built_at": "2026-12-10T18:32:54Z",
+ "built_et": "1:32:54 PM ET",
  "window": {
   "start": "2026-12-10T18:30:00Z",
   "start_ep": 1796927400,
@@ -11,23 +11,33 @@
    [
     44,
     47447.045
+   ],
+   [
+    113,
+    47426.18
    ]
   ],
-  "up_mid": 0.315,
-  "down_mid": 0.725
+  "up_mid": 0.175,
+  "down_mid": 0.825
  },
  "terry": {
   "window_et": "1:30 PM\u20131:35 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 14.1,
-   "since_et": "1:30:01 PM ET"
+   "side": "down",
+   "probability": 32.3,
+   "since_et": "1:31:29 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "down",
+   "probability": 90.1,
+   "ask": 0.84,
+   "at": "2026-12-10T18:31:29Z",
+   "at_et": "1:31:29 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.25,
-   "down": 0.76
+   "up": 0.35,
+   "down": 0.67
   },
   "last_window": {
    "window": "2026-12-10T18:25:00Z",
@@ -36,16 +46,31 @@
    "lock_pct": 98.5,
    "result_side": null
   },
-  "built_et": "1:30:45 PM ET"
+  "built_et": "1:32:59 PM ET"
  },
  "lane": {
-  "current": null,
+  "current": {
+   "window": "2026-12-10T18:30:00Z",
+   "window_et": "1:30 PM\u20131:35 PM ET",
+   "status": "NO_FILL",
+   "side": "down",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
   "last": {
-   "window": "2026-12-10T18:15:00Z",
-   "window_et": "1:15 PM\u20131:20 PM ET",
-   "status": "NO_PLAY",
-   "side": null,
-   "stake": null,
+   "window": "2026-12-10T18:30:00Z",
+   "window_et": "1:30 PM\u20131:35 PM ET",
+   "status": "NO_FILL",
+   "side": "down",
+   "stake": 0.35,
    "entry_price": null,
    "shares": null,
    "result": null,
@@ -94,6 +119,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 90.1% @ 84c",
+   "side": "down",
+   "pct": 90.1,
+   "t_et": "1:31:29 PM ET"
+  },
   {
    "kind": "last_lock",
    "who": "TERRY",
