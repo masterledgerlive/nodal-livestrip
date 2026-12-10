@@ -1,24 +1,15 @@
 {
- "built_at": "2026-12-10T19:31:41Z",
- "built_et": "2:31:41 PM ET",
+ "built_at": "2026-12-10T19:35:17Z",
+ "built_et": "2:35:17 PM ET",
  "window": {
-  "start": "2026-12-10T19:30:00Z",
-  "start_ep": 1796931000,
-  "end_ep": 1796931300,
-  "label_et": "2:30 PM\u20132:35 PM ET",
-  "ptb": 47401.2,
-  "path": [
-   [
-    37,
-    47401.2
-   ],
-   [
-    109,
-    47428.244999999995
-   ]
-  ],
-  "up_mid": 0.33,
-  "down_mid": 0.61
+  "start": "2026-12-10T19:35:00Z",
+  "start_ep": 1796931300,
+  "end_ep": 1796931600,
+  "label_et": "2:35 PM\u20132:40 PM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
   "window_et": "2:30 PM\u20132:35 PM ET",
@@ -39,19 +30,19 @@
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-10T19:25:00Z",
-   "window_et": "2:25 PM\u20132:30 PM ET",
-   "status": "EXITED_MARK",
-   "side": "up",
-   "stake": 0.2926,
-   "entry_price": 0.9,
-   "shares": 0.34,
-   "result": "WIN",
-   "profit": 0.0,
-   "payout": 0.306,
-   "order_id": "E891CPS016T7",
+   "window": "2026-12-10T19:30:00Z",
+   "window_et": "2:30 PM\u20132:35 PM ET",
+   "status": "PLAYED",
+   "side": "down",
+   "stake": 0.1617,
+   "entry_price": 0.62,
+   "shares": 0.31,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": "E8947STG16TR",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2926 \u2014 solve on run base $14.93 (2 tokens) at ladder TF 1.00%, ask 0.86, win streak 1, succession x1.250, overdue x1.00 (q 0.1818, due >=6, deep >=11), run cum_pl +3.9268 \u00b7 AB entry cap $0.2926 at ask 0.86 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +3.9268; whole bank $21.52 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.1617 \u2014 solve on run base $14.93 (2 tokens) at ladder TF 1.00%, ask 0.52, win streak 1, succession x1.000 (confidence floor: Terry 75.76% < 80%), overdue x1.00 (q 0.1667, due >=6, deep >=12), run cum_pl +3.9268 \u00b7 AB entry cap $3.4391 at ask 0.52 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +3.9268; whole bank $21.52 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -85,13 +76,21 @@
   "record": {
    "w": 10,
    "l": 2,
-   "played": 12
+   "played": 13
   },
-  "pot": 7.1614,
+  "pot": 6.9997,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "play",
+   "who": "OUR LANE",
+   "text": "AUTO-BUY DOWN @ 62c \u00b7 $0.1617",
+   "side": "down",
+   "pct": null,
+   "t_et": "2:30 PM\u20132:35 PM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
