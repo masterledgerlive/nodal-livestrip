@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-10T17:41:32Z",
- "built_et": "12:41:32 PM ET",
+ "built_at": "2026-12-10T17:44:28Z",
+ "built_et": "12:44:28 PM ET",
  "window": {
   "start": "2026-12-10T17:40:00Z",
   "start_ep": 1796924400,
@@ -11,43 +11,87 @@
    [
     46,
     47557.06
+   ],
+   [
+    109,
+    47517.78
+   ],
+   [
+    168,
+    47512.195
+   ],
+   [
+    256,
+    47615.835
    ]
   ],
-  "up_mid": 0.775,
-  "down_mid": 0.185
+  "up_mid": 0.575,
+  "down_mid": 0.425
  },
  "terry": {
   "window_et": "12:40 PM\u201312:45 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 57.8,
-   "since_et": "12:40:01 PM ET"
+   "side": "up",
+   "probability": 99.3,
+   "since_et": "12:41:51 PM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "up",
+   "probability": 77.5,
+   "ask": 0.63,
+   "at": "2026-12-10T17:41:51Z",
+   "at_et": "12:41:51 PM ET"
+  },
+  "lock": {
+   "side": "up",
+   "probability": 94.5,
+   "at": "2026-12-10T17:43:14Z",
+   "at_et": "12:43:14 PM ET"
+  },
   "asks": {
-   "up": 0.56,
-   "down": 0.45
+   "up": null,
+   "down": 0.01
   },
-  "last_window": null,
-  "built_et": "12:41:38 PM ET"
+  "last_window": {
+   "window": "2026-12-10T17:35:00Z",
+   "window_et": "12:35 PM\u201312:40 PM ET",
+   "lock_side": "down",
+   "lock_pct": 95.5,
+   "result_side": null
+  },
+  "built_et": "12:44:35 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-10T17:25:00Z",
-   "window_et": "12:25 PM\u201312:30 PM ET",
-   "status": "NO_PLAY",
-   "side": null,
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
+  "current": {
+   "window": "2026-12-10T17:40:00Z",
+   "window_et": "12:40 PM\u201312:45 PM ET",
+   "status": "EXITED_MARK",
+   "side": "up",
+   "stake": 0.2016,
+   "entry_price": 0.68,
+   "shares": 0.32,
+   "result": "WIN",
+   "profit": 0.0704,
+   "payout": 0.288,
+   "order_id": "E87HE02G16T5",
    "call_made_et": null,
-   "stake_rule": null,
+   "stake_rule": "GROWTH priced $0.2016 \u2014 solve on run base $11.34 (1 tokens) at ladder TF 1.00%, ask 0.64, win streak 0, succession x1.000 (confidence floor: Terry 77.50% < 80%), overdue x1.00 (q 0.2308, due >=5, deep >=9), run cum_pl +0.3391 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +0.3391; whole bank $20.49 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-10T17:40:00Z",
+   "window_et": "12:40 PM\u201312:45 PM ET",
+   "status": "EXITED_MARK",
+   "side": "up",
+   "stake": 0.2016,
+   "entry_price": 0.68,
+   "shares": 0.32,
+   "result": "WIN",
+   "profit": 0.0704,
+   "payout": 0.288,
+   "order_id": "E87HE02G16T5",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.2016 \u2014 solve on run base $11.34 (1 tokens) at ladder TF 1.00%, ask 0.64, win streak 0, succession x1.000 (confidence floor: Terry 77.50% < 80%), overdue x1.00 (q 0.2308, due >=5, deep >=9), run cum_pl +0.3391 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +0.3391; whole bank $20.49 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -71,7 +115,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 11.0987,
+   "profits_available": 11.1871,
    "record": {
     "w": 0,
     "l": 0,
@@ -79,15 +123,39 @@
    }
   },
   "record": {
-   "w": 20,
+   "w": 21,
    "l": 6,
-   "played": 25
+   "played": 26
   },
-  "pot": 6.5452,
+  "pot": 5.3836,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 94.5%",
+   "side": "up",
+   "pct": 94.5,
+   "t_et": "12:43:14 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 77.5% @ 63c",
+   "side": "up",
+   "pct": 77.5,
+   "t_et": "12:41:51 PM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK DOWN 95.5%",
+   "side": "down",
+   "pct": 95.5,
+   "t_et": "12:35 PM\u201312:40 PM ET"
+  },
   {
    "kind": "result",
    "who": "OUR LANE",
