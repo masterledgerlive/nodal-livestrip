@@ -1,87 +1,78 @@
 {
- "built_at": "2026-12-10T20:09:07Z",
- "built_et": "3:09:07 PM ET",
+ "built_at": "2026-12-10T20:12:06Z",
+ "built_et": "3:12:06 PM ET",
  "window": {
-  "start": "2026-12-10T20:05:00Z",
-  "start_ep": 1796933100,
-  "end_ep": 1796933400,
-  "label_et": "3:05 PM\u20133:10 PM ET",
-  "ptb": 47589.92,
+  "start": "2026-12-10T20:10:00Z",
+  "start_ep": 1796933400,
+  "end_ep": 1796933700,
+  "label_et": "3:10 PM\u20133:15 PM ET",
+  "ptb": 47570.93,
   "path": [
    [
-    78,
-    47589.92
+    46,
+    47570.93
    ],
    [
-    163,
-    47594.795
-   ],
-   [
-    234,
-    47577.2
+    125,
+    47513.979999999996
    ]
   ],
-  "up_mid": 0.975,
-  "down_mid": 0.015
+  "up_mid": 0.175,
+  "down_mid": 0.905
  },
  "terry": {
-  "window_et": "3:05 PM\u20133:10 PM ET",
+  "window_et": "3:10 PM\u20133:15 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 98.9,
-   "since_et": "3:06:29 PM ET"
+   "side": "down",
+   "probability": 4.6,
+   "since_et": "3:11:29 PM ET"
   },
   "first_call": {
-   "side": "up",
-   "probability": 90.5,
-   "ask": 0.86,
-   "at": "2026-12-10T20:06:29Z",
-   "at_et": "3:06:29 PM ET"
+   "side": "down",
+   "probability": 82.2,
+   "ask": 0.79,
+   "at": "2026-12-10T20:11:29Z",
+   "at_et": "3:11:29 PM ET"
   },
-  "lock": {
-   "side": "up",
-   "probability": 94.5,
-   "at": "2026-12-10T20:07:35Z",
-   "at_et": "3:07:35 PM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": null,
-   "down": 0.01
+   "up": 0.08,
+   "down": 0.93
   },
   "last_window": null,
-  "built_et": "3:09:13 PM ET"
+  "built_et": "3:12:14 PM ET"
  },
  "lane": {
   "current": {
-   "window": "2026-12-10T20:05:00Z",
-   "window_et": "3:05 PM\u20133:10 PM ET",
-   "status": "EXITED_MARK",
-   "side": "up",
-   "stake": 0.5727,
-   "entry_price": 0.87,
-   "shares": 0.7,
-   "result": "WIN",
-   "profit": 0.021,
-   "payout": 0.63,
-   "order_id": "E89KMTP016TK",
+   "window": "2026-12-10T20:10:00Z",
+   "window_et": "3:10 PM\u20133:15 PM ET",
+   "status": "NO_FILL",
+   "side": "down",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.5727 \u2014 solve on run base $17.68 (2 tokens) at ladder TF 1.00%, ask 0.82, win streak 2, succession x1.562, overdue x1.00 (q 0.1250, due >=8, deep >=16), run cum_pl +6.6764 \u00b7 AB entry cap $0.5727 at ask 0.82 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +6.6764; whole bank $24.33 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
   "last": {
-   "window": "2026-12-10T20:05:00Z",
-   "window_et": "3:05 PM\u20133:10 PM ET",
-   "status": "EXITED_MARK",
-   "side": "up",
-   "stake": 0.5727,
-   "entry_price": 0.87,
-   "shares": 0.7,
-   "result": "WIN",
-   "profit": 0.021,
-   "payout": 0.63,
-   "order_id": "E89KMTP016TK",
+   "window": "2026-12-10T20:10:00Z",
+   "window_et": "3:10 PM\u20133:15 PM ET",
+   "status": "NO_FILL",
+   "side": "down",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.5727 \u2014 solve on run base $17.68 (2 tokens) at ladder TF 1.00%, ask 0.82, win streak 2, succession x1.562, overdue x1.00 (q 0.1250, due >=8, deep >=16), run cum_pl +6.6764 \u00b7 AB entry cap $0.5727 at ask 0.82 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +6.6764; whole bank $24.33 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
   "position": null,
@@ -123,20 +114,12 @@
  },
  "tape": [
   {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK UP 94.5%",
-   "side": "up",
-   "pct": 94.5,
-   "t_et": "3:07:35 PM ET"
-  },
-  {
    "kind": "first_call",
    "who": "TERRY",
-   "text": "FIRST CALL UP 90.5% @ 86c",
-   "side": "up",
-   "pct": 90.5,
-   "t_et": "3:06:29 PM ET"
+   "text": "FIRST CALL DOWN 82.2% @ 79c",
+   "side": "down",
+   "pct": 82.2,
+   "t_et": "3:11:29 PM ET"
   }
  ]
 }
