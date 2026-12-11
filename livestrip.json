@@ -1,48 +1,87 @@
 {
- "built_at": "2026-12-11T03:50:55Z",
- "built_et": "10:50:55 PM ET",
+ "built_at": "2026-12-11T03:52:46Z",
+ "built_et": "10:52:46 PM ET",
  "window": {
   "start": "2026-12-11T03:50:00Z",
   "start_ep": 1796961000,
   "end_ep": 1796961300,
   "label_et": "10:50 PM\u201310:55 PM ET",
-  "ptb": 46528.525,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "ptb": 46529.33500000001,
+  "path": [
+   [
+    66,
+    46529.33500000001
+   ],
+   [
+    109,
+    46514.715
+   ],
+   [
+    172,
+    46500.115000000005
+   ]
+  ],
+  "up_mid": 0.045,
+  "down_mid": 0.955
  },
  "terry": {
   "window_et": "10:50 PM\u201310:55 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 18.7,
-   "since_et": "10:50:03 PM ET"
+   "side": "down",
+   "probability": 2.2,
+   "since_et": "10:51:30 PM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "down",
+   "probability": 87.9,
+   "ask": 0.81,
+   "at": "2026-12-11T03:51:30Z",
+   "at_et": "10:51:30 PM ET"
+  },
+  "lock": {
+   "side": "down",
+   "probability": 93.5,
+   "at": "2026-12-11T03:52:34Z",
+   "at_et": "10:52:34 PM ET"
+  },
   "asks": {
-   "up": 0.22,
-   "down": 0.79
+   "up": 0.04,
+   "down": 0.97
   },
   "last_window": null,
-  "built_et": "10:50:59 PM ET"
+  "built_et": "10:52:52 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-11T03:45:00Z",
-   "window_et": "10:45 PM\u201310:50 PM ET",
+  "current": {
+   "window": "2026-12-11T03:50:00Z",
+   "window_et": "10:50 PM\u201310:55 PM ET",
    "status": "EXITED_MARK",
    "side": "down",
-   "stake": 0.2168,
-   "entry_price": 0.83,
-   "shares": 0.25,
+   "stake": 0.2894,
+   "entry_price": 0.88,
+   "shares": 0.34,
    "result": "WIN",
-   "profit": 0.0325,
-   "payout": 0.24,
-   "order_id": "E8G6HHCG36MW",
+   "profit": 0.0238,
+   "payout": 0.323,
+   "order_id": "E8G8FZ3G36T5",
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.2168 \u2014 solve on run base $12.83 (2 tokens) at ladder TF 1.00%, ask 0.87, win streak 0, succession x1.000, overdue x1.00 (q 0.1081, due >=10, deep >=19), run cum_pl +2.0041 \u00b7 AB entry cap $0.2168 at ask 0.87 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +1.8259; whole bank $19.23 stands as reserve (not solved on)",
+   "stake_rule": "GROWTH priced $0.2894 \u2014 solve on run base $12.86 (2 tokens) at ladder TF 1.00%, ask 0.85, win streak 0, succession x1.000, overdue x1.00 (q 0.1067, due >=10, deep >=19), run cum_pl +2.0366 \u00b7 AB entry cap $0.2894 at ask 0.85 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +1.8607; whole bank $19.03 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-11T03:50:00Z",
+   "window_et": "10:50 PM\u201310:55 PM ET",
+   "status": "EXITED_MARK",
+   "side": "down",
+   "stake": 0.2894,
+   "entry_price": 0.88,
+   "shares": 0.34,
+   "result": "WIN",
+   "profit": 0.0238,
+   "payout": 0.323,
+   "order_id": "E8G8FZ3G36T5",
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.2894 \u2014 solve on run base $12.86 (2 tokens) at ladder TF 1.00%, ask 0.85, win streak 0, succession x1.000, overdue x1.00 (q 0.1067, due >=10, deep >=19), run cum_pl +2.0366 \u00b7 AB entry cap $0.2894 at ask 0.85 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $11.00 + own booked cum +1.8607; whole bank $19.03 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -74,13 +113,30 @@
    }
   },
   "record": {
-   "w": 67,
+   "w": 68,
    "l": 8,
-   "played": 75
+   "played": 76
   },
-  "pot": 1.515,
+  "pot": 0.5388,
   "piggy": 11.7972,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK DOWN 93.5%",
+   "side": "down",
+   "pct": 93.5,
+   "t_et": "10:52:34 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL DOWN 87.9% @ 81c",
+   "side": "down",
+   "pct": 87.9,
+   "t_et": "10:51:30 PM ET"
+  }
+ ]
 }
