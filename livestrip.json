@@ -1,55 +1,40 @@
 {
- "built_at": "2026-12-12T06:17:09Z",
- "built_et": "1:17:09 AM ET",
+ "built_at": "2026-12-12T06:20:22Z",
+ "built_et": "1:20:22 AM ET",
  "window": {
-  "start": "2026-12-12T06:15:00Z",
-  "start_ep": 1797056100,
-  "end_ep": 1797056400,
-  "label_et": "1:15 AM\u20131:20 AM ET",
-  "ptb": 47496.065,
+  "start": "2026-12-12T06:20:00Z",
+  "start_ep": 1797056400,
+  "end_ep": 1797056700,
+  "label_et": "1:20 AM\u20131:25 AM ET",
+  "ptb": null,
   "path": [],
   "up_mid": null,
   "down_mid": null
  },
  "terry": {
-  "window_et": "1:15 AM\u20131:20 AM ET",
+  "window_et": "1:20 AM\u20131:25 AM ET",
   "lean": {
-   "side": "up",
-   "probability": 95.4,
-   "since_et": "1:16:30 AM ET"
+   "side": "uncertain",
+   "probability": 38.0,
+   "since_et": "1:20:02 AM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 87.6,
-   "ask": 0.74,
-   "at": "2026-12-12T06:16:30Z",
-   "at_et": "1:16:30 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.91,
-   "down": 0.1
+   "up": 0.38,
+   "down": 0.63
   },
-  "last_window": null,
-  "built_et": "1:17:12 AM ET"
- },
- "lane": {
-  "current": {
+  "last_window": {
    "window": "2026-12-12T06:15:00Z",
    "window_et": "1:15 AM\u20131:20 AM ET",
-   "status": "NO_FILL",
-   "side": "up",
-   "stake": 0.35,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": null,
-   "replay_spent": null
+   "lock_side": "up",
+   "lock_pct": 94.0,
+   "result_side": null
   },
+  "built_et": "1:20:32 AM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-12T06:15:00Z",
    "window_et": "1:15 AM\u20131:20 AM ET",
@@ -105,12 +90,12 @@
  },
  "tape": [
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL UP 87.6% @ 74c",
+   "text": "last window LOCK UP 94.0%",
    "side": "up",
-   "pct": 87.6,
-   "t_et": "1:16:30 AM ET"
+   "pct": 94.0,
+   "t_et": "1:15 AM\u20131:20 AM ET"
   }
  ]
 }
