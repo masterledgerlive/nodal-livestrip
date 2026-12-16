@@ -1,15 +1,24 @@
 {
- "built_at": "2026-12-16T09:02:42Z",
- "built_et": "4:02:42 AM ET",
+ "built_at": "2026-12-16T09:09:57Z",
+ "built_et": "4:09:57 AM ET",
  "window": {
-  "start": "2026-12-16T09:00:00Z",
-  "start_ep": 1797411600,
-  "end_ep": 1797411900,
-  "label_et": "4:00 AM\u20134:05 AM ET",
-  "ptb": 44208.31,
-  "path": [],
-  "up_mid": null,
-  "down_mid": null
+  "start": "2026-12-16T09:05:00Z",
+  "start_ep": 1797411900,
+  "end_ep": 1797412200,
+  "label_et": "4:05 AM\u20134:10 AM ET",
+  "ptb": 44019.405,
+  "path": [
+   [
+    108,
+    44019.405
+   ],
+   [
+    208,
+    44057.37
+   ]
+  ],
+  "up_mid": 0.0315,
+  "down_mid": 0.9845
  },
  "terry": {
   "window_et": "4:00 AM\u20134:05 AM ET",
@@ -41,53 +50,38 @@
  },
  "lane": {
   "current": {
-   "window": "2026-12-16T09:00:00Z",
-   "window_et": "4:00 AM\u20134:05 AM ET",
-   "status": "PLAYED",
+   "window": "2026-12-16T09:05:00Z",
+   "window_et": "4:05 AM\u20134:10 AM ET",
+   "status": "NO_FILL",
    "side": "down",
-   "stake": 0.05,
-   "entry_price": 0.45,
-   "shares": 0.09,
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
-   "order_id": "EBVPHAE016T7",
+   "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $3.95 (1 tokens) at ladder TF 1.00%, ask 0.53, win streak 2, succession x1.000 (confidence floor: Terry 76.00% < 80%), overdue x1.00 (q 0.2353, due >=5, deep >=9), run cum_pl -3.0539 \u00b7 AB entry cap $0.8717 at ask 0.53 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.0539; whole bank $4.02 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
   "last": {
-   "window": "2026-12-16T09:00:00Z",
-   "window_et": "4:00 AM\u20134:05 AM ET",
-   "status": "PLAYED",
+   "window": "2026-12-16T09:05:00Z",
+   "window_et": "4:05 AM\u20134:10 AM ET",
+   "status": "NO_FILL",
    "side": "down",
-   "stake": 0.05,
-   "entry_price": 0.45,
-   "shares": 0.09,
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
-   "order_id": "EBVPHAE016T7",
+   "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $3.95 (1 tokens) at ladder TF 1.00%, ask 0.53, win streak 2, succession x1.000 (confidence floor: Terry 76.00% < 80%), overdue x1.00 (q 0.2353, due >=5, deep >=9), run cum_pl -3.0539 \u00b7 AB entry cap $0.8717 at ask 0.53 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.0539; whole bank $4.02 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
-  "position": {
-   "window": "2026-12-16T09:00:00Z",
-   "window_et": "4:00 AM\u20134:05 AM ET",
-   "status": "PLAYED",
-   "side": "down",
-   "stake": 0.05,
-   "entry_price": 0.45,
-   "shares": 0.09,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": "EBVPHAE016T7",
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0500 \u2014 solve on run base $3.95 (1 tokens) at ladder TF 1.00%, ask 0.53, win streak 2, succession x1.000 (confidence floor: Terry 76.00% < 80%), overdue x1.00 (q 0.2353, due >=5, deep >=9), run cum_pl -3.0539 \u00b7 AB entry cap $0.8717 at ask 0.53 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.0539; whole bank $4.02 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "position": null,
   "early": {
    "current": null,
    "last": {
@@ -108,7 +102,7 @@
    },
    "position": null,
    "armed": true,
-   "profits_available": 5.2453,
+   "profits_available": 5.3299,
    "record": {
     "w": 0,
     "l": 0,
@@ -116,15 +110,23 @@
    }
   },
   "record": {
-   "w": 26,
+   "w": 27,
    "l": 8,
    "played": 35
   },
-  "pot": 1.6502,
+  "pot": 1.7488,
   "piggy": 2.3334,
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "result",
+   "who": "OUR LANE",
+   "text": "DOWN \u2014 WIN +0.0486",
+   "side": "down",
+   "pct": null,
+   "t_et": "4:00 AM\u20134:05 AM ET"
+  },
   {
    "kind": "play",
    "who": "OUR LANE",
