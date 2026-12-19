@@ -1,61 +1,42 @@
 {
- "built_at": "2026-12-19T17:14:02Z",
- "built_et": "12:14:02 PM ET",
+ "built_at": "2026-12-19T17:16:45Z",
+ "built_et": "12:16:45 PM ET",
  "window": {
-  "start": "2026-12-19T17:10:00Z",
-  "start_ep": 1797700200,
-  "end_ep": 1797700500,
-  "label_et": "12:10 PM\u201312:15 PM ET",
-  "ptb": 46955.2,
+  "start": "2026-12-19T17:15:00Z",
+  "start_ep": 1797700500,
+  "end_ep": 1797700800,
+  "label_et": "12:15 PM\u201312:20 PM ET",
+  "ptb": 47017.6,
   "path": [
    [
-    33,
-    46955.2
-   ],
-   [
-    119,
-    46952.7
-   ],
-   [
-    181,
-    46985.9
+    55,
+    47017.6
    ]
   ],
-  "up_mid": 0.375,
-  "down_mid": 0.525
+  "up_mid": 0.815,
+  "down_mid": 0.175
  },
  "terry": {
-  "window_et": "12:10 PM\u201312:15 PM ET",
+  "window_et": "12:15 PM\u201312:20 PM ET",
   "lean": {
    "side": "uncertain",
    "probability": null,
-   "since_et": "12:10:02 PM ET"
+   "since_et": "12:15:04 PM ET"
   },
   "first_call": null,
-  "lock": {
-   "side": "down",
-   "probability": 94.5,
-   "at": "2026-12-19T17:13:44Z",
-   "at_et": "12:13:44 PM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.76,
+   "down": 0.26
   },
-  "last_window": {
-   "window": "2026-12-19T17:05:00Z",
-   "window_et": "12:05 PM\u201312:10 PM ET",
-   "lock_side": "down",
-   "lock_pct": 98.5,
-   "result_side": null
-  },
-  "built_et": "12:14:07 PM ET"
+  "last_window": null,
+  "built_et": "12:16:54 PM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-19T16:55:00Z",
-   "window_et": "11:55 AM\u201312:00 PM ET",
+   "window": "2026-12-19T17:00:00Z",
+   "window_et": "12:00 PM\u201312:05 PM ET",
    "status": "NO_PLAY",
    "side": null,
    "stake": null,
@@ -106,22 +87,5 @@
   "piggy": 2.3334,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 94.5%",
-   "side": "down",
-   "pct": 94.5,
-   "t_et": "12:13:44 PM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK DOWN 98.5%",
-   "side": "down",
-   "pct": 98.5,
-   "t_et": "12:05 PM\u201312:10 PM ET"
-  }
- ]
+ "tape": []
 }
