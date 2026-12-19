@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-19T01:26:24Z",
- "built_et": "8:26:24 PM ET",
+ "built_at": "2026-12-19T01:28:11Z",
+ "built_et": "8:28:11 PM ET",
  "window": {
   "start": "2026-12-19T01:25:00Z",
   "start_ep": 1797643500,
@@ -15,23 +15,41 @@
    [
     81,
     46265.0
+   ],
+   [
+    114,
+    46292.335
+   ],
+   [
+    158,
+    46313.9
+   ],
+   [
+    193,
+    46301.31
    ]
   ],
-  "up_mid": 0.485,
-  "down_mid": 0.555
+  "up_mid": 0.895,
+  "down_mid": 0.155
  },
  "terry": {
   "window_et": "8:25 PM\u20138:30 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 58.2,
-   "since_et": "8:25:06 PM ET"
+   "side": "up",
+   "probability": 80.8,
+   "since_et": "8:27:14 PM ET"
   },
-  "first_call": null,
+  "first_call": {
+   "side": "up",
+   "probability": 82.4,
+   "ask": 0.77,
+   "at": "2026-12-19T01:27:14Z",
+   "at_et": "8:27:14 PM ET"
+  },
   "lock": null,
   "asks": {
-   "up": 0.59,
-   "down": 0.42
+   "up": 0.73,
+   "down": 0.28
   },
   "last_window": {
    "window": "2026-12-19T01:20:00Z",
@@ -40,15 +58,30 @@
    "lock_pct": 95.5,
    "result_side": null
   },
-  "built_et": "8:26:27 PM ET"
+  "built_et": "8:28:13 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-19T01:20:00Z",
-   "window_et": "8:20 PM\u20138:25 PM ET",
+  "current": {
+   "window": "2026-12-19T01:25:00Z",
+   "window_et": "8:25 PM\u20138:30 PM ET",
    "status": "NO_FILL",
-   "side": "down",
+   "side": "up",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-19T01:25:00Z",
+   "window_et": "8:25 PM\u20138:30 PM ET",
+   "status": "NO_FILL",
+   "side": "up",
    "stake": 0.35,
    "entry_price": null,
    "shares": null,
@@ -98,6 +131,14 @@
   "protocol": "RIDET-17"
  },
  "tape": [
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 82.4% @ 77c",
+   "side": "up",
+   "pct": 82.4,
+   "t_et": "8:27:14 PM ET"
+  },
   {
    "kind": "last_lock",
    "who": "TERRY",
