@@ -1,81 +1,45 @@
 {
- "built_at": "2026-12-19T02:13:12Z",
- "built_et": "9:13:12 PM ET",
+ "built_at": "2026-12-19T02:15:54Z",
+ "built_et": "9:15:54 PM ET",
  "window": {
-  "start": "2026-12-19T02:10:00Z",
-  "start_ep": 1797646200,
-  "end_ep": 1797646500,
-  "label_et": "9:10 PM\u20139:15 PM ET",
-  "ptb": 47030.305,
+  "start": "2026-12-19T02:15:00Z",
+  "start_ep": 1797646500,
+  "end_ep": 1797646800,
+  "label_et": "9:15 PM\u20139:20 PM ET",
+  "ptb": 47142.22,
   "path": [
    [
-    16,
-    47030.305
-   ],
-   [
-    54,
-    47014.645000000004
-   ],
-   [
-    91,
-    47048.020000000004
-   ],
-   [
-    132,
-    47041.54
-   ],
-   [
-    165,
-    47115.595
+    37,
+    47142.22
    ]
   ],
-  "up_mid": 0.975,
-  "down_mid": 0.025
+  "up_mid": 0.435,
+  "down_mid": 0.495
  },
  "terry": {
-  "window_et": "9:10 PM\u20139:15 PM ET",
+  "window_et": "9:15 PM\u20139:20 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 95.9,
-   "since_et": "9:11:29 PM ET"
+   "side": "uncertain",
+   "probability": 42.2,
+   "since_et": "9:15:04 PM ET"
   },
-  "first_call": {
-   "side": "up",
-   "probability": 84.4,
-   "ask": 0.77,
-   "at": "2026-12-19T02:11:29Z",
-   "at_et": "9:11:29 PM ET"
-  },
-  "lock": {
-   "side": "up",
-   "probability": 96.5,
-   "at": "2026-12-19T02:12:35Z",
-   "at_et": "9:12:35 PM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.99,
-   "down": 0.02
+   "up": 0.43,
+   "down": 0.58
   },
-  "last_window": null,
-  "built_et": "9:13:15 PM ET"
- },
- "lane": {
-  "current": {
+  "last_window": {
    "window": "2026-12-19T02:10:00Z",
    "window_et": "9:10 PM\u20139:15 PM ET",
-   "status": "NO_FILL",
-   "side": "up",
-   "stake": 0.35,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": null,
-   "replay_spent": null
+   "lock_side": "up",
+   "lock_pct": 96.5,
+   "result_side": null
   },
+  "built_et": "9:15:57 PM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-19T02:10:00Z",
    "window_et": "9:10 PM\u20139:15 PM ET",
@@ -131,20 +95,12 @@
  },
  "tape": [
   {
-   "kind": "lock",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "LOCK UP 96.5%",
+   "text": "last window LOCK UP 96.5%",
    "side": "up",
    "pct": 96.5,
-   "t_et": "9:12:35 PM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL UP 84.4% @ 77c",
-   "side": "up",
-   "pct": 84.4,
-   "t_et": "9:11:29 PM ET"
+   "t_et": "9:10 PM\u20139:15 PM ET"
   }
  ]
 }
