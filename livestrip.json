@@ -1,57 +1,63 @@
 {
- "built_at": "2026-12-19T12:17:07Z",
- "built_et": "7:17:07 AM ET",
+ "built_at": "2026-12-19T12:21:18Z",
+ "built_et": "7:21:18 AM ET",
  "window": {
-  "start": "2026-12-19T12:15:00Z",
-  "start_ep": 1797682500,
-  "end_ep": 1797682800,
-  "label_et": "7:15 AM\u20137:20 AM ET",
-  "ptb": 47156.595,
+  "start": "2026-12-19T12:20:00Z",
+  "start_ep": 1797682800,
+  "end_ep": 1797683100,
+  "label_et": "7:20 AM\u20137:25 AM ET",
+  "ptb": 47159.89,
   "path": [
    [
-    32,
-    47156.595
+    21,
+    47159.89
    ],
    [
-    89,
-    47193.21
+    60,
+    47149.68
    ]
   ],
-  "up_mid": 0.945,
-  "down_mid": 0.055
+  "up_mid": 0.505,
+  "down_mid": 0.495
  },
  "terry": {
-  "window_et": "7:15 AM\u20137:20 AM ET",
+  "window_et": "7:20 AM\u20137:25 AM ET",
   "lean": {
    "side": "uncertain",
-   "probability": 97.3,
-   "since_et": "7:15:03 AM ET"
+   "probability": 63.2,
+   "since_et": "7:20:03 AM ET"
   },
   "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.96,
-   "down": 0.05
+   "up": 0.6,
+   "down": 0.41
   },
-  "last_window": null,
-  "built_et": "7:17:12 AM ET"
+  "last_window": {
+   "window": "2026-12-19T12:15:00Z",
+   "window_et": "7:15 AM\u20137:20 AM ET",
+   "lock_side": "up",
+   "lock_pct": 95.5,
+   "result_side": null
+  },
+  "built_et": "7:21:21 AM ET"
  },
  "lane": {
   "current": null,
   "last": {
-   "window": "2026-12-19T12:00:00Z",
-   "window_et": "7:00 AM\u20137:05 AM ET",
-   "status": "NO_PLAY",
-   "side": null,
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
+   "window": "2026-12-19T12:15:00Z",
+   "window_et": "7:15 AM\u20137:20 AM ET",
+   "status": "NO_FILL",
+   "side": "up",
+   "stake": 0.1032,
+   "entry_price": 0.83,
+   "shares": 0.1243,
    "result": null,
    "profit": null,
    "payout": null,
    "order_id": null,
    "call_made_et": null,
-   "stake_rule": null,
+   "stake_rule": "GROWTH priced $0.1032 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.83, win streak 0, succession x1.000, overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.1032 at ask 0.83 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
@@ -91,5 +97,14 @@
   "piggy": 2.3334,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 95.5%",
+   "side": "up",
+   "pct": 95.5,
+   "t_et": "7:15 AM\u20137:20 AM ET"
+  }
+ ]
 }
