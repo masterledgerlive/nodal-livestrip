@@ -1,86 +1,80 @@
 {
- "built_at": "2026-12-19T02:23:12Z",
- "built_et": "9:23:12 PM ET",
+ "built_at": "2026-12-19T02:26:33Z",
+ "built_et": "9:26:33 PM ET",
  "window": {
-  "start": "2026-12-19T02:20:00Z",
-  "start_ep": 1797646800,
-  "end_ep": 1797647100,
-  "label_et": "9:20 PM\u20139:25 PM ET",
-  "ptb": 46985.68,
+  "start": "2026-12-19T02:25:00Z",
+  "start_ep": 1797647100,
+  "end_ep": 1797647400,
+  "label_et": "9:25 PM\u20139:30 PM ET",
+  "ptb": 46996.725000000006,
   "path": [
    [
-    28,
-    46985.68
-   ],
-   [
-    66,
-    46982.67
-   ],
-   [
-    110,
-    47022.759999999995
-   ],
-   [
-    154,
-    46932.015
+    55,
+    46996.725000000006
    ]
   ],
-  "up_mid": 0.145,
-  "down_mid": 0.865
+  "up_mid": 0.705,
+  "down_mid": 0.315
  },
  "terry": {
-  "window_et": "9:20 PM\u20139:25 PM ET",
+  "window_et": "9:25 PM\u20139:30 PM ET",
   "lean": {
-   "side": "down",
-   "probability": 13.8,
-   "since_et": "9:22:04 PM ET"
+   "side": "up",
+   "probability": 74.9,
+   "since_et": "9:26:29 PM ET"
   },
   "first_call": {
-   "side": "down",
-   "probability": 76.0,
-   "ask": 0.7,
-   "at": "2026-12-19T02:22:04Z",
-   "at_et": "9:22:04 PM ET"
+   "side": "up",
+   "probability": 83.5,
+   "ask": 0.81,
+   "at": "2026-12-19T02:26:29Z",
+   "at_et": "9:26:29 PM ET"
   },
   "lock": null,
   "asks": {
-   "up": 0.17,
-   "down": 0.84
+   "up": 0.81,
+   "down": 0.2
   },
-  "last_window": null,
-  "built_et": "9:23:17 PM ET"
+  "last_window": {
+   "window": "2026-12-19T02:20:00Z",
+   "window_et": "9:20 PM\u20139:25 PM ET",
+   "lock_side": "down",
+   "lock_pct": 96.0,
+   "result_side": null
+  },
+  "built_et": "9:26:35 PM ET"
  },
  "lane": {
   "current": {
-   "window": "2026-12-19T02:20:00Z",
-   "window_et": "9:20 PM\u20139:25 PM ET",
+   "window": "2026-12-19T02:25:00Z",
+   "window_et": "9:25 PM\u20139:30 PM ET",
    "status": "NO_FILL",
-   "side": "down",
-   "stake": 0.0759,
-   "entry_price": 0.68,
-   "shares": 0.1116,
+   "side": "up",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
    "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0759 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.68, win streak 0, succession x1.000 (confidence floor: Terry 76.03% < 80%), overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.3657 at ask 0.68 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
   "last": {
-   "window": "2026-12-19T02:20:00Z",
-   "window_et": "9:20 PM\u20139:25 PM ET",
+   "window": "2026-12-19T02:25:00Z",
+   "window_et": "9:25 PM\u20139:30 PM ET",
    "status": "NO_FILL",
-   "side": "down",
-   "stake": 0.0759,
-   "entry_price": 0.68,
-   "shares": 0.1116,
+   "side": "up",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
    "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0759 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.68, win streak 0, succession x1.000 (confidence floor: Terry 76.03% < 80%), overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.3657 at ask 0.68 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
   "position": null,
@@ -124,10 +118,18 @@
   {
    "kind": "first_call",
    "who": "TERRY",
-   "text": "FIRST CALL DOWN 76.0% @ 70c",
+   "text": "FIRST CALL UP 83.5% @ 81c",
+   "side": "up",
+   "pct": 83.5,
+   "t_et": "9:26:29 PM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK DOWN 96.0%",
    "side": "down",
-   "pct": 76.0,
-   "t_et": "9:22:04 PM ET"
+   "pct": 96.0,
+   "t_et": "9:20 PM\u20139:25 PM ET"
   }
  ]
 }
