@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-20T18:11:46Z",
- "built_et": "1:11:46 PM ET",
+ "built_at": "2026-12-20T18:13:57Z",
+ "built_et": "1:13:57 PM ET",
  "window": {
   "start": "2026-12-20T18:10:00Z",
   "start_ep": 1797790200,
@@ -15,43 +15,77 @@
    [
     96,
     46733.21
+   ],
+   [
+    154,
+    46742.850000000006
+   ],
+   [
+    220,
+    46734.104999999996
    ]
   ],
-  "up_mid": 0.585,
-  "down_mid": 0.365
+  "up_mid": 0.625,
+  "down_mid": 0.385
  },
  "terry": {
   "window_et": "1:10 PM\u20131:15 PM ET",
   "lean": {
-   "side": "uncertain",
-   "probability": 65.2,
-   "since_et": "1:10:14 PM ET"
+   "side": "up",
+   "probability": 78.7,
+   "since_et": "1:11:59 PM ET"
   },
-  "first_call": null,
-  "lock": null,
+  "first_call": {
+   "side": "up",
+   "probability": 81.7,
+   "ask": 0.56,
+   "at": "2026-12-20T18:11:59Z",
+   "at_et": "1:11:59 PM ET"
+  },
+  "lock": {
+   "side": "up",
+   "probability": 94.5,
+   "at": "2026-12-20T18:13:42Z",
+   "at_et": "1:13:42 PM ET"
+  },
   "asks": {
-   "up": 0.57,
-   "down": 0.44
+   "up": 0.78,
+   "down": 0.23
   },
   "last_window": null,
-  "built_et": "1:11:51 PM ET"
+  "built_et": "1:13:58 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-20T18:05:00Z",
-   "window_et": "1:05 PM\u20131:10 PM ET",
+  "current": {
+   "window": "2026-12-20T18:10:00Z",
+   "window_et": "1:10 PM\u20131:15 PM ET",
    "status": "NO_FILL",
    "side": "up",
-   "stake": 0.1266,
-   "entry_price": 0.78,
-   "shares": 0.1623,
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
    "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.1266 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.78, win streak 0, succession x1.000, overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.1728 at ask 0.78 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
+   "stake_rule": null,
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-20T18:10:00Z",
+   "window_et": "1:10 PM\u20131:15 PM ET",
+   "status": "NO_FILL",
+   "side": "up",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": null,
    "replay_spent": null
   },
   "position": null,
@@ -91,5 +125,22 @@
   "piggy": 2.3334,
   "protocol": "RIDET-17"
  },
- "tape": []
+ "tape": [
+  {
+   "kind": "lock",
+   "who": "TERRY",
+   "text": "LOCK UP 94.5%",
+   "side": "up",
+   "pct": 94.5,
+   "t_et": "1:13:42 PM ET"
+  },
+  {
+   "kind": "first_call",
+   "who": "TERRY",
+   "text": "FIRST CALL UP 81.7% @ 56c",
+   "side": "up",
+   "pct": 81.7,
+   "t_et": "1:11:59 PM ET"
+  }
+ ]
 }
