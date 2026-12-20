@@ -1,86 +1,84 @@
 {
- "built_at": "2026-12-20T00:38:51Z",
- "built_et": "7:38:51 PM ET",
+ "built_at": "2026-12-20T00:41:49Z",
+ "built_et": "7:41:49 PM ET",
  "window": {
-  "start": "2026-12-20T00:35:00Z",
-  "start_ep": 1797726900,
-  "end_ep": 1797727200,
-  "label_et": "7:35 PM\u20137:40 PM ET",
-  "ptb": 46944.395000000004,
+  "start": "2026-12-20T00:40:00Z",
+  "start_ep": 1797727200,
+  "end_ep": 1797727500,
+  "label_et": "7:40 PM\u20137:45 PM ET",
+  "ptb": 46980.17,
   "path": [
    [
-    46,
-    46944.395000000004
+    36,
+    46980.17
    ],
    [
-    94,
-    46921.425
-   ],
-   [
-    141,
-    46898.705
-   ],
-   [
-    194,
-    46913.85
+    81,
+    46957.655
    ]
   ],
-  "up_mid": 0.395,
-  "down_mid": 0.445
+  "up_mid": 0.865,
+  "down_mid": 0.145
  },
  "terry": {
-  "window_et": "7:35 PM\u20137:40 PM ET",
+  "window_et": "7:40 PM\u20137:45 PM ET",
   "lean": {
    "side": "up",
-   "probability": 75.9,
-   "since_et": "7:38:18 PM ET"
+   "probability": 94.7,
+   "since_et": "7:41:29 PM ET"
   },
   "first_call": {
-   "side": "down",
-   "probability": 78.1,
-   "ask": 0.75,
-   "at": "2026-12-20T00:37:28Z",
-   "at_et": "7:37:28 PM ET"
+   "side": "up",
+   "probability": 89.3,
+   "ask": 0.86,
+   "at": "2026-12-20T00:41:29Z",
+   "at_et": "7:41:29 PM ET"
   },
   "lock": null,
   "asks": {
-   "up": 0.84,
-   "down": 0.17
+   "up": 0.89,
+   "down": 0.12
   },
-  "last_window": null,
-  "built_et": "7:38:59 PM ET"
+  "last_window": {
+   "window": "2026-12-20T00:35:00Z",
+   "window_et": "7:35 PM\u20137:40 PM ET",
+   "lock_side": "up",
+   "lock_pct": 94.5,
+   "result_side": null
+  },
+  "built_et": "7:41:54 PM ET"
  },
  "lane": {
   "current": {
-   "window": "2026-12-20T00:35:00Z",
-   "window_et": "7:35 PM\u20137:40 PM ET",
+   "window": "2026-12-20T00:40:00Z",
+   "window_et": "7:40 PM\u20137:45 PM ET",
    "status": "NO_FILL",
-   "side": "down",
-   "stake": 0.0514,
-   "entry_price": 0.59,
-   "shares": 0.0871,
+   "side": "up",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
    "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0514 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.59, win streak 0, succession x1.000 (confidence floor: Terry 78.10% < 80%), overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.6003 at ask 0.59 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
   "last": {
-   "window": "2026-12-20T00:35:00Z",
-   "window_et": "7:35 PM\u20137:40 PM ET",
+   "window": "2026-12-20T00:40:00Z",
+   "window_et": "7:40 PM\u20137:45 PM ET",
    "status": "NO_FILL",
-   "side": "down",
-   "stake": 0.0514,
-   "entry_price": 0.59,
-   "shares": 0.0871,
+   "side": "up",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
    "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0514 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.59, win streak 0, succession x1.000 (confidence floor: Terry 78.10% < 80%), overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.6003 at ask 0.59 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
   "position": null,
@@ -124,10 +122,18 @@
   {
    "kind": "first_call",
    "who": "TERRY",
-   "text": "FIRST CALL DOWN 78.1% @ 75c",
-   "side": "down",
-   "pct": 78.1,
-   "t_et": "7:37:28 PM ET"
+   "text": "FIRST CALL UP 89.3% @ 86c",
+   "side": "up",
+   "pct": 89.3,
+   "t_et": "7:41:29 PM ET"
+  },
+  {
+   "kind": "last_lock",
+   "who": "TERRY",
+   "text": "last window LOCK UP 94.5%",
+   "side": "up",
+   "pct": 94.5,
+   "t_et": "7:35 PM\u20137:40 PM ET"
   }
  ]
 }
