@@ -1,97 +1,78 @@
 {
- "built_at": "2026-12-20T02:57:59Z",
- "built_et": "9:57:59 PM ET",
+ "built_at": "2026-12-20T03:01:41Z",
+ "built_et": "10:01:41 PM ET",
  "window": {
-  "start": "2026-12-20T02:55:00Z",
-  "start_ep": 1797735300,
-  "end_ep": 1797735600,
-  "label_et": "9:55 PM\u201310:00 PM ET",
-  "ptb": 46562.25,
+  "start": "2026-12-20T03:00:00Z",
+  "start_ep": 1797735600,
+  "end_ep": 1797735900,
+  "label_et": "10:00 PM\u201310:05 PM ET",
+  "ptb": 46628.3,
   "path": [
    [
-    30,
-    46562.25
+    18,
+    46628.3
    ],
    [
-    66,
-    46583.479999999996
-   ],
-   [
-    111,
-    46592.405
-   ],
-   [
-    149,
-    46629.7
+    84,
+    46579.17
    ]
   ],
-  "up_mid": 0.745,
-  "down_mid": 0.195
+  "up_mid": 0.095,
+  "down_mid": 0.905
  },
  "terry": {
-  "window_et": "9:55 PM\u201310:00 PM ET",
+  "window_et": "10:00 PM\u201310:05 PM ET",
   "lean": {
-   "side": "up",
-   "probability": 85.9,
-   "since_et": "9:57:29 PM ET"
+   "side": "down",
+   "probability": 3.0,
+   "since_et": "10:01:32 PM ET"
   },
   "first_call": {
-   "side": "up",
-   "probability": 75.7,
-   "ask": 0.83,
-   "at": "2026-12-20T02:57:29Z",
-   "at_et": "9:57:29 PM ET"
+   "side": "down",
+   "probability": 94.3,
+   "ask": 0.88,
+   "at": "2026-12-20T03:01:32Z",
+   "at_et": "10:01:32 PM ET"
   },
-  "lock": {
-   "side": "up",
-   "probability": 94.0,
-   "at": "2026-12-20T02:57:57Z",
-   "at_et": "9:57:57 PM ET"
-  },
+  "lock": null,
   "asks": {
-   "up": 0.94,
-   "down": 0.07
+   "up": 0.06,
+   "down": 0.95
   },
-  "last_window": {
-   "window": "2026-12-20T02:50:00Z",
-   "window_et": "9:50 PM\u20139:55 PM ET",
-   "lock_side": "up",
-   "lock_pct": 94.5,
-   "result_side": null
-  },
-  "built_et": "9:58:04 PM ET"
+  "last_window": null,
+  "built_et": "10:01:45 PM ET"
  },
  "lane": {
   "current": {
-   "window": "2026-12-20T02:55:00Z",
-   "window_et": "9:55 PM\u201310:00 PM ET",
+   "window": "2026-12-20T03:00:00Z",
+   "window_et": "10:00 PM\u201310:05 PM ET",
    "status": "NO_FILL",
-   "side": "up",
-   "stake": 0.07,
-   "entry_price": 0.86,
-   "shares": 0.0814,
+   "side": "down",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
    "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0700 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.86, win streak 0, succession x1.000 (confidence floor: Terry 75.73% < 80%), overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.0700 at ask 0.86 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
   "last": {
-   "window": "2026-12-20T02:55:00Z",
-   "window_et": "9:55 PM\u201310:00 PM ET",
+   "window": "2026-12-20T03:00:00Z",
+   "window_et": "10:00 PM\u201310:05 PM ET",
    "status": "NO_FILL",
-   "side": "up",
-   "stake": 0.07,
-   "entry_price": 0.86,
-   "shares": 0.0814,
+   "side": "down",
+   "stake": 0.35,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
    "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0700 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.86, win streak 0, succession x1.000 (confidence floor: Terry 75.73% < 80%), overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.0700 at ask 0.86 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
   "position": null,
@@ -133,28 +114,12 @@
  },
  "tape": [
   {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK UP 94.0%",
-   "side": "up",
-   "pct": 94.0,
-   "t_et": "9:57:57 PM ET"
-  },
-  {
    "kind": "first_call",
    "who": "TERRY",
-   "text": "FIRST CALL UP 75.7% @ 83c",
-   "side": "up",
-   "pct": 75.7,
-   "t_et": "9:57:29 PM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 94.5%",
-   "side": "up",
-   "pct": 94.5,
-   "t_et": "9:50 PM\u20139:55 PM ET"
+   "text": "FIRST CALL DOWN 94.3% @ 88c",
+   "side": "down",
+   "pct": 94.3,
+   "t_et": "10:01:32 PM ET"
   }
  ]
 }
