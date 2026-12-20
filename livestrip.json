@@ -1,97 +1,53 @@
 {
- "built_at": "2026-12-20T00:13:48Z",
- "built_et": "7:13:48 PM ET",
+ "built_at": "2026-12-20T00:15:20Z",
+ "built_et": "7:15:20 PM ET",
  "window": {
-  "start": "2026-12-20T00:10:00Z",
-  "start_ep": 1797725400,
-  "end_ep": 1797725700,
-  "label_et": "7:10 PM\u20137:15 PM ET",
-  "ptb": 46899.740000000005,
+  "start": "2026-12-20T00:15:00Z",
+  "start_ep": 1797725700,
+  "end_ep": 1797726000,
+  "label_et": "7:15 PM\u20137:20 PM ET",
+  "ptb": 46882.525,
   "path": [
    [
-    44,
-    46899.740000000005
-   ],
-   [
-    97,
-    46887.045
-   ],
-   [
-    141,
-    46879.29
-   ],
-   [
-    185,
-    46859.725000000006
+    21,
+    46882.525
    ]
   ],
-  "up_mid": 0.075,
-  "down_mid": 0.965
+  "up_mid": 0.445,
+  "down_mid": 0.545
  },
  "terry": {
-  "window_et": "7:10 PM\u20137:15 PM ET",
+  "window_et": "7:15 PM\u20137:20 PM ET",
   "lean": {
-   "side": "down",
-   "probability": 0.5,
-   "since_et": "7:11:29 PM ET"
+   "side": "uncertain",
+   "probability": 43.1,
+   "since_et": "7:15:05 PM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 77.8,
-   "ask": 0.71,
-   "at": "2026-12-20T00:11:29Z",
-   "at_et": "7:11:29 PM ET"
-  },
-  "lock": {
-   "side": "down",
-   "probability": 95.5,
-   "at": "2026-12-20T00:13:02Z",
-   "at_et": "7:13:02 PM ET"
-  },
+  "first_call": null,
+  "lock": null,
   "asks": {
-   "up": 0.01,
-   "down": null
+   "up": 0.47,
+   "down": 0.54
   },
-  "last_window": {
-   "window": "2026-12-20T00:05:00Z",
-   "window_et": "7:05 PM\u20137:10 PM ET",
-   "lock_side": "up",
-   "lock_pct": 94.5,
-   "result_side": null
-  },
-  "built_et": "7:13:52 PM ET"
+  "last_window": null,
+  "built_et": "7:15:23 PM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-20T00:10:00Z",
-   "window_et": "7:10 PM\u20137:15 PM ET",
-   "status": "NO_FILL",
-   "side": "down",
-   "stake": 0.1071,
-   "entry_price": 0.75,
-   "shares": 0.1428,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.1071 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.75, win streak 0, succession x1.000 (confidence floor: Terry 77.75% < 80%), overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.2232 at ask 0.75 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
-   "window": "2026-12-20T00:10:00Z",
-   "window_et": "7:10 PM\u20137:15 PM ET",
-   "status": "NO_FILL",
-   "side": "down",
-   "stake": 0.1071,
-   "entry_price": 0.75,
-   "shares": 0.1428,
+   "window": "2026-12-20T00:00:00Z",
+   "window_et": "7:00 PM\u20137:05 PM ET",
+   "status": "NO_PLAY",
+   "side": null,
+   "stake": null,
+   "entry_price": null,
+   "shares": null,
    "result": null,
    "profit": null,
    "payout": null,
    "order_id": null,
    "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.1071 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.75, win streak 0, succession x1.000 (confidence floor: Terry 77.75% < 80%), overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.2232 at ask 0.75 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
+   "stake_rule": null,
    "replay_spent": null
   },
   "position": null,
@@ -131,30 +87,5 @@
   "piggy": 2.3334,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "lock",
-   "who": "TERRY",
-   "text": "LOCK DOWN 95.5%",
-   "side": "down",
-   "pct": 95.5,
-   "t_et": "7:13:02 PM ET"
-  },
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 77.8% @ 71c",
-   "side": "down",
-   "pct": 77.8,
-   "t_et": "7:11:29 PM ET"
-  },
-  {
-   "kind": "last_lock",
-   "who": "TERRY",
-   "text": "last window LOCK UP 94.5%",
-   "side": "up",
-   "pct": 94.5,
-   "t_et": "7:05 PM\u20137:10 PM ET"
-  }
- ]
+ "tape": []
 }
