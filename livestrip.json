@@ -1,64 +1,40 @@
 {
- "built_at": "2026-12-20T20:52:25Z",
- "built_et": "3:52:25 PM ET",
+ "built_at": "2026-12-20T20:55:46Z",
+ "built_et": "3:55:46 PM ET",
  "window": {
-  "start": "2026-12-20T20:50:00Z",
-  "start_ep": 1797799800,
-  "end_ep": 1797800100,
-  "label_et": "3:50 PM\u20133:55 PM ET",
-  "ptb": 46666.384999999995,
-  "path": [
-   [
-    46,
-    46666.384999999995
-   ],
-   [
-    131,
-    46646.82
-   ]
-  ],
-  "up_mid": 0.105,
-  "down_mid": 0.935
+  "start": "2026-12-20T20:55:00Z",
+  "start_ep": 1797800100,
+  "end_ep": 1797800400,
+  "label_et": "3:55 PM\u20134:00 PM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "3:50 PM\u20133:55 PM ET",
+  "window_et": "3:55 PM\u20134:00 PM ET",
   "lean": {
-   "side": "down",
-   "probability": 0.7,
-   "since_et": "3:51:29 PM ET"
+   "side": "uncertain",
+   "probability": 43.9,
+   "since_et": "3:55:01 PM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 91.1,
-   "ask": 0.87,
-   "at": "2026-12-20T20:51:29Z",
-   "at_et": "3:51:29 PM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.02,
-   "down": 0.99
+   "up": 0.44,
+   "down": 0.58
   },
-  "last_window": null,
-  "built_et": "3:52:28 PM ET"
- },
- "lane": {
-  "current": {
+  "last_window": {
    "window": "2026-12-20T20:50:00Z",
    "window_et": "3:50 PM\u20133:55 PM ET",
-   "status": "NO_FILL",
-   "side": "down",
-   "stake": 0.35,
-   "entry_price": null,
-   "shares": null,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": null,
-   "replay_spent": null
+   "lock_side": "down",
+   "lock_pct": 98.5,
+   "result_side": null
   },
+  "built_et": "3:55:52 PM ET"
+ },
+ "lane": {
+  "current": null,
   "last": {
    "window": "2026-12-20T20:50:00Z",
    "window_et": "3:50 PM\u20133:55 PM ET",
@@ -114,12 +90,12 @@
  },
  "tape": [
   {
-   "kind": "first_call",
+   "kind": "last_lock",
    "who": "TERRY",
-   "text": "FIRST CALL DOWN 91.1% @ 87c",
+   "text": "last window LOCK DOWN 98.5%",
    "side": "down",
-   "pct": 91.1,
-   "t_et": "3:51:29 PM ET"
+   "pct": 98.5,
+   "t_et": "3:50 PM\u20133:55 PM ET"
   }
  ]
 }
