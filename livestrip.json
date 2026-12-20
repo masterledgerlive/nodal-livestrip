@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-20T03:42:06Z",
- "built_et": "10:42:06 PM ET",
+ "built_at": "2026-12-20T03:44:01Z",
+ "built_et": "10:44:01 PM ET",
  "window": {
   "start": "2026-12-20T03:40:00Z",
   "start_ep": 1797738000,
@@ -15,10 +15,18 @@
    [
     109,
     46410.52
+   ],
+   [
+    160,
+    46405.685
+   ],
+   [
+    206,
+    46393.125
    ]
   ],
-  "up_mid": 0.655,
-  "down_mid": 0.325
+  "up_mid": 0.415,
+  "down_mid": 0.515
  },
  "terry": {
   "window_et": "10:40 PM\u201310:45 PM ET",
@@ -43,21 +51,36 @@
   "built_et": "10:42:12 PM ET"
  },
  "lane": {
-  "current": null,
-  "last": {
-   "window": "2026-12-20T03:25:00Z",
-   "window_et": "10:25 PM\u201310:30 PM ET",
-   "status": "NO_PLAY",
-   "side": null,
-   "stake": null,
-   "entry_price": null,
-   "shares": null,
+  "current": {
+   "window": "2026-12-20T03:40:00Z",
+   "window_et": "10:40 PM\u201310:45 PM ET",
+   "status": "NO_FILL",
+   "side": "up",
+   "stake": 0.0833,
+   "entry_price": 0.7,
+   "shares": 0.119,
    "result": null,
    "profit": null,
    "payout": null,
    "order_id": null,
    "call_made_et": null,
-   "stake_rule": null,
+   "stake_rule": "GROWTH priced $0.0833 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.70, win streak 0, succession x1.000 (confidence floor: Terry 75.43% < 80%), overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.3214 at ask 0.70 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
+   "replay_spent": null
+  },
+  "last": {
+   "window": "2026-12-20T03:40:00Z",
+   "window_et": "10:40 PM\u201310:45 PM ET",
+   "status": "NO_FILL",
+   "side": "up",
+   "stake": 0.0833,
+   "entry_price": 0.7,
+   "shares": 0.119,
+   "result": null,
+   "profit": null,
+   "payout": null,
+   "order_id": null,
+   "call_made_et": null,
+   "stake_rule": "GROWTH priced $0.0833 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.70, win streak 0, succession x1.000 (confidence floor: Terry 75.43% < 80%), overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.3214 at ask 0.70 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
    "replay_spent": null
   },
   "position": null,
