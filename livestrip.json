@@ -1,72 +1,34 @@
 {
- "built_at": "2026-12-21T05:37:57Z",
- "built_et": "12:37:57 AM ET",
+ "built_at": "2026-12-21T05:40:11Z",
+ "built_et": "12:40:11 AM ET",
  "window": {
-  "start": "2026-12-21T05:35:00Z",
-  "start_ep": 1797831300,
-  "end_ep": 1797831600,
-  "label_et": "12:35 AM\u201312:40 AM ET",
-  "ptb": 45512.205,
-  "path": [
-   [
-    42,
-    45512.205
-   ],
-   [
-    78,
-    45498.42
-   ],
-   [
-    126,
-    45508.26
-   ],
-   [
-    166,
-    45512.81
-   ]
-  ],
-  "up_mid": 0.155,
-  "down_mid": 0.875
+  "start": "2026-12-21T05:40:00Z",
+  "start_ep": 1797831600,
+  "end_ep": 1797831900,
+  "label_et": "12:40 AM\u201312:45 AM ET",
+  "ptb": null,
+  "path": [],
+  "up_mid": null,
+  "down_mid": null
  },
  "terry": {
-  "window_et": "12:35 AM\u201312:40 AM ET",
+  "window_et": "12:40 AM\u201312:45 AM ET",
   "lean": {
-   "side": "down",
-   "probability": 9.0,
-   "since_et": "12:36:29 AM ET"
+   "side": "uncertain",
+   "probability": 77.2,
+   "since_et": "12:40:02 AM ET"
   },
-  "first_call": {
-   "side": "down",
-   "probability": 85.8,
-   "ask": 0.84,
-   "at": "2026-12-21T05:36:29Z",
-   "at_et": "12:36:29 AM ET"
-  },
+  "first_call": null,
   "lock": null,
   "asks": {
-   "up": 0.09,
-   "down": 0.92
+   "up": 0.72,
+   "down": 0.29
   },
   "last_window": null,
-  "built_et": "12:37:59 AM ET"
+  "built_et": "12:40:19 AM ET"
  },
  "lane": {
-  "current": {
-   "window": "2026-12-21T05:35:00Z",
-   "window_et": "12:35 AM\u201312:40 AM ET",
-   "status": "NO_FILL",
-   "side": "down",
-   "stake": 0.0914,
-   "entry_price": 0.84,
-   "shares": 0.1088,
-   "result": null,
-   "profit": null,
-   "payout": null,
-   "order_id": null,
-   "call_made_et": null,
-   "stake_rule": "GROWTH priced $0.0914 \u2014 solve on run base $3.57 (1 tokens) at ladder TF 1.00%, ask 0.84, win streak 0, succession x1.000, overdue x1.00 (q 0.2407, due >=5, deep >=9), run cum_pl -3.4291 \u00b7 AB entry cap $0.0914 at ask 0.84 \u00b7 RUN BASE: scoped to the run's own bank \u2014 seed $7.00 + own booked cum -3.4291; whole bank $3.73 stands as reserve (not solved on)",
-   "replay_spent": null
-  },
+  "current": null,
   "last": {
    "window": "2026-12-21T05:35:00Z",
    "window_et": "12:35 AM\u201312:40 AM ET",
@@ -120,14 +82,5 @@
   "piggy": 2.3334,
   "protocol": "RIDET-17"
  },
- "tape": [
-  {
-   "kind": "first_call",
-   "who": "TERRY",
-   "text": "FIRST CALL DOWN 85.8% @ 84c",
-   "side": "down",
-   "pct": 85.8,
-   "t_et": "12:36:29 AM ET"
-  }
- ]
+ "tape": []
 }
